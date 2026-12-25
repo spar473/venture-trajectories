@@ -1,0 +1,4688 @@
+{
+  "command": "python -m trajectories.ranges --ai local/raw/ai_startup_funding_sample.csv",
+  "ai_rounds_sha256": "bdc07c3f1dfebff3706d7370a94d9b5f42fd94231e9fb7e5a93958351a90f5a1",
+  "method": "average",
+  "dataset_start": "2021-01-03",
+  "dataset_end": "2026-06-12",
+  "seed_years": "2021 to 2024",
+  "missing_series_a": {
+    "with_earlier_a": 37,
+    "total_series_b_plus": 85,
+    "share_pct": 44
+  },
+  "sizes_usd_m": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0,
+    10.5,
+    11.0,
+    11.5,
+    12.0,
+    12.5,
+    13.0,
+    13.5,
+    14.0,
+    14.5,
+    15.0
+  ],
+  "ages_months": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "grid": {
+    "0.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "1.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "1.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "2.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "2.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "3.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "3.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "4.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "4.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "5.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "5.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "6.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "6.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "7.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "7.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "8.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "8.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "9.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "9.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "10.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "10.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "11.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "11.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "12.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "12.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "13.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "13.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "14.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "14.5": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ],
+    "15.0": [
+      {
+        "group_size": 486,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 14.2,
+        "unlabelled_rate_pct": 20.0
+      },
+      {
+        "group_size": 484,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.6
+      },
+      {
+        "group_size": 483,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 25,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.5
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 482,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.8,
+        "unlabelled_rate_pct": 19.3
+      },
+      {
+        "group_size": 478,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.5,
+        "unlabelled_rate_pct": 18.6
+      },
+      {
+        "group_size": 475,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 13.1,
+        "unlabelled_rate_pct": 18.1
+      },
+      {
+        "group_size": 467,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 12.0,
+        "unlabelled_rate_pct": 16.7
+      },
+      {
+        "group_size": 462,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 11.3,
+        "unlabelled_rate_pct": 15.8
+      },
+      {
+        "group_size": 456,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 20,
+        "labelled_rate_pct": 10.3,
+        "unlabelled_rate_pct": 14.7
+      },
+      {
+        "group_size": 451,
+        "suppressed": false,
+        "low_pct": 10,
+        "high_pct": 15,
+        "labelled_rate_pct": 9.9,
+        "unlabelled_rate_pct": 13.7
+      },
+      {
+        "group_size": 442,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 8.8,
+        "unlabelled_rate_pct": 12.0
+      },
+      {
+        "group_size": 436,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 15,
+        "labelled_rate_pct": 7.7,
+        "unlabelled_rate_pct": 10.8
+      },
+      {
+        "group_size": 431,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 6.9,
+        "unlabelled_rate_pct": 9.7
+      },
+      {
+        "group_size": 424,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.7,
+        "unlabelled_rate_pct": 8.3
+      },
+      {
+        "group_size": 422,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 5.2,
+        "unlabelled_rate_pct": 7.8
+      },
+      {
+        "group_size": 418,
+        "suppressed": false,
+        "low_pct": 5,
+        "high_pct": 10,
+        "labelled_rate_pct": 4.8,
+        "unlabelled_rate_pct": 6.9
+      },
+      {
+        "group_size": 412,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 10,
+        "labelled_rate_pct": 3.7,
+        "unlabelled_rate_pct": 5.6
+      },
+      {
+        "group_size": 408,
+        "suppressed": false,
+        "low_pct": 0,
+        "high_pct": 5,
+        "labelled_rate_pct": 3.0,
+        "unlabelled_rate_pct": 4.7
+      }
+    ]
+  }
+}
