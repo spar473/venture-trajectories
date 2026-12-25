@@ -3,6 +3,7 @@ import { seedById, site } from "./data";
 import { Compare } from "./pages/Compare";
 import { Missing } from "./pages/Missing";
 import { OneVenture } from "./pages/OneVenture";
+import { Range } from "./pages/Range";
 import { Seeds } from "./pages/Seeds";
 import { Tooltip } from "./parts/Tooltip";
 import { links, readRoute, useHash } from "./route";
@@ -74,6 +75,7 @@ export function App() {
         {page === "seeds" && <Seeds />}
         {seed && <OneVenture key={seed.id} seed={seed} />}
         {route.page === "compare" && <Compare ids={route.ids} />}
+        {page === "range" && <Range />}
         {page === "missing" && <Missing />}
       </main>
       <footer>
