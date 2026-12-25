@@ -47,6 +47,8 @@
             "suppressed": {"type": "boolean"},
             "low_pct": {"type": ["integer", "null"], "minimum": 0, "maximum": 100},
             "high_pct": {"type": ["integer", "null"], "minimum": 0, "maximum": 100},
+            "raw_low_pct": {"type": "number", "minimum": 0, "maximum": 100},
+            "raw_high_pct": {"type": "number", "minimum": 0, "maximum": 100},
             "labelled_rate_pct": {"type": "number", "minimum": 0, "maximum": 100},
             "unlabelled_rate_pct": {"type": "number", "minimum": 0, "maximum": 100}
           }
