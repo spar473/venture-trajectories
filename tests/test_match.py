@@ -69,3 +69,18 @@ def test_real_snapshot_matches_expected_counts() -> None:
         assert res["total"] == count, f"{vid}: got {res['total']}, expected {count}"
     count_res = find_look_alikes(by_id["count"], snap["ventures"], snap["facts_as_of"])
     assert not count_res["eligible"] and count_res["reason"] == "early_rounds_missing"
+
+
+def test_closed_peer_and_undated_rounds() -> None:
+    subject = _venture("sub", [("2026-06-01", "Seed", 2.0)])
+    closed_peer = _venture(
+        "closed-peer",
+        [("2021-11-01", "Seed", 2.0), ("2022-08-01", "Crowd round", 1.0)],
+        stopped_on="2023-10-01",
+    )
+    closed_peer["status"] = "Entered liquidation"
+    undated = _venture("undated", [(None, "Seed", 2.0)])
+    res = find_look_alikes(subject, [subject, closed_peer, undated], "2026-12-01")
+    assert res["total"] == 1
+    item = res["groups"]["closed_or_sold"][0]
+    assert "Entered liquidation" in item["later"] and "Crowd round" not in item["later"]

@@ -36,11 +36,15 @@ def paired_brier_gain(
     ref_mean = float(ref_err.mean())
     gain = 0.0 if ref_mean == 0.0 else 100.0 * (1.0 - float(err.mean()) / ref_mean)
     rng = np.random.default_rng(seed)
-    samples = np.empty(draws, dtype=float)
-    for idx in range(draws):
-        pick = rng.integers(0, n, size=n)
-        denom = float(ref_err[pick].mean())
-        samples[idx] = 0.0 if denom == 0.0 else 100.0 * (1.0 - float(err[pick].mean()) / denom)
+    samples = np.array(
+        [
+            0.0
+            if (d := float(ref_err[p := rng.integers(0, n, size=n)].mean())) == 0.0
+            else 100.0 * (1.0 - float(err[p].mean()) / d)
+            for _ in range(draws)
+        ],
+        dtype=float,
+    )
     lo, hi = np.percentile(samples, [5.0, 95.0])
     return {"gain_pct": round(gain, 2), "low_pct": round(float(lo), 2), "high_pct": round(float(hi), 2)}
 
@@ -58,15 +62,17 @@ def calibration_coverage(
         for idxs in np.array_split(np.arange(len(items)), groups_per_year):
             if len(idxs) == 0:
                 continue
-            group = [items[int(i)] for i in idxs]
-            p_bar = float(np.mean([g["rate"] for g in group]))
-            y_bar = float(np.mean([g["y"] for g in group]))
-            se_m = float(np.mean([(g["high"] - g["low"]) / (2.0 * Z_90) for g in group]))
-            half = Z_90 * math.sqrt(se_m * se_m + p_bar * (1.0 - p_bar) / len(group))
+            grp = [items[int(i)] for i in idxs]
+            p_bar, y_bar = float(np.mean([g["rate"] for g in grp])), float(np.mean([g["y"] for g in grp]))
+            se_m = float(np.mean([(g["high"] - g["low"]) / (2.0 * Z_90) for g in grp]))
+            half = Z_90 * math.sqrt(se_m * se_m + p_bar * (1.0 - p_bar) / len(grp))
             total += 1
             inside += int(max(0.0, p_bar - half) <= y_bar <= min(1.0, p_bar + half))
-    cov = round(inside / total, 4) if total else 0.0
-    return {"groups_inside": inside, "groups_total": total, "coverage": cov}
+    return {
+        "groups_inside": inside,
+        "groups_total": total,
+        "coverage": round(inside / total, 4) if total else 0.0,
+    }
 
 
 def beats_average(gain: dict[str, float]) -> bool:
@@ -76,18 +82,14 @@ def beats_average(gain: dict[str, float]) -> bool:
 
 def holds_across_files(cb_gain: dict[str, float], ai_gain: dict[str, float], ai_raises: int) -> bool:
     """Same direction in both files, or rely on Crunchbase when AI raises < 50."""
-    if ai_raises < MIN_RAISES_TO_JUDGE:
-        return cb_gain["gain_pct"] > 0.0
-    return cb_gain["gain_pct"] > 0.0 and ai_gain["gain_pct"] > 0.0
+    return cb_gain["gain_pct"] > 0.0 and (ai_raises < MIN_RAISES_TO_JUDGE or ai_gain["gain_pct"] > 0.0)
 
 
 def choose_winner(
-    method_reports: dict[str, dict[str, Any]],
-    pairwise_vs_prev: dict[tuple[str, str], dict[str, float]],
+    method_reports: dict[str, dict[str, Any]], pairwise_vs_prev: dict[tuple[str, str], dict[str, float]]
 ) -> dict[str, Any]:
     """Select the simplest passing method, or 'average' if none clears the marks."""
-    winner = "average"
-    decisions: list[dict[str, Any]] = []
+    winner, decisions = "average", []
     for name in METHOD_ORDER:
         if name == "average" or name not in method_reports:
             continue
@@ -96,14 +98,11 @@ def choose_winner(
         ok_cal = rep["cb_calibration"]["coverage"] >= MIN_CALIBRATION_COVERAGE
         ok_both = holds_across_files(rep["cb_vs_average"], rep["ai_vs_average"], rep["ai_raises"])
         passed = ok_avg and ok_cal and ok_both
-        if not passed:
-            replaces = False
-        elif winner == "average":
+        replaces = False
+        if passed and (
+            winner == "average" or pairwise_vs_prev.get((name, winner), {"low_pct": 0.0})["low_pct"] > 0.0
+        ):
             replaces, winner = True, name
-        else:
-            replaces = pairwise_vs_prev.get((name, winner), {"low_pct": 0.0})["low_pct"] > 0.0
-            if replaces:
-                winner = name
         decisions.append(
             {
                 "method": name,
@@ -117,49 +116,50 @@ def choose_winner(
     return {"winner": winner, "decisions": decisions}
 
 
+def _slice_gain(
+    probs: np.ndarray, ref_p: np.ndarray, y: np.ndarray, mask: np.ndarray, draws: int, seed: int
+) -> dict[str, Any]:
+    raises = int(y[mask].sum())
+    return {
+        "n": int(mask.sum()),
+        "raises": raises,
+        "judgable": raises >= MIN_RAISES_TO_JUDGE,
+        **paired_brier_gain(probs[mask], ref_p[mask], y[mask], draws=draws, seed=seed),
+    }
+
+
 def summarize_records(
-    records: dict[str, list[dict[str, Any]]],
-    *,
-    draws: int = BOOTSTRAP_DRAWS,
-    seed: int = 0,
+    records: dict[str, list[dict[str, Any]]], *, draws: int = BOOTSTRAP_DRAWS, seed: int = 0
 ) -> dict[str, Any]:
     """Summarize Brier score, gains vs average, per-year, non-US and calibration."""
     ref = records["average"]
     y_all = np.array([r["y"] for r in ref], dtype=float)
     ref_p = np.array([r["rate"] for r in ref], dtype=float)
     years = sorted({int(r["year"]) for r in ref})
-    summary: dict[str, Any] = {
-        "n": len(ref),
-        "raises": int(y_all.sum()),
-        "rate": round(float(y_all.mean()), 4) if len(y_all) else 0.0,
-        "methods": {},
-    }
+    methods = {}
     for name, rows in records.items():
         probs = np.array([r["rate"] for r in rows], dtype=float)
-        by_year: dict[str, Any] = {}
-        for yr in years:
-            mask = np.array([r["year"] == yr for r in rows], dtype=bool)
-            yr_raises = int(y_all[mask].sum())
-            gain = paired_brier_gain(probs[mask], ref_p[mask], y_all[mask], draws=draws, seed=seed + yr)
-            by_year[str(yr)] = {
-                "n": int(mask.sum()),
-                "raises": yr_raises,
-                "judgable": yr_raises >= MIN_RAISES_TO_JUDGE,
-                **gain,
-            }
         non_us = np.array([not r["is_us"] for r in rows], dtype=bool)
-        nu_raises = int(y_all[non_us].sum())
-        nu_gain = paired_brier_gain(probs[non_us], ref_p[non_us], y_all[non_us], draws=draws, seed=seed + 99)
-        summary["methods"][name] = {
+        methods[name] = {
             "brier": round(brier_score(probs, y_all), 5),
             "vs_average": paired_brier_gain(probs, ref_p, y_all, draws=draws, seed=seed),
             "calibration": calibration_coverage(rows),
-            "by_year": by_year,
-            "non_us": {
-                "n": int(non_us.sum()),
-                "raises": nu_raises,
-                "judgable": nu_raises >= MIN_RAISES_TO_JUDGE,
-                **nu_gain,
+            "by_year": {
+                str(yr): _slice_gain(
+                    probs,
+                    ref_p,
+                    y_all,
+                    np.array([r["year"] == yr for r in rows], dtype=bool),
+                    draws,
+                    seed + yr,
+                )
+                for yr in years
             },
+            "non_us": _slice_gain(probs, ref_p, y_all, non_us, draws, seed + 99),
         }
-    return summary
+    return {
+        "n": len(ref),
+        "raises": int(y_all.sum()),
+        "rate": round(float(y_all.mean()), 4) if len(y_all) else 0.0,
+        "methods": methods,
+    }

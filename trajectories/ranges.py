@@ -11,7 +11,7 @@ from typing import Any
 import pandas as pd
 
 from .files import ROOT, read_json, sha256_file, write_json
-from .methods import average, flow, monthly, size_band, trajectory, weighted
+from .methods import make_fitters
 from .seeds import Dataset, Seed, assign_market_ratios, assign_size_ranks, load_ai_rounds, size_rank_in_window
 
 DEFAULT_AI = ROOT / "local" / "raw" / "ai_startup_funding_sample.csv"
@@ -37,24 +37,11 @@ def count_missing_series_a(csv_path: str | Path) -> dict[str, int]:
     founded = ai.groupby("co")["founded_year"].first()
     eligible = [co for co in b_plus if pd.notna(founded.get(co)) and float(founded.get(co)) >= 2021]
     with_a = sum(co in has_a for co in eligible)
-    share = round(100.0 * with_a / len(eligible)) if eligible else 0
-    return {"with_earlier_a": with_a, "total_series_b_plus": len(eligible), "share_pct": share}
-
-
-def _fit_method(method: str, seeds: list[Seed], outcome: str, seed: int = 0) -> Any:
-    if method == "average":
-        return average.fit(seeds, outcome=outcome, seed=seed)
-    if method == "size_band":
-        return size_band.fit(seeds, outcome=outcome, seed=seed)
-    if method == "weighted":
-        return weighted.fit(seeds, outcome=outcome, seed=seed)
-    if method == "monthly":
-        return monthly.fit(seeds, outcome=outcome, seed=seed, bootstrap_draws=100)
-    if method == "flow":
-        return flow.fit(seeds, outcome=outcome, seed=seed, bootstrap_draws=100)
-    if method == "trajectory":
-        return trajectory.fit(seeds, outcome=outcome, seed=seed, bootstrap_draws=100, allow_industry=False)
-    raise ValueError(f"Unknown method '{method}'.")
+    return {
+        "with_earlier_a": with_a,
+        "total_series_b_plus": len(eligible),
+        "share_pct": round(100 * with_a / len(eligible)) if eligible else 0,
+    }
 
 
 def build_ranges_data(
@@ -68,48 +55,34 @@ def build_ranges_data(
     ages: list[int] | None = None,
 ) -> dict[str, Any]:
     """Fit method twice (labelled and with unlabelled) and return precomputed grid cells."""
-    size_list = sizes if sizes is not None else SIZES_USD_M
-    age_list = ages if ages is not None else AGES_MONTHS
+    fitters = make_fitters(allow_industry=False, draws=100)
+    if method not in fitters:
+        raise ValueError(f"Unknown method '{method}'.")
+    size_list, age_list = sizes or SIZES_USD_M, ages if ages is not None else AGES_MONTHS
     seeds = assign_market_ratios(assign_size_ranks(dataset.seeds), dataset.series_a_dates, dataset.start_date)
-    m_lab = _fit_method(method, seeds, "labelled")
-    m_un = _fit_method(method, seeds, "with_unlabelled")
-    recent_amounts = [s.amount_usd for s in seeds if (dataset.end_date - s.seed_date).days <= 365]
+    m_lab, m_un = fitters[method](seeds, "labelled", 0), fitters[method](seeds, "with_unlabelled", 0)
+    recent_amt = [s.amount_usd for s in seeds if (dataset.end_date - s.seed_date).days <= 365]
     years = sorted({s.seed_date.year for s in seeds if s.follow_up_months >= 24.0})
-
     grid: dict[str, list[dict[str, Any]]] = {}
     for size_m in size_list:
         amt = size_m * 1e6
-        rank = size_rank_in_window(amt, recent_amounts, min_window=1)
-        query = Seed(
-            "grid",
-            dataset.end_date,
-            amt,
-            "unknown",
-            False,
-            "unknown",
-            True,
-            None,
-            None,
-            None,
-            0.0,
-            rank,
-            None,
+        rank = size_rank_in_window(amt, recent_amt, min_window=1)
+        q = Seed(
+            "grid", dataset.end_date, amt, "unknown", False, "unknown", True, None, None, None, 0.0, rank
         )
-        row: list[dict[str, Any]] = []
+        row = []
         for age in age_list:
-            pl, pu = m_lab.predict(query, age=float(age)), m_un.predict(query, age=float(age))
+            pl, pu = m_lab.predict(q, float(age)), m_un.predict(q, float(age))
             n_grp = int(round(min(pl.group_size, pu.group_size)))
             if n_grp < MIN_CELL_COUNT:
                 row.append({"group_size": n_grp, "suppressed": True, "low_pct": None, "high_pct": None})
             else:
-                lo = round_to_5(min(pl.low, pu.low) * 100.0)
-                hi = max(5, round_to_5(max(pl.high, pu.high) * 100.0))
                 row.append(
                     {
                         "group_size": n_grp,
                         "suppressed": False,
-                        "low_pct": lo,
-                        "high_pct": hi,
+                        "low_pct": round_to_5(min(pl.low, pu.low) * 100.0),
+                        "high_pct": max(5, round_to_5(max(pl.high, pu.high) * 100.0)),
                         "labelled_rate_pct": round(pl.rate * 100.0, 1),
                         "unlabelled_rate_pct": round(pu.rate * 100.0, 1),
                     }
