@@ -51,10 +51,10 @@
     },
     {
       "id": "drumbeat",
-      "is_ai": false,
-      "reason": "Communications workflow product; linked funding report focuses on PR software rather than describing it as built on AI.",
-      "source_title": "Drumbeat raises NZD $2 million to expand overseas",
-      "source_url": "https://itbrief.co.nz/story/drumbeat-raises-nzd-2-million-to-expand-overseas"
+      "is_ai": true,
+      "reason": "BusinessDesk describes Drumbeat as an AI communications platform; three other reports do not call the product AI, so this rests on one source.",
+      "source_title": "AI comms platform Drumbeat raises $2m in seed round",
+      "source_url": "https://www.businessdesk.co.nz/companies/startups/ai-comms-platform-drumbeat-raises-2m-in-seed-round/M2VUJVWLWZO3TLCXQNXTYYWRCA/"
     },
     {
       "id": "captivate",
