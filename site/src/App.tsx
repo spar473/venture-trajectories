@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { seedById, site } from "./data";
+import { Compare } from "./pages/Compare";
 import { Missing } from "./pages/Missing";
 import { OneVenture } from "./pages/OneVenture";
 import { Seeds } from "./pages/Seeds";
@@ -72,6 +73,7 @@ export function App() {
       <main className="w" id="main" ref={main} tabIndex={-1}>
         {page === "seeds" && <Seeds />}
         {seed && <OneVenture key={seed.id} seed={seed} />}
+        {route.page === "compare" && <Compare ids={route.ids} />}
         {page === "missing" && <Missing />}
       </main>
       <footer>
