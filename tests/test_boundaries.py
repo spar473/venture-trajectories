@@ -4,7 +4,7 @@ import ast
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LEFT_SIDE = {"seeds", "methods", "trial", "ranges"}
+LEFT_SIDE = {"seeds", "methods", "score", "trial", "ranges"}
 RIGHT_SIDE = {"histories", "match"}
 LIGHT_MODULES = {"files", "dates", "histories", "check", "match", "record", "present", "build"}
 HEAVY_LIBS = {"numpy", "pandas", "scipy", "sklearn"}
