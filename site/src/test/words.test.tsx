@@ -70,6 +70,9 @@ test.each(PAGES)("keeps %s within word limit and plain wording rules", (hash) =>
   expect(all).not.toContain("\u2014");
   expect(all).not.toContain("!");
   expect(low).not.toContain("effective sample size");
+  expect(low).not.toContain("clean check");
+  expect(low).not.toMatch(/clean (test|check) is (the )?track record/);
+  expect(low).not.toMatch(/\b(won|winning)\b/);
   expect(low).not.toMatch(/\bprediction(s)?\b/);
   for (const banned of BANNED) {
     expect(low).not.toMatch(new RegExp(`\\b${banned}\\b`));

@@ -64,7 +64,7 @@ button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-c
 .bar input { flex: 1 1 240px; max-width: 330px; }
 .bar select { width: 200px; max-width: 100%; }
 .age-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 20px; }
-.sliders { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px 32px; margin: 20px 0 24px; }
+.sliders { max-width: 480px; margin: 20px 0 24px; }
 .sliders label { display: block; font-weight: 600; margin-bottom: 6px; }
 .sliders .rticks { max-width: none; }
 input[type="range"] { width: 100%; min-height: 44px; accent-color: var(--ink); cursor: pointer; }

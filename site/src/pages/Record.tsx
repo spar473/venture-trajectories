@@ -10,8 +10,10 @@ export function Record() {
       <h1 tabIndex={-1}>Track record</h1>
       <p className="lead">{status_text}</p>
       <p className="s m">
-        Every shown AI Series A range is saved before two years pass, linked by SHA-256 hash. Four non-AI
-        startups have no saved range. Outcomes are checked after each startup reaches two years from Seed.
+        A public, dated log of every shown AI Series A range, saved before two years pass. With five ventures
+        and rates near 15 in 100, seeing none raise is quite likely even if the ranges are right, so this log
+        cannot prove they are honest. Hashes catch accidental edits; the public Git history is stronger
+        evidence.
       </p>
 
       <table className="stack">

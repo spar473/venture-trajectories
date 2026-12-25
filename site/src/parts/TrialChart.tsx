@@ -5,7 +5,7 @@ const ROW_H = 38;
 const TOP = 26;
 const BOTTOM = 48;
 
-/** Horizontal interval chart of all six tested methods (losers included), with folded table. */
+/** Horizontal interval chart of all six tested methods, with folded table. */
 export function TrialChart() {
   const narrow = useNarrow();
   const width = narrow ? 420 : 680;

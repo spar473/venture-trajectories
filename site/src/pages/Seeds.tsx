@@ -19,8 +19,8 @@ export function Seeds() {
     <>
       <h1 tabIndex={-1}>Recent New Zealand seeds</h1>
       <p className="lead">
-        Two separate views: outside AI group rates for Series A within two years, and named Venture Histories
-        matches.
+        See how much young New Zealand startups have raised, which earlier startups looked similar, and how
+        often AI seeds go on to raise a Series A.
       </p>
       <div className="bar">
         <label className="vh" htmlFor="seed-search">
