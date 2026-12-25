@@ -8,7 +8,7 @@ from pathlib import Path
 
 from trajectories import build
 from trajectories.files import read_json, write_json
-from trajectories.present import build_site_data, format_range_words, ranges_overlap
+from trajectories.present import build_site_data, format_range_words, place, ranges_overlap
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -22,6 +22,29 @@ def _build_real() -> dict:
         read_json(d / "coverage.json"),
         read_json(d / "record.json"),
     )
+
+
+def test_place_formatting() -> None:
+    assert (
+        place(
+            {
+                "place": "Wellington, New Zealand, and Seattle, US",
+                "city": "Wellington and Seattle",
+                "country": "NZ",
+            }
+        )
+        == "Wellington, New Zealand, and Seattle, US"
+    )
+    assert (
+        place({"city": "Founded in NZ, moving to Austin", "country": "NZ"})
+        == "Founded in NZ, moving to Austin"
+    )
+    assert place({"city": "Auckland, New Zealand", "country": "NZ"}) == "Auckland, New Zealand"
+    assert place({"city": "Sydney, Australia", "country": "AU"}) == "Sydney, Australia"
+    assert place({"city": "Christchurch", "country": "NZ"}) == "Christchurch, New Zealand"
+    assert place({"city": "Melbourne", "country": "AU"}) == "Melbourne, Australia"
+    by_id = {s["id"]: s for s in _build_real()["seeds"]}
+    assert by_id["nextwork"]["place"] == "Founded in NZ, moving to Austin"
 
 
 def test_site_data_builds_with_exact_eight_recent_seeds_and_no_names_in_slider() -> None:
