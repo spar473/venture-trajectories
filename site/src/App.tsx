@@ -1,9 +1,11 @@
 import { useEffect, useRef } from "react";
 import { seedById, site } from "./data";
 import { Compare } from "./pages/Compare";
+import { Method } from "./pages/Method";
 import { Missing } from "./pages/Missing";
 import { OneVenture } from "./pages/OneVenture";
 import { Range } from "./pages/Range";
+import { Record } from "./pages/Record";
 import { Seeds } from "./pages/Seeds";
 import { Tooltip } from "./parts/Tooltip";
 import { links, readRoute, useHash } from "./route";
@@ -76,6 +78,8 @@ export function App() {
         {seed && <OneVenture key={seed.id} seed={seed} />}
         {route.page === "compare" && <Compare ids={route.ids} />}
         {page === "range" && <Range />}
+        {page === "record" && <Record />}
+        {page === "method" && <Method />}
         {page === "missing" && <Missing />}
       </main>
       <footer>
