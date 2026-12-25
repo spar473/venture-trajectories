@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "venture-trajectories"
+version = "0.1.0"
+description = "Compare young startups with past seeds that raised a similar amount by the same age."
+requires-python = ">=3.12"
+dependencies = [
+    "jsonschema==4.26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.5",
+]
+research = [
+    "numpy==2.5.5",
+    "pandas==3.1.1",
+    "scipy==1.18.1",
+    "scikit-learn==1.9.0",
+    "matplotlib==3.11.2",
+    "nbformat==5.11.0",
+    "nbclient==0.11.0",
+    "ipykernel==7.4.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["trajectories*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
