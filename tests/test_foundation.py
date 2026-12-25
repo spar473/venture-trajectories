@@ -103,7 +103,7 @@ def test_files_roundtrip_and_errors(tmp_path: Path) -> None:
 
 def test_repository_budgets() -> None:
     tracked = _tracked_files()
-    tracked_top = {p.relative_to(ROOT).parts[0] for p in tracked if not p.name.startswith(".")}
+    tracked_top = {top for p in tracked if not (top := p.relative_to(ROOT).parts[0]).startswith(".")}
     assert len(tracked_top) <= TOP_LEVEL_LIMIT, sorted(tracked_top)
     assert len(tracked) <= TRACKED_FILES_LIMIT, f"{len(tracked)} tracked files"
 
