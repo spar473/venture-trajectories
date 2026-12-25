@@ -1,0 +1,42 @@
+# Data and wording licences
+
+This repository mixes code, written material, facts from Venture Histories, and
+summary numbers derived from two outside funding datasets. Different licences
+apply to each part.
+
+## Code (MIT)
+
+The Python package, site code, scripts and tests are under the MIT License. See
+`LICENSE`.
+
+## Wording and Venture Histories facts (CC BY 4.0)
+
+The wording on the site, `README.md`, `docs/`, `notebooks/`, and
+`data/histories.json` are under Creative Commons Attribution 4.0 International
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+When you reuse them, credit Venture Trajectories and link back to it, say what
+you changed, and keep the credit to Venture Histories
+(https://github.com/spar473/venture-histories) for the company facts in
+`data/histories.json`.
+
+`data/coverage.json` lists whether each recent venture is an AI company, with a
+link to the public report behind that call. Its wording and labels are under
+CC BY 4.0. The linked articles belong to their publishers.
+
+## Derived funding statistics (CC BY-NC 4.0)
+
+`data/ranges.json`, `data/trial.json`, and `data/record.json` are derived in
+part from a non-commercial dataset, so they are under Creative Commons
+Attribution-NonCommercial 4.0 International (CC BY-NC 4.0):
+https://creativecommons.org/licenses/by-nc/4.0/
+
+They do not include raw company rows from either outside file.
+
+## Outside dataset credits
+
+- AI Startup Funding Rounds 2021-2026: Fliar BI (2026), DOI
+  10.17632/p53tv2j78f.1, CC BY-NC 4.0.
+- Crunchbase 2013 Snapshot © 2013, CC BY.
+- Inter typeface on the site: SIL Open Font License
+  (https://github.com/rsms/inter).

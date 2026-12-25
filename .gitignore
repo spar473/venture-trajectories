@@ -1,0 +1,14 @@
+local/
+.claude/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+site/node_modules/
+site/dist/
+site/screens/
+site/src/generated/
+.venv/
