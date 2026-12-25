@@ -1,9 +1,10 @@
-"""Builds data/ranges.json from the AI funding file using the winning method in trial.json.
+"""Builds data/ranges.json from the AI funding file using the selected method in trial.json.
 
 Run: python -m trajectories.ranges --ai local/raw/ai_startup_funding_sample.csv
 """
 
 import argparse
+import math
 import sys
 from pathlib import Path
 from typing import Any
@@ -23,9 +24,14 @@ AGES_MONTHS = list(range(19))
 MIN_CELL_COUNT = 10
 
 
-def round_to_5(pct: float) -> int:
-    """Round a percentage (0 to 100) to the nearest 5."""
-    return int(max(0, min(100, 5 * round(pct / 5.0))))
+def round_down_5(pct: float) -> int:
+    """Round a percentage (0 to 100) down to a multiple of 5."""
+    return int(max(0, min(100, 5 * math.floor(pct / 5.0))))
+
+
+def round_up_5(pct: float) -> int:
+    """Round a percentage (0 to 100) up to a multiple of 5."""
+    return int(max(0, min(100, 5 * math.ceil(pct / 5.0))))
 
 
 def count_missing_series_a(csv_path: str | Path) -> dict[str, int]:
@@ -77,12 +83,15 @@ def build_ranges_data(
             if n_grp < MIN_CELL_COUNT:
                 row.append({"group_size": n_grp, "suppressed": True, "low_pct": None, "high_pct": None})
             else:
+                raw_lo, raw_hi = min(pl.low, pu.low) * 100.0, max(pl.high, pu.high) * 100.0
                 row.append(
                     {
                         "group_size": n_grp,
                         "suppressed": False,
-                        "low_pct": round_to_5(min(pl.low, pu.low) * 100.0),
-                        "high_pct": max(5, round_to_5(max(pl.high, pu.high) * 100.0)),
+                        "low_pct": round_down_5(raw_lo),
+                        "high_pct": max(5, round_up_5(raw_hi)),
+                        "raw_low_pct": round(raw_lo, 2),
+                        "raw_high_pct": round(raw_hi, 2),
                         "labelled_rate_pct": round(pl.rate * 100.0, 1),
                         "unlabelled_rate_pct": round(pu.rate * 100.0, 1),
                     }
@@ -103,7 +112,7 @@ def build_ranges_data(
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Write data/ranges.json using the winning method.")
+    parser = argparse.ArgumentParser(description="Write data/ranges.json using the selected method.")
     parser.add_argument("--ai", type=Path, default=DEFAULT_AI)
     parser.add_argument("--trial", type=Path, default=TRIAL_PATH)
     parser.add_argument("--output", type=Path, default=OUTPUT)
