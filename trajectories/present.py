@@ -6,6 +6,7 @@ from .dates import as_day, in_words, months_between, precision
 from .match import find_look_alikes, raised_by, seed_summary
 
 MIN_GROUP_SIZE = 100
+COUNTRY = {"NZ": "New Zealand", "AU": "Australia"}
 # Mirrors score.METHOD_ORDER so present.py stays free of numpy/scipy imports.
 RANGE_ORDER = ("average", "size_band", "weighted", "monthly", "flow", "trajectory")
 METHOD_LABELS = {
@@ -36,6 +37,14 @@ def format_range_words(low_pct: int, high_pct: int, group_size: int, method: str
     n_approx = max(10, 10 * round(group_size / 10))
     who = "AI seeds at this age" if method == "average" else "similar AI seeds"
     return short, f"Of about {n_approx} {who}, roughly {short} raised a Series A within two years."
+
+
+def place(v: dict[str, Any]) -> str:
+    """Format venture location without repeating the country when city already names it."""
+    if v.get("place"):
+        return str(v["place"])
+    country = COUNTRY[v["country"]]
+    return v["city"] if country in v["city"] or "NZ" in v["city"] else f"{v['city']}, {country}"
 
 
 def _holdback(code: str, reason: str, **extra: Any) -> dict[str, Any]:
@@ -140,16 +149,16 @@ def _compare_ages(v: dict[str, Any], info: dict[str, Any], ctx: tuple[Any, ...])
             )
         else:
             vals, gap = (age, None, "Not reached yet", None), f"{round(live)} months since seed"
-        age_m, usd_m, usd_t, lk_n = vals
-        out[key] = dict(
-            reached=ok,
-            age_months=age_m,
-            raised_usd_m=usd_m,
-            raised_text=usd_t,
-            look_alike_count=lk_n,
-            gap_text=gap,
-            range=rng,
+        cols = (
+            "reached",
+            "age_months",
+            "raised_usd_m",
+            "raised_text",
+            "look_alike_count",
+            "gap_text",
+            "range",
         )
+        out[key] = dict(zip(cols, (ok, *vals, gap, rng), strict=True))
     return out
 
 
@@ -182,7 +191,7 @@ def _seed_entry(v: dict[str, Any], info: dict[str, Any], ctx: tuple[Any, ...]) -
     alike, ce = find_look_alikes(v, all_v, as_of), cov.get(v["id"], {})
     entry = _base_entry(v, info, ctx)
     age_r = round(entry["age_months"])
-    entry["what"], entry["place"] = v["what"], v.get("place") or f"{v['city']}, New Zealand"
+    entry["what"], entry["place"] = v["what"], place(v)
     entry["seed_date_words"], entry["seed_usd_m"] = in_words(info["seed_date"]), info["seed_usd_m"]
     entry["age_words"] = f"{age_r} month{'' if age_r == 1 else 's'}"
     entry["is_ai"], entry["ai_reason"] = bool(ce.get("is_ai", False)), ce.get("reason", "")
@@ -198,12 +207,8 @@ def _slider_data(ranges: dict[str, Any]) -> dict[str, Any]:
         if ranges["method"] == "average"
         else "Move the slider to see how the group range changes."
     )
-    return {
-        "sizes_usd_m": ranges["sizes_usd_m"],
-        "ages_months": ranges["ages_months"],
-        "note": note,
-        "cells": cells,
-    }
+    sz, ag = ranges["sizes_usd_m"], ranges["ages_months"]
+    return {"sizes_usd_m": sz, "ages_months": ag, "note": note, "cells": cells}
 
 
 def _method_data(trial: dict[str, Any]) -> dict[str, Any]:
@@ -213,13 +218,11 @@ def _method_data(trial: dict[str, Any]) -> dict[str, Any]:
         {"id": m, "label": METHOD_LABELS[m], "cb": cb0["methods"][m], "ai": ai0["methods"][m]}
         for m in RANGE_ORDER
     ]
+    ts = trial["trajectory_steps"]
     out = {"winner": trial["winner"], "winner_label": METHOD_LABELS[trial["winner"]]}
     out.update({"cb_n": cb0["n"], "cb_raises": cb0["raises"], "ai_n": ai0["n"], "ai_raises": ai0["raises"]})
     out.update({"rows": rows, "decisions": trial["decisions"]})
-    out["steps_cb"], out["steps_ai"] = (
-        trial["trajectory_steps"]["crunchbase2013"],
-        trial["trajectory_steps"]["ai_2021_2026"],
-    )
+    out["steps_cb"], out["steps_ai"] = ts["crunchbase2013"], ts["ai_2021_2026"]
     return out
 
 
@@ -279,15 +282,10 @@ def build_site_data(
         caution,
     )
     out["method_winner"], out["method_label"] = ranges["method"], METHOD_LABELS[ranges["method"]]
-    out["industries"], out["seeds"], out["past_seeds"] = (
-        sorted({s["industry"] for s in seeds}),
-        seeds,
-        past_seeds,
-    )
+    inds = sorted({s["industry"] for s in seeds})
+    out["industries"], out["seeds"], out["past_seeds"] = inds, seeds, past_seeds
     out["compare_peers"], out["slider"] = peers, _slider_data(ranges)
     out["record"] = {"any_checked": any_checked, "status_text": status, "entries": entries}
-    out["method"], out["issues_url"] = (
-        _method_data(trial),
-        "https://github.com/spar473/venture-trajectories/issues",
-    )
+    url = "https://github.com/spar473/venture-trajectories/issues"
+    out["method"], out["issues_url"] = _method_data(trial), url
     return out
