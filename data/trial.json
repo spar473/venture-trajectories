@@ -1,0 +1,3103 @@
+{
+  "command": "python -m trajectories.trial --cb local/raw/crunchbase2013 --ai local/raw/ai_startup_funding_sample.csv",
+  "seed": 0,
+  "raw_fingerprints": {
+    "crunchbase_objects_sha256": "89d3d024f6b9c3c6b1360cb163f90a842ca298cf9cf9b3efd92b152763e43de7",
+    "crunchbase_rounds_sha256": "f622ea495d1909cfb347635edd4ccee52d91da7936e579380e34b4f95c8f5643",
+    "ai_rounds_sha256": "bdc07c3f1dfebff3706d7370a94d9b5f42fd94231e9fb7e5a93958351a90f5a1"
+  },
+  "pass_marks": {
+    "min_brier_gain_pct": 2.0,
+    "min_calibration_coverage": 0.85,
+    "min_raises_to_judge": 50,
+    "bootstrap_draws": 1000,
+    "calibration_groups_per_year": 5
+  },
+  "baselines": {
+    "cb_usable": 4458,
+    "cb_test_2010_2011": 2480,
+    "cb_brier_gains_pct": {
+      "3": -32.1,
+      "10": -6.0,
+      "40": 1.9,
+      "100": 4.2,
+      "band": 4.3
+    },
+    "ai_contented_labelled": "12 of 201",
+    "ai_contented_with_unlabelled": "22 of 196"
+  },
+  "winner": "average",
+  "decisions": [
+    {
+      "method": "size_band",
+      "passed": false,
+      "beats_average": true,
+      "honest_ranges": false,
+      "holds_both_files": true,
+      "replaced_winner": false
+    },
+    {
+      "method": "weighted",
+      "passed": false,
+      "beats_average": true,
+      "honest_ranges": false,
+      "holds_both_files": true,
+      "replaced_winner": false
+    },
+    {
+      "method": "monthly",
+      "passed": false,
+      "beats_average": true,
+      "honest_ranges": false,
+      "holds_both_files": true,
+      "replaced_winner": false
+    },
+    {
+      "method": "flow",
+      "passed": false,
+      "beats_average": false,
+      "honest_ranges": false,
+      "holds_both_files": true,
+      "replaced_winner": false
+    },
+    {
+      "method": "trajectory",
+      "passed": false,
+      "beats_average": true,
+      "honest_ranges": false,
+      "holds_both_files": true,
+      "replaced_winner": false
+    }
+  ],
+  "datasets": {
+    "crunchbase2013": {
+      "labelled": {
+        "age_0": {
+          "n": 2480,
+          "raises": 326,
+          "rate": 0.1315,
+          "methods": {
+            "average": {
+              "brier": 0.11852,
+              "vs_average": {
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              },
+              "calibration": {
+                "groups_inside": 3,
+                "groups_total": 10,
+                "coverage": 0.3
+              },
+              "by_year": {
+                "2010": {
+                  "n": 933,
+                  "raises": 161,
+                  "judgable": true,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                },
+                "2011": {
+                  "n": 1547,
+                  "raises": 165,
+                  "judgable": true,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                }
+              },
+              "non_us": {
+                "n": 1084,
+                "raises": 85,
+                "judgable": true,
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              }
+            },
+            "size_band": {
+              "brier": 0.11096,
+              "vs_average": {
+                "gain_pct": 6.38,
+                "low_pct": 5.0,
+                "high_pct": 7.63
+              },
+              "calibration": {
+                "groups_inside": 4,
+                "groups_total": 10,
+                "coverage": 0.4
+              },
+              "by_year": {
+                "2010": {
+                  "n": 933,
+                  "raises": 161,
+                  "judgable": true,
+                  "gain_pct": 7.81,
+                  "low_pct": 5.76,
+                  "high_pct": 9.72
+                },
+                "2011": {
+                  "n": 1547,
+                  "raises": 165,
+                  "judgable": true,
+                  "gain_pct": 5.16,
+                  "low_pct": 3.3,
+                  "high_pct": 7.02
+                }
+              },
+              "non_us": {
+                "n": 1084,
+                "raises": 85,
+                "judgable": true,
+                "gain_pct": 10.24,
+                "low_pct": 7.72,
+                "high_pct": 12.89
+              }
+            },
+            "weighted": {
+              "brier": 0.11454,
+              "vs_average": {
+                "gain_pct": 3.36,
+                "low_pct": 2.24,
+                "high_pct": 4.44
+              },
+              "calibration": {
+                "groups_inside": 1,
+                "groups_total": 10,
+                "coverage": 0.1
+              },
+              "by_year": {
+                "2010": {
+                  "n": 933,
+                  "raises": 161,
+                  "judgable": true,
+                  "gain_pct": 4.51,
+                  "low_pct": 3.2,
+                  "high_pct": 5.75
+                },
+                "2011": {
+                  "n": 1547,
+                  "raises": 165,
+                  "judgable": true,
+                  "gain_pct": 2.38,
+                  "low_pct": 0.56,
+                  "high_pct": 4.09
+                }
+              },
+              "non_us": {
+                "n": 1084,
+                "raises": 85,
+                "judgable": true,
+                "gain_pct": 3.83,
+                "low_pct": 2.02,
+                "high_pct": 5.68
+              }
+            },
+            "monthly": {
+              "brier": 0.11185,
+              "vs_average": {
+                "gain_pct": 5.63,
+                "low_pct": 4.35,
+                "high_pct": 6.79
+              },
+              "calibration": {
+                "groups_inside": 2,
+                "groups_total": 10,
+                "coverage": 0.2
+              },
+              "by_year": {
+                "2010": {
+                  "n": 933,
+                  "raises": 161,
+                  "judgable": true,
+                  "gain_pct": 6.87,
+                  "low_pct": 5.21,
+                  "high_pct": 8.48
+                },
+                "2011": {
+                  "n": 1547,
+                  "raises": 165,
+                  "judgable": true,
+                  "gain_pct": 4.56,
+                  "low_pct": 2.71,
+                  "high_pct": 6.43
+                }
+              },
+              "non_us": {
+                "n": 1084,
+                "raises": 85,
+                "judgable": true,
+                "gain_pct": 8.84,
+                "low_pct": 6.78,
+                "high_pct": 11.2
+              }
+            },
+            "flow": {
+              "brier": 0.11648,
+              "vs_average": {
+                "gain_pct": 1.72,
+                "low_pct": 1.23,
+                "high_pct": 2.26
+              },
+              "calibration": {
+                "groups_inside": 4,
+                "groups_total": 10,
+                "coverage": 0.4
+              },
+              "by_year": {
+                "2010": {
+                  "n": 933,
+                  "raises": 161,
+                  "judgable": true,
+                  "gain_pct": 1.33,
+                  "low_pct": 0.51,
+                  "high_pct": 2.22
+                },
+                "2011": {
+                  "n": 1547,
+                  "raises": 165,
+                  "judgable": true,
+                  "gain_pct": 2.06,
+                  "low_pct": 1.61,
+                  "high_pct": 2.6
+                }
+              },
+              "non_us": {
+                "n": 1084,
+                "raises": 85,
+                "judgable": true,
+                "gain_pct": 5.03,
+                "low_pct": 4.1,
+                "high_pct": 6.22
+              }
+            },
+            "trajectory": {
+              "brier": 0.11243,
+              "vs_average": {
+                "gain_pct": 5.14,
+                "low_pct": 3.45,
+                "high_pct": 6.71
+              },
+              "calibration": {
+                "groups_inside": 2,
+                "groups_total": 10,
+                "coverage": 0.2
+              },
+              "by_year": {
+                "2010": {
+                  "n": 933,
+                  "raises": 161,
+                  "judgable": true,
+                  "gain_pct": 6.85,
+                  "low_pct": 5.16,
+                  "high_pct": 8.72
+                },
+                "2011": {
+                  "n": 1547,
+                  "raises": 165,
+                  "judgable": true,
+                  "gain_pct": 3.67,
+                  "low_pct": 1.14,
+                  "high_pct": 6.3
+                }
+              },
+              "non_us": {
+                "n": 1084,
+                "raises": 85,
+                "judgable": true,
+                "gain_pct": 15.91,
+                "low_pct": 12.79,
+                "high_pct": 19.64
+              }
+            }
+          }
+        },
+        "age_6": {
+          "n": 2409,
+          "raises": 277,
+          "rate": 0.115,
+          "methods": {
+            "average": {
+              "brier": 0.10386,
+              "vs_average": {
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              },
+              "calibration": {
+                "groups_inside": 3,
+                "groups_total": 10,
+                "coverage": 0.3
+              },
+              "by_year": {
+                "2010": {
+                  "n": 905,
+                  "raises": 139,
+                  "judgable": true,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                },
+                "2011": {
+                  "n": 1504,
+                  "raises": 138,
+                  "judgable": true,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                }
+              },
+              "non_us": {
+                "n": 1063,
+                "raises": 77,
+                "judgable": true,
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              }
+            },
+            "size_band": {
+              "brier": 0.09835,
+              "vs_average": {
+                "gain_pct": 5.31,
+                "low_pct": 3.92,
+                "high_pct": 6.67
+              },
+              "calibration": {
+                "groups_inside": 5,
+                "groups_total": 10,
+                "coverage": 0.5
+              },
+              "by_year": {
+                "2010": {
+                  "n": 905,
+                  "raises": 139,
+                  "judgable": true,
+                  "gain_pct": 6.81,
+                  "low_pct": 4.86,
+                  "high_pct": 8.85
+                },
+                "2011": {
+                  "n": 1504,
+                  "raises": 138,
+                  "judgable": true,
+                  "gain_pct": 3.96,
+                  "low_pct": 2.06,
+                  "high_pct": 5.9
+                }
+              },
+              "non_us": {
+                "n": 1063,
+                "raises": 77,
+                "judgable": true,
+                "gain_pct": 8.25,
+                "low_pct": 5.67,
+                "high_pct": 10.72
+              }
+            },
+            "weighted": {
+              "brier": 0.10001,
+              "vs_average": {
+                "gain_pct": 3.71,
+                "low_pct": 2.43,
+                "high_pct": 4.92
+              },
+              "calibration": {
+                "groups_inside": 2,
+                "groups_total": 10,
+                "coverage": 0.2
+              },
+              "by_year": {
+                "2010": {
+                  "n": 905,
+                  "raises": 139,
+                  "judgable": true,
+                  "gain_pct": 5.4,
+                  "low_pct": 3.64,
+                  "high_pct": 6.94
+                },
+                "2011": {
+                  "n": 1504,
+                  "raises": 138,
+                  "judgable": true,
+                  "gain_pct": 2.2,
+                  "low_pct": 0.26,
+                  "high_pct": 4.06
+                }
+              },
+              "non_us": {
+                "n": 1063,
+                "raises": 77,
+                "judgable": true,
+                "gain_pct": 4.3,
+                "low_pct": 2.18,
+                "high_pct": 6.2
+              }
+            },
+            "monthly": {
+              "brier": 0.09939,
+              "vs_average": {
+                "gain_pct": 4.31,
+                "low_pct": 2.89,
+                "high_pct": 5.7
+              },
+              "calibration": {
+                "groups_inside": 3,
+                "groups_total": 10,
+                "coverage": 0.3
+              },
+              "by_year": {
+                "2010": {
+                  "n": 905,
+                  "raises": 139,
+                  "judgable": true,
+                  "gain_pct": 6.51,
+                  "low_pct": 4.76,
+                  "high_pct": 8.26
+                },
+                "2011": {
+                  "n": 1504,
+                  "raises": 138,
+                  "judgable": true,
+                  "gain_pct": 2.34,
+                  "low_pct": 0.13,
+                  "high_pct": 4.46
+                }
+              },
+              "non_us": {
+                "n": 1063,
+                "raises": 77,
+                "judgable": true,
+                "gain_pct": 6.0,
+                "low_pct": 3.59,
+                "high_pct": 8.27
+              }
+            },
+            "flow": {
+              "brier": 0.10326,
+              "vs_average": {
+                "gain_pct": 0.58,
+                "low_pct": 0.34,
+                "high_pct": 0.83
+              },
+              "calibration": {
+                "groups_inside": 3,
+                "groups_total": 10,
+                "coverage": 0.3
+              },
+              "by_year": {
+                "2010": {
+                  "n": 905,
+                  "raises": 139,
+                  "judgable": true,
+                  "gain_pct": 0.45,
+                  "low_pct": -0.01,
+                  "high_pct": 0.95
+                },
+                "2011": {
+                  "n": 1504,
+                  "raises": 138,
+                  "judgable": true,
+                  "gain_pct": 0.69,
+                  "low_pct": 0.5,
+                  "high_pct": 0.93
+                }
+              },
+              "non_us": {
+                "n": 1063,
+                "raises": 77,
+                "judgable": true,
+                "gain_pct": 1.98,
+                "low_pct": 1.47,
+                "high_pct": 2.64
+              }
+            },
+            "trajectory": {
+              "brier": 0.0989,
+              "vs_average": {
+                "gain_pct": 4.78,
+                "low_pct": 2.86,
+                "high_pct": 6.55
+              },
+              "calibration": {
+                "groups_inside": 3,
+                "groups_total": 10,
+                "coverage": 0.3
+              },
+              "by_year": {
+                "2010": {
+                  "n": 905,
+                  "raises": 139,
+                  "judgable": true,
+                  "gain_pct": 8.59,
+                  "low_pct": 6.24,
+                  "high_pct": 10.82
+                },
+                "2011": {
+                  "n": 1504,
+                  "raises": 138,
+                  "judgable": true,
+                  "gain_pct": 1.36,
+                  "low_pct": -1.53,
+                  "high_pct": 3.95
+                }
+              },
+              "non_us": {
+                "n": 1063,
+                "raises": 77,
+                "judgable": true,
+                "gain_pct": 13.85,
+                "low_pct": 10.97,
+                "high_pct": 17.57
+              }
+            }
+          }
+        },
+        "age_12": {
+          "n": 2284,
+          "raises": 181,
+          "rate": 0.0792,
+          "methods": {
+            "average": {
+              "brier": 0.07384,
+              "vs_average": {
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              },
+              "calibration": {
+                "groups_inside": 4,
+                "groups_total": 10,
+                "coverage": 0.4
+              },
+              "by_year": {
+                "2010": {
+                  "n": 843,
+                  "raises": 87,
+                  "judgable": true,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                },
+                "2011": {
+                  "n": 1441,
+                  "raises": 94,
+                  "judgable": true,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                }
+              },
+              "non_us": {
+                "n": 1026,
+                "raises": 55,
+                "judgable": true,
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              }
+            },
+            "size_band": {
+              "brier": 0.07134,
+              "vs_average": {
+                "gain_pct": 3.38,
+                "low_pct": 2.05,
+                "high_pct": 4.68
+              },
+              "calibration": {
+                "groups_inside": 6,
+                "groups_total": 10,
+                "coverage": 0.6
+              },
+              "by_year": {
+                "2010": {
+                  "n": 843,
+                  "raises": 87,
+                  "judgable": true,
+                  "gain_pct": 4.28,
+                  "low_pct": 2.29,
+                  "high_pct": 6.19
+                },
+                "2011": {
+                  "n": 1441,
+                  "raises": 94,
+                  "judgable": true,
+                  "gain_pct": 2.61,
+                  "low_pct": 0.69,
+                  "high_pct": 4.27
+                }
+              },
+              "non_us": {
+                "n": 1026,
+                "raises": 55,
+                "judgable": true,
+                "gain_pct": 3.42,
+                "low_pct": 1.34,
+                "high_pct": 5.58
+              }
+            },
+            "weighted": {
+              "brier": 0.07173,
+              "vs_average": {
+                "gain_pct": 2.86,
+                "low_pct": 1.57,
+                "high_pct": 4.03
+              },
+              "calibration": {
+                "groups_inside": 5,
+                "groups_total": 10,
+                "coverage": 0.5
+              },
+              "by_year": {
+                "2010": {
+                  "n": 843,
+                  "raises": 87,
+                  "judgable": true,
+                  "gain_pct": 4.23,
+                  "low_pct": 2.43,
+                  "high_pct": 5.77
+                },
+                "2011": {
+                  "n": 1441,
+                  "raises": 94,
+                  "judgable": true,
+                  "gain_pct": 1.69,
+                  "low_pct": -0.1,
+                  "high_pct": 3.23
+                }
+              },
+              "non_us": {
+                "n": 1026,
+                "raises": 55,
+                "judgable": true,
+                "gain_pct": 2.13,
+                "low_pct": 0.37,
+                "high_pct": 3.91
+              }
+            },
+            "monthly": {
+              "brier": 0.07168,
+              "vs_average": {
+                "gain_pct": 2.93,
+                "low_pct": 1.49,
+                "high_pct": 4.26
+              },
+              "calibration": {
+                "groups_inside": 4,
+                "groups_total": 10,
+                "coverage": 0.4
+              },
+              "by_year": {
+                "2010": {
+                  "n": 843,
+                  "raises": 87,
+                  "judgable": true,
+                  "gain_pct": 4.35,
+                  "low_pct": 2.52,
+                  "high_pct": 6.09
+                },
+                "2011": {
+                  "n": 1441,
+                  "raises": 94,
+                  "judgable": true,
+                  "gain_pct": 1.69,
+                  "low_pct": -0.54,
+                  "high_pct": 3.63
+                }
+              },
+              "non_us": {
+                "n": 1026,
+                "raises": 55,
+                "judgable": true,
+                "gain_pct": 2.33,
+                "low_pct": 0.29,
+                "high_pct": 4.41
+              }
+            },
+            "flow": {
+              "brier": 0.07367,
+              "vs_average": {
+                "gain_pct": 0.23,
+                "low_pct": 0.11,
+                "high_pct": 0.36
+              },
+              "calibration": {
+                "groups_inside": 3,
+                "groups_total": 10,
+                "coverage": 0.3
+              },
+              "by_year": {
+                "2010": {
+                  "n": 843,
+                  "raises": 87,
+                  "judgable": true,
+                  "gain_pct": 0.11,
+                  "low_pct": -0.08,
+                  "high_pct": 0.36
+                },
+                "2011": {
+                  "n": 1441,
+                  "raises": 94,
+                  "judgable": true,
+                  "gain_pct": 0.32,
+                  "low_pct": 0.19,
+                  "high_pct": 0.48
+                }
+              },
+              "non_us": {
+                "n": 1026,
+                "raises": 55,
+                "judgable": true,
+                "gain_pct": 0.62,
+                "low_pct": 0.36,
+                "high_pct": 0.92
+              }
+            },
+            "trajectory": {
+              "brier": 0.0717,
+              "vs_average": {
+                "gain_pct": 2.9,
+                "low_pct": 0.99,
+                "high_pct": 4.66
+              },
+              "calibration": {
+                "groups_inside": 4,
+                "groups_total": 10,
+                "coverage": 0.4
+              },
+              "by_year": {
+                "2010": {
+                  "n": 843,
+                  "raises": 87,
+                  "judgable": true,
+                  "gain_pct": 6.14,
+                  "low_pct": 3.5,
+                  "high_pct": 8.6
+                },
+                "2011": {
+                  "n": 1441,
+                  "raises": 94,
+                  "judgable": true,
+                  "gain_pct": 0.11,
+                  "low_pct": -2.7,
+                  "high_pct": 2.67
+                }
+              },
+              "non_us": {
+                "n": 1026,
+                "raises": 55,
+                "judgable": true,
+                "gain_pct": 7.29,
+                "low_pct": 4.82,
+                "high_pct": 10.59
+              }
+            }
+          }
+        }
+      },
+      "with_unlabelled": {
+        "age_0": {
+          "n": 2480,
+          "raises": 440,
+          "rate": 0.1774,
+          "methods": {
+            "average": {
+              "brier": 0.14725,
+              "vs_average": {
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              },
+              "calibration": {
+                "groups_inside": 1,
+                "groups_total": 10,
+                "coverage": 0.1
+              },
+              "by_year": {
+                "2010": {
+                  "n": 933,
+                  "raises": 200,
+                  "judgable": true,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                },
+                "2011": {
+                  "n": 1547,
+                  "raises": 240,
+                  "judgable": true,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                }
+              },
+              "non_us": {
+                "n": 1084,
+                "raises": 114,
+                "judgable": true,
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              }
+            },
+            "size_band": {
+              "brier": 0.13624,
+              "vs_average": {
+                "gain_pct": 7.47,
+                "low_pct": 6.09,
+                "high_pct": 8.75
+              },
+              "calibration": {
+                "groups_inside": 7,
+                "groups_total": 10,
+                "coverage": 0.7
+              },
+              "by_year": {
+                "2010": {
+                  "n": 933,
+                  "raises": 200,
+                  "judgable": true,
+                  "gain_pct": 8.46,
+                  "low_pct": 6.45,
+                  "high_pct": 10.34
+                },
+                "2011": {
+                  "n": 1547,
+                  "raises": 240,
+                  "judgable": true,
+                  "gain_pct": 6.72,
+                  "low_pct": 4.94,
+                  "high_pct": 8.48
+                }
+              },
+              "non_us": {
+                "n": 1084,
+                "raises": 114,
+                "judgable": true,
+                "gain_pct": 10.55,
+                "low_pct": 8.19,
+                "high_pct": 12.88
+              }
+            },
+            "weighted": {
+              "brier": 0.13974,
+              "vs_average": {
+                "gain_pct": 5.1,
+                "low_pct": 3.93,
+                "high_pct": 6.2
+              },
+              "calibration": {
+                "groups_inside": 4,
+                "groups_total": 10,
+                "coverage": 0.4
+              },
+              "by_year": {
+                "2010": {
+                  "n": 933,
+                  "raises": 200,
+                  "judgable": true,
+                  "gain_pct": 5.49,
+                  "low_pct": 4.29,
+                  "high_pct": 6.7
+                },
+                "2011": {
+                  "n": 1547,
+                  "raises": 240,
+                  "judgable": true,
+                  "gain_pct": 4.81,
+                  "low_pct": 3.1,
+                  "high_pct": 6.47
+                }
+              },
+              "non_us": {
+                "n": 1084,
+                "raises": 114,
+                "judgable": true,
+                "gain_pct": 5.22,
+                "low_pct": 3.54,
+                "high_pct": 6.89
+              }
+            },
+            "monthly": {
+              "brier": 0.13794,
+              "vs_average": {
+                "gain_pct": 6.32,
+                "low_pct": 5.02,
+                "high_pct": 7.57
+              },
+              "calibration": {
+                "groups_inside": 4,
+                "groups_total": 10,
+                "coverage": 0.4
+              },
+              "by_year": {
+                "2010": {
+                  "n": 933,
+                  "raises": 200,
+                  "judgable": true,
+                  "gain_pct": 6.96,
+                  "low_pct": 5.46,
+                  "high_pct": 8.47
+                },
+                "2011": {
+                  "n": 1547,
+                  "raises": 240,
+                  "judgable": true,
+                  "gain_pct": 5.83,
+                  "low_pct": 3.93,
+                  "high_pct": 7.72
+                }
+              },
+              "non_us": {
+                "n": 1084,
+                "raises": 114,
+                "judgable": true,
+                "gain_pct": 8.6,
+                "low_pct": 6.6,
+                "high_pct": 10.7
+              }
+            },
+            "flow": {
+              "brier": 0.1464,
+              "vs_average": {
+                "gain_pct": 0.58,
+                "low_pct": 0.28,
+                "high_pct": 0.91
+              },
+              "calibration": {
+                "groups_inside": 1,
+                "groups_total": 10,
+                "coverage": 0.1
+              },
+              "by_year": {
+                "2010": {
+                  "n": 933,
+                  "raises": 200,
+                  "judgable": true,
+                  "gain_pct": 0.31,
+                  "low_pct": -0.26,
+                  "high_pct": 0.93
+                },
+                "2011": {
+                  "n": 1547,
+                  "raises": 240,
+                  "judgable": true,
+                  "gain_pct": 0.78,
+                  "low_pct": 0.55,
+                  "high_pct": 1.03
+                }
+              },
+              "non_us": {
+                "n": 1084,
+                "raises": 114,
+                "judgable": true,
+                "gain_pct": 2.85,
+                "low_pct": 2.24,
+                "high_pct": 3.61
+              }
+            },
+            "trajectory": {
+              "brier": 0.13703,
+              "vs_average": {
+                "gain_pct": 6.94,
+                "low_pct": 5.3,
+                "high_pct": 8.42
+              },
+              "calibration": {
+                "groups_inside": 4,
+                "groups_total": 10,
+                "coverage": 0.4
+              },
+              "by_year": {
+                "2010": {
+                  "n": 933,
+                  "raises": 200,
+                  "judgable": true,
+                  "gain_pct": 7.49,
+                  "low_pct": 5.77,
+                  "high_pct": 9.27
+                },
+                "2011": {
+                  "n": 1547,
+                  "raises": 240,
+                  "judgable": true,
+                  "gain_pct": 6.51,
+                  "low_pct": 4.12,
+                  "high_pct": 8.98
+                }
+              },
+              "non_us": {
+                "n": 1084,
+                "raises": 114,
+                "judgable": true,
+                "gain_pct": 14.45,
+                "low_pct": 11.67,
+                "high_pct": 17.59
+              }
+            }
+          }
+        },
+        "age_6": {
+          "n": 2385,
+          "raises": 367,
+          "rate": 0.1539,
+          "methods": {
+            "average": {
+              "brier": 0.13067,
+              "vs_average": {
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              },
+              "calibration": {
+                "groups_inside": 2,
+                "groups_total": 10,
+                "coverage": 0.2
+              },
+              "by_year": {
+                "2010": {
+                  "n": 898,
+                  "raises": 171,
+                  "judgable": true,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                },
+                "2011": {
+                  "n": 1487,
+                  "raises": 196,
+                  "judgable": true,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                }
+              },
+              "non_us": {
+                "n": 1059,
+                "raises": 102,
+                "judgable": true,
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              }
+            },
+            "size_band": {
+              "brier": 0.12188,
+              "vs_average": {
+                "gain_pct": 6.73,
+                "low_pct": 5.33,
+                "high_pct": 8.14
+              },
+              "calibration": {
+                "groups_inside": 8,
+                "groups_total": 10,
+                "coverage": 0.8
+              },
+              "by_year": {
+                "2010": {
+                  "n": 898,
+                  "raises": 171,
+                  "judgable": true,
+                  "gain_pct": 7.66,
+                  "low_pct": 5.71,
+                  "high_pct": 9.73
+                },
+                "2011": {
+                  "n": 1487,
+                  "raises": 196,
+                  "judgable": true,
+                  "gain_pct": 5.98,
+                  "low_pct": 4.07,
+                  "high_pct": 7.77
+                }
+              },
+              "non_us": {
+                "n": 1059,
+                "raises": 102,
+                "judgable": true,
+                "gain_pct": 8.91,
+                "low_pct": 6.3,
+                "high_pct": 11.53
+              }
+            },
+            "weighted": {
+              "brier": 0.12348,
+              "vs_average": {
+                "gain_pct": 5.5,
+                "low_pct": 4.25,
+                "high_pct": 6.74
+              },
+              "calibration": {
+                "groups_inside": 5,
+                "groups_total": 10,
+                "coverage": 0.5
+              },
+              "by_year": {
+                "2010": {
+                  "n": 898,
+                  "raises": 171,
+                  "judgable": true,
+                  "gain_pct": 6.59,
+                  "low_pct": 4.83,
+                  "high_pct": 8.28
+                },
+                "2011": {
+                  "n": 1487,
+                  "raises": 196,
+                  "judgable": true,
+                  "gain_pct": 4.63,
+                  "low_pct": 2.77,
+                  "high_pct": 6.29
+                }
+              },
+              "non_us": {
+                "n": 1059,
+                "raises": 102,
+                "judgable": true,
+                "gain_pct": 5.72,
+                "low_pct": 3.65,
+                "high_pct": 7.78
+              }
+            },
+            "monthly": {
+              "brier": 0.12341,
+              "vs_average": {
+                "gain_pct": 5.56,
+                "low_pct": 4.15,
+                "high_pct": 7.02
+              },
+              "calibration": {
+                "groups_inside": 4,
+                "groups_total": 10,
+                "coverage": 0.4
+              },
+              "by_year": {
+                "2010": {
+                  "n": 898,
+                  "raises": 171,
+                  "judgable": true,
+                  "gain_pct": 6.86,
+                  "low_pct": 5.14,
+                  "high_pct": 8.58
+                },
+                "2011": {
+                  "n": 1487,
+                  "raises": 196,
+                  "judgable": true,
+                  "gain_pct": 4.52,
+                  "low_pct": 2.3,
+                  "high_pct": 6.41
+                }
+              },
+              "non_us": {
+                "n": 1059,
+                "raises": 102,
+                "judgable": true,
+                "gain_pct": 6.36,
+                "low_pct": 4.14,
+                "high_pct": 8.64
+              }
+            },
+            "flow": {
+              "brier": 0.13058,
+              "vs_average": {
+                "gain_pct": 0.07,
+                "low_pct": -0.07,
+                "high_pct": 0.22
+              },
+              "calibration": {
+                "groups_inside": 2,
+                "groups_total": 10,
+                "coverage": 0.2
+              },
+              "by_year": {
+                "2010": {
+                  "n": 898,
+                  "raises": 171,
+                  "judgable": true,
+                  "gain_pct": 0.04,
+                  "low_pct": -0.25,
+                  "high_pct": 0.39
+                },
+                "2011": {
+                  "n": 1487,
+                  "raises": 196,
+                  "judgable": true,
+                  "gain_pct": 0.1,
+                  "low_pct": 0.02,
+                  "high_pct": 0.19
+                }
+              },
+              "non_us": {
+                "n": 1059,
+                "raises": 102,
+                "judgable": true,
+                "gain_pct": 0.82,
+                "low_pct": 0.53,
+                "high_pct": 1.15
+              }
+            },
+            "trajectory": {
+              "brier": 0.12233,
+              "vs_average": {
+                "gain_pct": 6.38,
+                "low_pct": 4.78,
+                "high_pct": 8.15
+              },
+              "calibration": {
+                "groups_inside": 4,
+                "groups_total": 10,
+                "coverage": 0.4
+              },
+              "by_year": {
+                "2010": {
+                  "n": 898,
+                  "raises": 171,
+                  "judgable": true,
+                  "gain_pct": 9.12,
+                  "low_pct": 6.87,
+                  "high_pct": 11.42
+                },
+                "2011": {
+                  "n": 1487,
+                  "raises": 196,
+                  "judgable": true,
+                  "gain_pct": 4.19,
+                  "low_pct": 1.49,
+                  "high_pct": 6.77
+                }
+              },
+              "non_us": {
+                "n": 1059,
+                "raises": 102,
+                "judgable": true,
+                "gain_pct": 11.64,
+                "low_pct": 8.87,
+                "high_pct": 14.87
+              }
+            }
+          }
+        },
+        "age_12": {
+          "n": 2228,
+          "raises": 239,
+          "rate": 0.1073,
+          "methods": {
+            "average": {
+              "brier": 0.09598,
+              "vs_average": {
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              },
+              "calibration": {
+                "groups_inside": 2,
+                "groups_total": 10,
+                "coverage": 0.2
+              },
+              "by_year": {
+                "2010": {
+                  "n": 831,
+                  "raises": 114,
+                  "judgable": true,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                },
+                "2011": {
+                  "n": 1397,
+                  "raises": 125,
+                  "judgable": true,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                }
+              },
+              "non_us": {
+                "n": 1017,
+                "raises": 75,
+                "judgable": true,
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              }
+            },
+            "size_band": {
+              "brier": 0.09168,
+              "vs_average": {
+                "gain_pct": 4.48,
+                "low_pct": 3.17,
+                "high_pct": 5.74
+              },
+              "calibration": {
+                "groups_inside": 8,
+                "groups_total": 10,
+                "coverage": 0.8
+              },
+              "by_year": {
+                "2010": {
+                  "n": 831,
+                  "raises": 114,
+                  "judgable": true,
+                  "gain_pct": 5.37,
+                  "low_pct": 3.57,
+                  "high_pct": 7.31
+                },
+                "2011": {
+                  "n": 1397,
+                  "raises": 125,
+                  "judgable": true,
+                  "gain_pct": 3.72,
+                  "low_pct": 1.96,
+                  "high_pct": 5.3
+                }
+              },
+              "non_us": {
+                "n": 1017,
+                "raises": 75,
+                "judgable": true,
+                "gain_pct": 4.31,
+                "low_pct": 2.1,
+                "high_pct": 6.6
+              }
+            },
+            "weighted": {
+              "brier": 0.09214,
+              "vs_average": {
+                "gain_pct": 4.0,
+                "low_pct": 2.85,
+                "high_pct": 5.1
+              },
+              "calibration": {
+                "groups_inside": 6,
+                "groups_total": 10,
+                "coverage": 0.6
+              },
+              "by_year": {
+                "2010": {
+                  "n": 831,
+                  "raises": 114,
+                  "judgable": true,
+                  "gain_pct": 5.17,
+                  "low_pct": 3.53,
+                  "high_pct": 6.74
+                },
+                "2011": {
+                  "n": 1397,
+                  "raises": 125,
+                  "judgable": true,
+                  "gain_pct": 3.0,
+                  "low_pct": 1.32,
+                  "high_pct": 4.42
+                }
+              },
+              "non_us": {
+                "n": 1017,
+                "raises": 75,
+                "judgable": true,
+                "gain_pct": 3.46,
+                "low_pct": 1.56,
+                "high_pct": 5.3
+              }
+            },
+            "monthly": {
+              "brier": 0.09207,
+              "vs_average": {
+                "gain_pct": 4.08,
+                "low_pct": 2.72,
+                "high_pct": 5.48
+              },
+              "calibration": {
+                "groups_inside": 5,
+                "groups_total": 10,
+                "coverage": 0.5
+              },
+              "by_year": {
+                "2010": {
+                  "n": 831,
+                  "raises": 114,
+                  "judgable": true,
+                  "gain_pct": 5.68,
+                  "low_pct": 3.85,
+                  "high_pct": 7.48
+                },
+                "2011": {
+                  "n": 1397,
+                  "raises": 125,
+                  "judgable": true,
+                  "gain_pct": 2.71,
+                  "low_pct": 0.5,
+                  "high_pct": 4.55
+                }
+              },
+              "non_us": {
+                "n": 1017,
+                "raises": 75,
+                "judgable": true,
+                "gain_pct": 3.55,
+                "low_pct": 1.26,
+                "high_pct": 5.78
+              }
+            },
+            "flow": {
+              "brier": 0.09598,
+              "vs_average": {
+                "gain_pct": 0.0,
+                "low_pct": -0.08,
+                "high_pct": 0.09
+              },
+              "calibration": {
+                "groups_inside": 2,
+                "groups_total": 10,
+                "coverage": 0.2
+              },
+              "by_year": {
+                "2010": {
+                  "n": 831,
+                  "raises": 114,
+                  "judgable": true,
+                  "gain_pct": 0.09,
+                  "low_pct": -0.04,
+                  "high_pct": 0.22
+                },
+                "2011": {
+                  "n": 1397,
+                  "raises": 125,
+                  "judgable": true,
+                  "gain_pct": -0.07,
+                  "low_pct": -0.2,
+                  "high_pct": 0.05
+                }
+              },
+              "non_us": {
+                "n": 1017,
+                "raises": 75,
+                "judgable": true,
+                "gain_pct": -0.02,
+                "low_pct": -0.16,
+                "high_pct": 0.12
+              }
+            },
+            "trajectory": {
+              "brier": 0.09227,
+              "vs_average": {
+                "gain_pct": 3.86,
+                "low_pct": 2.04,
+                "high_pct": 5.61
+              },
+              "calibration": {
+                "groups_inside": 5,
+                "groups_total": 10,
+                "coverage": 0.5
+              },
+              "by_year": {
+                "2010": {
+                  "n": 831,
+                  "raises": 114,
+                  "judgable": true,
+                  "gain_pct": 7.02,
+                  "low_pct": 4.72,
+                  "high_pct": 9.37
+                },
+                "2011": {
+                  "n": 1397,
+                  "raises": 125,
+                  "judgable": true,
+                  "gain_pct": 1.16,
+                  "low_pct": -1.6,
+                  "high_pct": 3.61
+                }
+              },
+              "non_us": {
+                "n": 1017,
+                "raises": 75,
+                "judgable": true,
+                "gain_pct": 5.91,
+                "low_pct": 3.52,
+                "high_pct": 8.55
+              }
+            }
+          }
+        }
+      }
+    },
+    "ai_2021_2026": {
+      "labelled": {
+        "age_0": {
+          "n": 232,
+          "raises": 32,
+          "rate": 0.1379,
+          "methods": {
+            "average": {
+              "brier": 0.12604,
+              "vs_average": {
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              },
+              "calibration": {
+                "groups_inside": 6,
+                "groups_total": 10,
+                "coverage": 0.6
+              },
+              "by_year": {
+                "2023": {
+                  "n": 153,
+                  "raises": 26,
+                  "judgable": false,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                },
+                "2024": {
+                  "n": 79,
+                  "raises": 6,
+                  "judgable": false,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 5,
+                "judgable": false,
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              }
+            },
+            "size_band": {
+              "brier": 0.12742,
+              "vs_average": {
+                "gain_pct": -1.1,
+                "low_pct": -6.87,
+                "high_pct": 3.68
+              },
+              "calibration": {
+                "groups_inside": 8,
+                "groups_total": 10,
+                "coverage": 0.8
+              },
+              "by_year": {
+                "2023": {
+                  "n": 153,
+                  "raises": 26,
+                  "judgable": false,
+                  "gain_pct": 0.14,
+                  "low_pct": -5.62,
+                  "high_pct": 5.53
+                },
+                "2024": {
+                  "n": 79,
+                  "raises": 6,
+                  "judgable": false,
+                  "gain_pct": -5.44,
+                  "low_pct": -29.41,
+                  "high_pct": 7.22
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 5,
+                "judgable": false,
+                "gain_pct": -1.06,
+                "low_pct": -14.87,
+                "high_pct": 9.46
+              }
+            },
+            "weighted": {
+              "brier": 0.11984,
+              "vs_average": {
+                "gain_pct": 4.92,
+                "low_pct": 2.22,
+                "high_pct": 7.65
+              },
+              "calibration": {
+                "groups_inside": 8,
+                "groups_total": 10,
+                "coverage": 0.8
+              },
+              "by_year": {
+                "2023": {
+                  "n": 153,
+                  "raises": 26,
+                  "judgable": false,
+                  "gain_pct": 3.89,
+                  "low_pct": 1.47,
+                  "high_pct": 6.41
+                },
+                "2024": {
+                  "n": 79,
+                  "raises": 6,
+                  "judgable": false,
+                  "gain_pct": 8.53,
+                  "low_pct": -1.93,
+                  "high_pct": 14.89
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 5,
+                "judgable": false,
+                "gain_pct": 10.31,
+                "low_pct": 4.62,
+                "high_pct": 15.6
+              }
+            },
+            "monthly": {
+              "brier": 0.10739,
+              "vs_average": {
+                "gain_pct": 14.79,
+                "low_pct": 8.48,
+                "high_pct": 21.04
+              },
+              "calibration": {
+                "groups_inside": 9,
+                "groups_total": 10,
+                "coverage": 0.9
+              },
+              "by_year": {
+                "2023": {
+                  "n": 153,
+                  "raises": 26,
+                  "judgable": false,
+                  "gain_pct": 13.64,
+                  "low_pct": 5.89,
+                  "high_pct": 22.47
+                },
+                "2024": {
+                  "n": 79,
+                  "raises": 6,
+                  "judgable": false,
+                  "gain_pct": 18.8,
+                  "low_pct": 12.46,
+                  "high_pct": 25.36
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 5,
+                "judgable": false,
+                "gain_pct": 32.09,
+                "low_pct": 23.19,
+                "high_pct": 44.26
+              }
+            },
+            "flow": {
+              "brier": 0.11811,
+              "vs_average": {
+                "gain_pct": 6.29,
+                "low_pct": 1.15,
+                "high_pct": 12.28
+              },
+              "calibration": {
+                "groups_inside": 5,
+                "groups_total": 10,
+                "coverage": 0.5
+              },
+              "by_year": {
+                "2023": {
+                  "n": 153,
+                  "raises": 26,
+                  "judgable": false,
+                  "gain_pct": 5.16,
+                  "low_pct": -1.56,
+                  "high_pct": 13.28
+                },
+                "2024": {
+                  "n": 79,
+                  "raises": 6,
+                  "judgable": false,
+                  "gain_pct": 10.23,
+                  "low_pct": 5.33,
+                  "high_pct": 19.51
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 5,
+                "judgable": false,
+                "gain_pct": 17.33,
+                "low_pct": 6.86,
+                "high_pct": 31.63
+              }
+            },
+            "trajectory": {
+              "brier": 0.10782,
+              "vs_average": {
+                "gain_pct": 14.45,
+                "low_pct": 8.15,
+                "high_pct": 20.93
+              },
+              "calibration": {
+                "groups_inside": 9,
+                "groups_total": 10,
+                "coverage": 0.9
+              },
+              "by_year": {
+                "2023": {
+                  "n": 153,
+                  "raises": 26,
+                  "judgable": false,
+                  "gain_pct": 12.96,
+                  "low_pct": 4.93,
+                  "high_pct": 22.24
+                },
+                "2024": {
+                  "n": 79,
+                  "raises": 6,
+                  "judgable": false,
+                  "gain_pct": 19.65,
+                  "low_pct": 14.01,
+                  "high_pct": 26.32
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 5,
+                "judgable": false,
+                "gain_pct": 32.99,
+                "low_pct": 23.15,
+                "high_pct": 46.48
+              }
+            }
+          }
+        },
+        "age_6": {
+          "n": 229,
+          "raises": 29,
+          "rate": 0.1266,
+          "methods": {
+            "average": {
+              "brier": 0.11177,
+              "vs_average": {
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              },
+              "calibration": {
+                "groups_inside": 8,
+                "groups_total": 10,
+                "coverage": 0.8
+              },
+              "by_year": {
+                "2023": {
+                  "n": 152,
+                  "raises": 25,
+                  "judgable": false,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                },
+                "2024": {
+                  "n": 77,
+                  "raises": 4,
+                  "judgable": false,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 5,
+                "judgable": false,
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              }
+            },
+            "size_band": {
+              "brier": 0.10841,
+              "vs_average": {
+                "gain_pct": 3.0,
+                "low_pct": -2.73,
+                "high_pct": 8.14
+              },
+              "calibration": {
+                "groups_inside": 8,
+                "groups_total": 10,
+                "coverage": 0.8
+              },
+              "by_year": {
+                "2023": {
+                  "n": 152,
+                  "raises": 25,
+                  "judgable": false,
+                  "gain_pct": 3.67,
+                  "low_pct": -2.26,
+                  "high_pct": 8.33
+                },
+                "2024": {
+                  "n": 77,
+                  "raises": 4,
+                  "judgable": false,
+                  "gain_pct": -0.27,
+                  "low_pct": -30.86,
+                  "high_pct": 11.07
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 5,
+                "judgable": false,
+                "gain_pct": 7.43,
+                "low_pct": -6.41,
+                "high_pct": 16.18
+              }
+            },
+            "weighted": {
+              "brier": 0.10379,
+              "vs_average": {
+                "gain_pct": 7.14,
+                "low_pct": 3.65,
+                "high_pct": 10.43
+              },
+              "calibration": {
+                "groups_inside": 10,
+                "groups_total": 10,
+                "coverage": 1.0
+              },
+              "by_year": {
+                "2023": {
+                  "n": 152,
+                  "raises": 25,
+                  "judgable": false,
+                  "gain_pct": 6.91,
+                  "low_pct": 2.94,
+                  "high_pct": 10.89
+                },
+                "2024": {
+                  "n": 77,
+                  "raises": 4,
+                  "judgable": false,
+                  "gain_pct": 8.25,
+                  "low_pct": 0.7,
+                  "high_pct": 12.75
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 5,
+                "judgable": false,
+                "gain_pct": 17.34,
+                "low_pct": 12.55,
+                "high_pct": 22.93
+              }
+            },
+            "monthly": {
+              "brier": 0.10144,
+              "vs_average": {
+                "gain_pct": 9.24,
+                "low_pct": 5.18,
+                "high_pct": 13.94
+              },
+              "calibration": {
+                "groups_inside": 8,
+                "groups_total": 10,
+                "coverage": 0.8
+              },
+              "by_year": {
+                "2023": {
+                  "n": 152,
+                  "raises": 25,
+                  "judgable": false,
+                  "gain_pct": 9.14,
+                  "low_pct": 4.73,
+                  "high_pct": 14.6
+                },
+                "2024": {
+                  "n": 77,
+                  "raises": 4,
+                  "judgable": false,
+                  "gain_pct": 9.78,
+                  "low_pct": -5.97,
+                  "high_pct": 16.12
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 5,
+                "judgable": false,
+                "gain_pct": 25.77,
+                "low_pct": 17.38,
+                "high_pct": 38.34
+              }
+            },
+            "flow": {
+              "brier": 0.11051,
+              "vs_average": {
+                "gain_pct": 1.13,
+                "low_pct": -2.1,
+                "high_pct": 5.26
+              },
+              "calibration": {
+                "groups_inside": 7,
+                "groups_total": 10,
+                "coverage": 0.7
+              },
+              "by_year": {
+                "2023": {
+                  "n": 152,
+                  "raises": 25,
+                  "judgable": false,
+                  "gain_pct": 1.41,
+                  "low_pct": -2.53,
+                  "high_pct": 6.44
+                },
+                "2024": {
+                  "n": 77,
+                  "raises": 4,
+                  "judgable": false,
+                  "gain_pct": -0.27,
+                  "low_pct": -3.53,
+                  "high_pct": 0.94
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 5,
+                "judgable": false,
+                "gain_pct": 10.65,
+                "low_pct": 2.27,
+                "high_pct": 23.17
+              }
+            },
+            "trajectory": {
+              "brier": 0.10189,
+              "vs_average": {
+                "gain_pct": 8.84,
+                "low_pct": 4.85,
+                "high_pct": 13.87
+              },
+              "calibration": {
+                "groups_inside": 9,
+                "groups_total": 10,
+                "coverage": 0.9
+              },
+              "by_year": {
+                "2023": {
+                  "n": 152,
+                  "raises": 25,
+                  "judgable": false,
+                  "gain_pct": 7.79,
+                  "low_pct": 3.22,
+                  "high_pct": 13.73
+                },
+                "2024": {
+                  "n": 77,
+                  "raises": 4,
+                  "judgable": false,
+                  "gain_pct": 14.01,
+                  "low_pct": 6.05,
+                  "high_pct": 18.68
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 5,
+                "judgable": false,
+                "gain_pct": 27.77,
+                "low_pct": 18.12,
+                "high_pct": 43.5
+              }
+            }
+          }
+        },
+        "age_12": {
+          "n": 217,
+          "raises": 17,
+          "rate": 0.0783,
+          "methods": {
+            "average": {
+              "brier": 0.07262,
+              "vs_average": {
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              },
+              "calibration": {
+                "groups_inside": 9,
+                "groups_total": 10,
+                "coverage": 0.9
+              },
+              "by_year": {
+                "2023": {
+                  "n": 142,
+                  "raises": 15,
+                  "judgable": false,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                },
+                "2024": {
+                  "n": 75,
+                  "raises": 2,
+                  "judgable": false,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                }
+              },
+              "non_us": {
+                "n": 99,
+                "raises": 2,
+                "judgable": false,
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              }
+            },
+            "size_band": {
+              "brier": 0.07155,
+              "vs_average": {
+                "gain_pct": 1.47,
+                "low_pct": -2.64,
+                "high_pct": 4.92
+              },
+              "calibration": {
+                "groups_inside": 10,
+                "groups_total": 10,
+                "coverage": 1.0
+              },
+              "by_year": {
+                "2023": {
+                  "n": 142,
+                  "raises": 15,
+                  "judgable": false,
+                  "gain_pct": 1.42,
+                  "low_pct": -2.07,
+                  "high_pct": 4.89
+                },
+                "2024": {
+                  "n": 75,
+                  "raises": 2,
+                  "judgable": false,
+                  "gain_pct": 1.8,
+                  "low_pct": -47.67,
+                  "high_pct": 8.77
+                }
+              },
+              "non_us": {
+                "n": 99,
+                "raises": 2,
+                "judgable": false,
+                "gain_pct": -3.73,
+                "low_pct": -30.99,
+                "high_pct": 3.36
+              }
+            },
+            "weighted": {
+              "brier": 0.07088,
+              "vs_average": {
+                "gain_pct": 2.39,
+                "low_pct": 0.93,
+                "high_pct": 4.11
+              },
+              "calibration": {
+                "groups_inside": 9,
+                "groups_total": 10,
+                "coverage": 0.9
+              },
+              "by_year": {
+                "2023": {
+                  "n": 142,
+                  "raises": 15,
+                  "judgable": false,
+                  "gain_pct": 2.03,
+                  "low_pct": 0.56,
+                  "high_pct": 3.83
+                },
+                "2024": {
+                  "n": 75,
+                  "raises": 2,
+                  "judgable": false,
+                  "gain_pct": 4.68,
+                  "low_pct": 1.56,
+                  "high_pct": 8.03
+                }
+              },
+              "non_us": {
+                "n": 99,
+                "raises": 2,
+                "judgable": false,
+                "gain_pct": 7.41,
+                "low_pct": 3.45,
+                "high_pct": 26.85
+              }
+            },
+            "monthly": {
+              "brier": 0.06881,
+              "vs_average": {
+                "gain_pct": 5.25,
+                "low_pct": 2.29,
+                "high_pct": 7.66
+              },
+              "calibration": {
+                "groups_inside": 9,
+                "groups_total": 10,
+                "coverage": 0.9
+              },
+              "by_year": {
+                "2023": {
+                  "n": 142,
+                  "raises": 15,
+                  "judgable": false,
+                  "gain_pct": 5.89,
+                  "low_pct": 3.33,
+                  "high_pct": 8.5
+                },
+                "2024": {
+                  "n": 75,
+                  "raises": 2,
+                  "judgable": false,
+                  "gain_pct": 1.22,
+                  "low_pct": -53.81,
+                  "high_pct": 8.93
+                }
+              },
+              "non_us": {
+                "n": 99,
+                "raises": 2,
+                "judgable": false,
+                "gain_pct": 5.4,
+                "low_pct": -8.27,
+                "high_pct": 10.29
+              }
+            },
+            "flow": {
+              "brier": 0.07242,
+              "vs_average": {
+                "gain_pct": 0.27,
+                "low_pct": -1.11,
+                "high_pct": 1.25
+              },
+              "calibration": {
+                "groups_inside": 9,
+                "groups_total": 10,
+                "coverage": 0.9
+              },
+              "by_year": {
+                "2023": {
+                  "n": 142,
+                  "raises": 15,
+                  "judgable": false,
+                  "gain_pct": 0.7,
+                  "low_pct": -0.8,
+                  "high_pct": 1.85
+                },
+                "2024": {
+                  "n": 75,
+                  "raises": 2,
+                  "judgable": false,
+                  "gain_pct": -2.44,
+                  "low_pct": -16.97,
+                  "high_pct": -0.52
+                }
+              },
+              "non_us": {
+                "n": 99,
+                "raises": 2,
+                "judgable": false,
+                "gain_pct": -0.7,
+                "low_pct": -8.28,
+                "high_pct": 1.04
+              }
+            },
+            "trajectory": {
+              "brier": 0.06843,
+              "vs_average": {
+                "gain_pct": 5.76,
+                "low_pct": 2.57,
+                "high_pct": 8.52
+              },
+              "calibration": {
+                "groups_inside": 9,
+                "groups_total": 10,
+                "coverage": 0.9
+              },
+              "by_year": {
+                "2023": {
+                  "n": 142,
+                  "raises": 15,
+                  "judgable": false,
+                  "gain_pct": 6.18,
+                  "low_pct": 3.21,
+                  "high_pct": 9.11
+                },
+                "2024": {
+                  "n": 75,
+                  "raises": 2,
+                  "judgable": false,
+                  "gain_pct": 3.1,
+                  "low_pct": -49.83,
+                  "high_pct": 10.51
+                }
+              },
+              "non_us": {
+                "n": 99,
+                "raises": 2,
+                "judgable": false,
+                "gain_pct": 12.33,
+                "low_pct": 7.84,
+                "high_pct": 23.65
+              }
+            }
+          }
+        }
+      },
+      "with_unlabelled": {
+        "age_0": {
+          "n": 232,
+          "raises": 42,
+          "rate": 0.181,
+          "methods": {
+            "average": {
+              "brier": 0.16248,
+              "vs_average": {
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              },
+              "calibration": {
+                "groups_inside": 7,
+                "groups_total": 10,
+                "coverage": 0.7
+              },
+              "by_year": {
+                "2023": {
+                  "n": 153,
+                  "raises": 30,
+                  "judgable": false,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                },
+                "2024": {
+                  "n": 79,
+                  "raises": 12,
+                  "judgable": false,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 8,
+                "judgable": false,
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              }
+            },
+            "size_band": {
+              "brier": 0.16885,
+              "vs_average": {
+                "gain_pct": -3.92,
+                "low_pct": -9.65,
+                "high_pct": 0.77
+              },
+              "calibration": {
+                "groups_inside": 8,
+                "groups_total": 10,
+                "coverage": 0.8
+              },
+              "by_year": {
+                "2023": {
+                  "n": 153,
+                  "raises": 30,
+                  "judgable": false,
+                  "gain_pct": -4.85,
+                  "low_pct": -10.64,
+                  "high_pct": 0.54
+                },
+                "2024": {
+                  "n": 79,
+                  "raises": 12,
+                  "judgable": false,
+                  "gain_pct": -1.59,
+                  "low_pct": -16.37,
+                  "high_pct": 9.83
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 8,
+                "judgable": false,
+                "gain_pct": -5.13,
+                "low_pct": -14.77,
+                "high_pct": 3.48
+              }
+            },
+            "weighted": {
+              "brier": 0.15495,
+              "vs_average": {
+                "gain_pct": 4.63,
+                "low_pct": 2.66,
+                "high_pct": 6.79
+              },
+              "calibration": {
+                "groups_inside": 7,
+                "groups_total": 10,
+                "coverage": 0.7
+              },
+              "by_year": {
+                "2023": {
+                  "n": 153,
+                  "raises": 30,
+                  "judgable": false,
+                  "gain_pct": 3.35,
+                  "low_pct": 1.83,
+                  "high_pct": 5.05
+                },
+                "2024": {
+                  "n": 79,
+                  "raises": 12,
+                  "judgable": false,
+                  "gain_pct": 7.83,
+                  "low_pct": 1.61,
+                  "high_pct": 13.5
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 8,
+                "judgable": false,
+                "gain_pct": 10.33,
+                "low_pct": 6.71,
+                "high_pct": 14.12
+              }
+            },
+            "monthly": {
+              "brier": 0.13985,
+              "vs_average": {
+                "gain_pct": 13.93,
+                "low_pct": 7.74,
+                "high_pct": 20.41
+              },
+              "calibration": {
+                "groups_inside": 7,
+                "groups_total": 10,
+                "coverage": 0.7
+              },
+              "by_year": {
+                "2023": {
+                  "n": 153,
+                  "raises": 30,
+                  "judgable": false,
+                  "gain_pct": 14.99,
+                  "low_pct": 6.56,
+                  "high_pct": 23.78
+                },
+                "2024": {
+                  "n": 79,
+                  "raises": 12,
+                  "judgable": false,
+                  "gain_pct": 11.29,
+                  "low_pct": 4.53,
+                  "high_pct": 18.47
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 8,
+                "judgable": false,
+                "gain_pct": 24.36,
+                "low_pct": 13.82,
+                "high_pct": 35.03
+              }
+            },
+            "flow": {
+              "brier": 0.15071,
+              "vs_average": {
+                "gain_pct": 7.25,
+                "low_pct": 1.84,
+                "high_pct": 13.22
+              },
+              "calibration": {
+                "groups_inside": 7,
+                "groups_total": 10,
+                "coverage": 0.7
+              },
+              "by_year": {
+                "2023": {
+                  "n": 153,
+                  "raises": 30,
+                  "judgable": false,
+                  "gain_pct": 8.78,
+                  "low_pct": 1.06,
+                  "high_pct": 17.16
+                },
+                "2024": {
+                  "n": 79,
+                  "raises": 12,
+                  "judgable": false,
+                  "gain_pct": 3.42,
+                  "low_pct": -0.07,
+                  "high_pct": 8.17
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 8,
+                "judgable": false,
+                "gain_pct": 13.38,
+                "low_pct": 4.63,
+                "high_pct": 23.67
+              }
+            },
+            "trajectory": {
+              "brier": 0.13943,
+              "vs_average": {
+                "gain_pct": 14.19,
+                "low_pct": 8.05,
+                "high_pct": 20.67
+              },
+              "calibration": {
+                "groups_inside": 7,
+                "groups_total": 10,
+                "coverage": 0.7
+              },
+              "by_year": {
+                "2023": {
+                  "n": 153,
+                  "raises": 30,
+                  "judgable": false,
+                  "gain_pct": 15.43,
+                  "low_pct": 6.79,
+                  "high_pct": 24.51
+                },
+                "2024": {
+                  "n": 79,
+                  "raises": 12,
+                  "judgable": false,
+                  "gain_pct": 11.1,
+                  "low_pct": 5.09,
+                  "high_pct": 17.93
+                }
+              },
+              "non_us": {
+                "n": 102,
+                "raises": 8,
+                "judgable": false,
+                "gain_pct": 25.92,
+                "low_pct": 15.13,
+                "high_pct": 37.38
+              }
+            }
+          }
+        },
+        "age_6": {
+          "n": 227,
+          "raises": 37,
+          "rate": 0.163,
+          "methods": {
+            "average": {
+              "brier": 0.14264,
+              "vs_average": {
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              },
+              "calibration": {
+                "groups_inside": 6,
+                "groups_total": 10,
+                "coverage": 0.6
+              },
+              "by_year": {
+                "2023": {
+                  "n": 151,
+                  "raises": 28,
+                  "judgable": false,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                },
+                "2024": {
+                  "n": 76,
+                  "raises": 9,
+                  "judgable": false,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                }
+              },
+              "non_us": {
+                "n": 101,
+                "raises": 7,
+                "judgable": false,
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              }
+            },
+            "size_band": {
+              "brier": 0.14235,
+              "vs_average": {
+                "gain_pct": 0.2,
+                "low_pct": -5.27,
+                "high_pct": 4.6
+              },
+              "calibration": {
+                "groups_inside": 6,
+                "groups_total": 10,
+                "coverage": 0.6
+              },
+              "by_year": {
+                "2023": {
+                  "n": 151,
+                  "raises": 28,
+                  "judgable": false,
+                  "gain_pct": -0.19,
+                  "low_pct": -6.63,
+                  "high_pct": 4.84
+                },
+                "2024": {
+                  "n": 76,
+                  "raises": 9,
+                  "judgable": false,
+                  "gain_pct": 1.31,
+                  "low_pct": -10.14,
+                  "high_pct": 10.1
+                }
+              },
+              "non_us": {
+                "n": 101,
+                "raises": 7,
+                "judgable": false,
+                "gain_pct": -0.88,
+                "low_pct": -12.33,
+                "high_pct": 8.0
+              }
+            },
+            "weighted": {
+              "brier": 0.13259,
+              "vs_average": {
+                "gain_pct": 7.04,
+                "low_pct": 4.6,
+                "high_pct": 9.46
+              },
+              "calibration": {
+                "groups_inside": 7,
+                "groups_total": 10,
+                "coverage": 0.7
+              },
+              "by_year": {
+                "2023": {
+                  "n": 151,
+                  "raises": 28,
+                  "judgable": false,
+                  "gain_pct": 7.7,
+                  "low_pct": 4.76,
+                  "high_pct": 10.98
+                },
+                "2024": {
+                  "n": 76,
+                  "raises": 9,
+                  "judgable": false,
+                  "gain_pct": 5.2,
+                  "low_pct": 0.96,
+                  "high_pct": 9.5
+                }
+              },
+              "non_us": {
+                "n": 101,
+                "raises": 7,
+                "judgable": false,
+                "gain_pct": 14.22,
+                "low_pct": 9.66,
+                "high_pct": 19.57
+              }
+            },
+            "monthly": {
+              "brier": 0.12755,
+              "vs_average": {
+                "gain_pct": 10.58,
+                "low_pct": 7.05,
+                "high_pct": 14.56
+              },
+              "calibration": {
+                "groups_inside": 8,
+                "groups_total": 10,
+                "coverage": 0.8
+              },
+              "by_year": {
+                "2023": {
+                  "n": 151,
+                  "raises": 28,
+                  "judgable": false,
+                  "gain_pct": 12.01,
+                  "low_pct": 6.99,
+                  "high_pct": 17.78
+                },
+                "2024": {
+                  "n": 76,
+                  "raises": 9,
+                  "judgable": false,
+                  "gain_pct": 6.54,
+                  "low_pct": 1.75,
+                  "high_pct": 10.96
+                }
+              },
+              "non_us": {
+                "n": 101,
+                "raises": 7,
+                "judgable": false,
+                "gain_pct": 24.6,
+                "low_pct": 16.54,
+                "high_pct": 34.66
+              }
+            },
+            "flow": {
+              "brier": 0.13744,
+              "vs_average": {
+                "gain_pct": 3.65,
+                "low_pct": 0.38,
+                "high_pct": 7.55
+              },
+              "calibration": {
+                "groups_inside": 5,
+                "groups_total": 10,
+                "coverage": 0.5
+              },
+              "by_year": {
+                "2023": {
+                  "n": 151,
+                  "raises": 28,
+                  "judgable": false,
+                  "gain_pct": 4.5,
+                  "low_pct": -0.09,
+                  "high_pct": 9.89
+                },
+                "2024": {
+                  "n": 76,
+                  "raises": 9,
+                  "judgable": false,
+                  "gain_pct": 1.25,
+                  "low_pct": -0.23,
+                  "high_pct": 3.54
+                }
+              },
+              "non_us": {
+                "n": 101,
+                "raises": 7,
+                "judgable": false,
+                "gain_pct": 13.44,
+                "low_pct": 6.2,
+                "high_pct": 23.32
+              }
+            },
+            "trajectory": {
+              "brier": 0.12684,
+              "vs_average": {
+                "gain_pct": 11.08,
+                "low_pct": 7.13,
+                "high_pct": 15.63
+              },
+              "calibration": {
+                "groups_inside": 8,
+                "groups_total": 10,
+                "coverage": 0.8
+              },
+              "by_year": {
+                "2023": {
+                  "n": 151,
+                  "raises": 28,
+                  "judgable": false,
+                  "gain_pct": 11.4,
+                  "low_pct": 6.0,
+                  "high_pct": 18.17
+                },
+                "2024": {
+                  "n": 76,
+                  "raises": 9,
+                  "judgable": false,
+                  "gain_pct": 10.15,
+                  "low_pct": 5.86,
+                  "high_pct": 15.3
+                }
+              },
+              "non_us": {
+                "n": 101,
+                "raises": 7,
+                "judgable": false,
+                "gain_pct": 28.61,
+                "low_pct": 18.83,
+                "high_pct": 42.31
+              }
+            }
+          }
+        },
+        "age_12": {
+          "n": 210,
+          "raises": 20,
+          "rate": 0.0952,
+          "methods": {
+            "average": {
+              "brier": 0.0871,
+              "vs_average": {
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              },
+              "calibration": {
+                "groups_inside": 8,
+                "groups_total": 10,
+                "coverage": 0.8
+              },
+              "by_year": {
+                "2023": {
+                  "n": 139,
+                  "raises": 16,
+                  "judgable": false,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                },
+                "2024": {
+                  "n": 71,
+                  "raises": 4,
+                  "judgable": false,
+                  "gain_pct": 0.0,
+                  "low_pct": 0.0,
+                  "high_pct": 0.0
+                }
+              },
+              "non_us": {
+                "n": 97,
+                "raises": 3,
+                "judgable": false,
+                "gain_pct": 0.0,
+                "low_pct": 0.0,
+                "high_pct": 0.0
+              }
+            },
+            "size_band": {
+              "brier": 0.08677,
+              "vs_average": {
+                "gain_pct": 0.37,
+                "low_pct": -3.96,
+                "high_pct": 4.49
+              },
+              "calibration": {
+                "groups_inside": 10,
+                "groups_total": 10,
+                "coverage": 1.0
+              },
+              "by_year": {
+                "2023": {
+                  "n": 139,
+                  "raises": 16,
+                  "judgable": false,
+                  "gain_pct": -0.28,
+                  "low_pct": -5.98,
+                  "high_pct": 4.48
+                },
+                "2024": {
+                  "n": 71,
+                  "raises": 4,
+                  "judgable": false,
+                  "gain_pct": 2.66,
+                  "low_pct": -6.89,
+                  "high_pct": 7.11
+                }
+              },
+              "non_us": {
+                "n": 97,
+                "raises": 3,
+                "judgable": false,
+                "gain_pct": -10.65,
+                "low_pct": -29.47,
+                "high_pct": -2.62
+              }
+            },
+            "weighted": {
+              "brier": 0.08554,
+              "vs_average": {
+                "gain_pct": 1.79,
+                "low_pct": 0.71,
+                "high_pct": 3.16
+              },
+              "calibration": {
+                "groups_inside": 9,
+                "groups_total": 10,
+                "coverage": 0.9
+              },
+              "by_year": {
+                "2023": {
+                  "n": 139,
+                  "raises": 16,
+                  "judgable": false,
+                  "gain_pct": 1.61,
+                  "low_pct": 0.35,
+                  "high_pct": 3.34
+                },
+                "2024": {
+                  "n": 71,
+                  "raises": 4,
+                  "judgable": false,
+                  "gain_pct": 2.42,
+                  "low_pct": 1.2,
+                  "high_pct": 3.96
+                }
+              },
+              "non_us": {
+                "n": 97,
+                "raises": 3,
+                "judgable": false,
+                "gain_pct": 5.2,
+                "low_pct": 1.75,
+                "high_pct": 13.07
+              }
+            },
+            "monthly": {
+              "brier": 0.08256,
+              "vs_average": {
+                "gain_pct": 5.21,
+                "low_pct": 3.09,
+                "high_pct": 7.22
+              },
+              "calibration": {
+                "groups_inside": 10,
+                "groups_total": 10,
+                "coverage": 1.0
+              },
+              "by_year": {
+                "2023": {
+                  "n": 139,
+                  "raises": 16,
+                  "judgable": false,
+                  "gain_pct": 5.51,
+                  "low_pct": 3.11,
+                  "high_pct": 8.21
+                },
+                "2024": {
+                  "n": 71,
+                  "raises": 4,
+                  "judgable": false,
+                  "gain_pct": 4.15,
+                  "low_pct": -1.92,
+                  "high_pct": 6.83
+                }
+              },
+              "non_us": {
+                "n": 97,
+                "raises": 3,
+                "judgable": false,
+                "gain_pct": 8.84,
+                "low_pct": 3.33,
+                "high_pct": 15.93
+              }
+            },
+            "flow": {
+              "brier": 0.08672,
+              "vs_average": {
+                "gain_pct": 0.43,
+                "low_pct": -0.4,
+                "high_pct": 1.42
+              },
+              "calibration": {
+                "groups_inside": 8,
+                "groups_total": 10,
+                "coverage": 0.8
+              },
+              "by_year": {
+                "2023": {
+                  "n": 139,
+                  "raises": 16,
+                  "judgable": false,
+                  "gain_pct": 0.7,
+                  "low_pct": -0.45,
+                  "high_pct": 1.96
+                },
+                "2024": {
+                  "n": 71,
+                  "raises": 4,
+                  "judgable": false,
+                  "gain_pct": -0.5,
+                  "low_pct": -1.87,
+                  "high_pct": 0.3
+                }
+              },
+              "non_us": {
+                "n": 97,
+                "raises": 3,
+                "judgable": false,
+                "gain_pct": 2.59,
+                "low_pct": 0.63,
+                "high_pct": 6.32
+              }
+            },
+            "trajectory": {
+              "brier": 0.08249,
+              "vs_average": {
+                "gain_pct": 5.28,
+                "low_pct": 3.24,
+                "high_pct": 7.13
+              },
+              "calibration": {
+                "groups_inside": 10,
+                "groups_total": 10,
+                "coverage": 1.0
+              },
+              "by_year": {
+                "2023": {
+                  "n": 139,
+                  "raises": 16,
+                  "judgable": false,
+                  "gain_pct": 5.84,
+                  "low_pct": 3.33,
+                  "high_pct": 8.49
+                },
+                "2024": {
+                  "n": 71,
+                  "raises": 4,
+                  "judgable": false,
+                  "gain_pct": 3.33,
+                  "low_pct": -2.97,
+                  "high_pct": 6.1
+                }
+              },
+              "non_us": {
+                "n": 97,
+                "raises": 3,
+                "judgable": false,
+                "gain_pct": 13.09,
+                "low_pct": 6.67,
+                "high_pct": 24.46
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "pairwise_cb_labelled_age0": {
+    "size_band_vs_average": {
+      "gain_pct": 6.38,
+      "low_pct": 5.0,
+      "high_pct": 7.63
+    },
+    "weighted_vs_average": {
+      "gain_pct": 3.36,
+      "low_pct": 2.24,
+      "high_pct": 4.44
+    },
+    "weighted_vs_size_band": {
+      "gain_pct": -3.23,
+      "low_pct": -4.02,
+      "high_pct": -2.53
+    },
+    "monthly_vs_average": {
+      "gain_pct": 5.63,
+      "low_pct": 4.35,
+      "high_pct": 6.79
+    },
+    "monthly_vs_size_band": {
+      "gain_pct": -0.81,
+      "low_pct": -1.36,
+      "high_pct": -0.25
+    },
+    "monthly_vs_weighted": {
+      "gain_pct": 2.35,
+      "low_pct": 1.81,
+      "high_pct": 2.96
+    },
+    "flow_vs_average": {
+      "gain_pct": 1.72,
+      "low_pct": 1.23,
+      "high_pct": 2.26
+    },
+    "flow_vs_size_band": {
+      "gain_pct": -4.98,
+      "low_pct": -6.51,
+      "high_pct": -3.31
+    },
+    "flow_vs_weighted": {
+      "gain_pct": -1.69,
+      "low_pct": -3.2,
+      "high_pct": -0.14
+    },
+    "flow_vs_monthly": {
+      "gain_pct": -4.14,
+      "low_pct": -5.57,
+      "high_pct": -2.66
+    },
+    "trajectory_vs_average": {
+      "gain_pct": 5.14,
+      "low_pct": 3.45,
+      "high_pct": 6.71
+    },
+    "trajectory_vs_size_band": {
+      "gain_pct": -1.33,
+      "low_pct": -2.67,
+      "high_pct": 0.01
+    },
+    "trajectory_vs_weighted": {
+      "gain_pct": 1.84,
+      "low_pct": 0.62,
+      "high_pct": 2.94
+    },
+    "trajectory_vs_monthly": {
+      "gain_pct": -0.52,
+      "low_pct": -1.69,
+      "high_pct": 0.6
+    },
+    "trajectory_vs_flow": {
+      "gain_pct": 3.47,
+      "low_pct": 1.67,
+      "high_pct": 5.11
+    }
+  },
+  "trajectory_steps": {
+    "crunchbase2013": [
+      {
+        "feature": "size_rank",
+        "kept": true,
+        "val_brier_before": 0.108484,
+        "val_brier_after": 0.103507
+      },
+      {
+        "feature": "market",
+        "kept": false,
+        "val_brier_before": 0.103507,
+        "val_brier_after": 0.104095
+      },
+      {
+        "feature": "country",
+        "kept": false,
+        "val_brier_before": 0.103507,
+        "val_brier_after": 0.104026
+      },
+      {
+        "feature": "industry",
+        "kept": true,
+        "val_brier_before": 0.103507,
+        "val_brier_after": 0.103319
+      }
+    ],
+    "ai_2021_2026": [
+      {
+        "feature": "size_rank",
+        "kept": true,
+        "val_brier_before": 0.108908,
+        "val_brier_after": 0.09809
+      },
+      {
+        "feature": "market",
+        "kept": false,
+        "val_brier_before": 0.09809,
+        "val_brier_after": 0.098805
+      },
+      {
+        "feature": "country",
+        "kept": true,
+        "val_brier_before": 0.09809,
+        "val_brier_after": 0.096138
+      }
+    ]
+  }
+}

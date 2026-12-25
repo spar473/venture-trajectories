@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Method test results",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "command",
+    "seed",
+    "raw_fingerprints",
+    "pass_marks",
+    "baselines",
+    "winner",
+    "decisions",
+    "datasets",
+    "pairwise_cb_labelled_age0",
+    "trajectory_steps"
+  ],
+  "properties": {
+    "command": {"type": "string", "minLength": 1},
+    "seed": {"type": "integer"},
+    "raw_fingerprints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["crunchbase_objects_sha256", "crunchbase_rounds_sha256", "ai_rounds_sha256"],
+      "properties": {
+        "crunchbase_objects_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "crunchbase_rounds_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "ai_rounds_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "pass_marks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min_brier_gain_pct", "min_calibration_coverage", "min_raises_to_judge", "bootstrap_draws", "calibration_groups_per_year"],
+      "properties": {
+        "min_brier_gain_pct": {"type": "number"},
+        "min_calibration_coverage": {"type": "number"},
+        "min_raises_to_judge": {"type": "integer"},
+        "bootstrap_draws": {"type": "integer"},
+        "calibration_groups_per_year": {"type": "integer"}
+      }
+    },
+    "baselines": {"type": "object"},
+    "winner": {"type": "string", "enum": ["average", "size_band", "weighted", "monthly", "flow", "trajectory"]},
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["method", "passed", "beats_average", "honest_ranges", "holds_both_files", "replaced_winner"],
+        "properties": {
+          "method": {"type": "string"},
+          "passed": {"type": "boolean"},
+          "beats_average": {"type": "boolean"},
+          "honest_ranges": {"type": "boolean"},
+          "holds_both_files": {"type": "boolean"},
+          "replaced_winner": {"type": "boolean"}
+        }
+      }
+    },
+    "datasets": {"type": "object"},
+    "pairwise_cb_labelled_age0": {"type": "object"},
+    "trajectory_steps": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["crunchbase2013", "ai_2021_2026"],
+      "properties": {
+        "crunchbase2013": {"type": "array"},
+        "ai_2021_2026": {"type": "array"}
+      }
+    }
+  }
+}
