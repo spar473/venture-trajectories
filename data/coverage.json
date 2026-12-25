@@ -1,0 +1,81 @@
+{
+  "entries": [
+    {
+      "id": "contented",
+      "is_ai": true,
+      "reason": "Product turns meetings and recordings into finished documents using AI.",
+      "source_title": "Contented, portfolio page",
+      "source_url": "https://www.icehouseventures.co.nz/companies/contented"
+    },
+    {
+      "id": "sterling",
+      "is_ai": true,
+      "reason": "Source describes it as an AI platform automating finance workflows.",
+      "source_title": "Kiwi AI startup building a finance teams autopilot banks $3.15 million",
+      "source_url": "https://www.startupdaily.net/topic/funding/kiwi-ai-startup-building-a-finance-teams-autopilot-banks-3-15-million/"
+    },
+    {
+      "id": "exaba",
+      "is_ai": false,
+      "reason": "Data storage software for local cloud providers, not described as built on AI.",
+      "source_title": "Exaba raises $12M seed",
+      "source_url": "https://www.thesaasnews.com/news/exaba-raises-12m-seed/"
+    },
+    {
+      "id": "seascape",
+      "is_ai": false,
+      "reason": "Space hardware reflector for satellite search and rescue, not built on AI.",
+      "source_title": "Seascape Intelligence, job board page",
+      "source_url": "https://jobs.icehouseventures.co.nz/companies/seascape-intelligence"
+    },
+    {
+      "id": "count",
+      "is_ai": true,
+      "reason": "Accounting software described as built around AI.",
+      "source_title": "COUNT raises $6.5M seed",
+      "source_url": "https://thesaasnews.com/news/count-raises-6-5m-seed"
+    },
+    {
+      "id": "marloo",
+      "is_ai": true,
+      "reason": "AI assistant built for financial advisers.",
+      "source_title": "Marloo banks $4.2 million pre-seed",
+      "source_url": "https://www.startupdaily.net/topic/funding/kiwi-financial-advice-ai-assistant-marloo-banks-4-2-million-pre-seed/"
+    },
+    {
+      "id": "nextwork",
+      "is_ai": false,
+      "reason": "Education and skill-verification platform teaching AI skills, rather than a product described as built on AI.",
+      "source_title": "NextWork, job board page",
+      "source_url": "https://jobs.icehouseventures.co.nz/companies/nextwork-2"
+    },
+    {
+      "id": "drumbeat",
+      "is_ai": false,
+      "reason": "Communications workflow product; linked funding report focuses on PR software rather than describing it as built on AI.",
+      "source_title": "Drumbeat raises NZD $2 million to expand overseas",
+      "source_url": "https://itbrief.co.nz/story/drumbeat-raises-nzd-2-million-to-expand-overseas"
+    },
+    {
+      "id": "captivate",
+      "is_ai": false,
+      "reason": "Reusable material capturing carbon dioxide from factories.",
+      "source_title": "BIF acquires shares in Captivate",
+      "source_url": "https://www.nzx.com/announcements/406520"
+    },
+    {
+      "id": "heartlab",
+      "is_ai": true,
+      "reason": "Medical imaging software for heart scans, reported as built with AI.",
+      "source_title": "About | HeartLab",
+      "source_url": "https://heartlab.com/about"
+    },
+    {
+      "id": "upstock",
+      "is_ai": false,
+      "reason": "Supplier ordering app for cafes and shops, not built on AI.",
+      "source_title": "Upstock raises $5m, says it could help Government bust supermarket duopoly",
+      "source_url": "https://nzherald.co.nz/business/upstock-raises-5m-says-it-could-help-government-bust-supermarket-duopoly/LDZ4VYZ6FUPECI3Q5OGHOHKHGM"
+    }
+  ]
+}
