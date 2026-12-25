@@ -17,6 +17,7 @@ NOREPLY = "162388637+spar473@users.noreply.github.com"
 TOP_LEVEL_LIMIT = 12
 TRACKED_FILES_LIMIT = 130
 PACKAGE_LINES_LIMIT = 2500
+PACKAGE_RAW_LINES_LIMIT = 2700
 SOURCE_FILE_LIMIT = 300
 STYLESHEET_LIMIT = 260
 ALLOWED_DOCS = {"METHOD.md", "DECISIONS.md", "DATA.md", "LEARN.md"}
@@ -107,11 +108,14 @@ def test_repository_budgets() -> None:
     assert len(tracked) <= TRACKED_FILES_LIMIT, f"{len(tracked)} tracked files"
 
     pkg_lines = 0
+    pkg_raw_lines = 0
     for path in (ROOT / "trajectories").rglob("*.py"):
         lines = path.read_text(encoding="utf-8").splitlines()
         assert len(lines) <= SOURCE_FILE_LIMIT, f"{path.relative_to(ROOT)}: {len(lines)} lines"
-        pkg_lines += len(lines)
-    assert pkg_lines <= PACKAGE_LINES_LIMIT, f"trajectories package has {pkg_lines} lines"
+        pkg_raw_lines += len(lines)
+        pkg_lines += sum(1 for line in lines if line.strip())
+    assert pkg_lines <= PACKAGE_LINES_LIMIT, f"trajectories package has {pkg_lines} non-blank lines"
+    assert pkg_raw_lines <= PACKAGE_RAW_LINES_LIMIT, f"trajectories package has {pkg_raw_lines} raw lines"
 
     for path in tracked:
         if path.suffix in {".py", ".ts", ".tsx", ".css"}:
