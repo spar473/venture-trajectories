@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import { seedById, site } from "./data";
 import { Missing } from "./pages/Missing";
+import { OneVenture } from "./pages/OneVenture";
 import { Seeds } from "./pages/Seeds";
 import { Tooltip } from "./parts/Tooltip";
 import { links, readRoute, useHash } from "./route";
@@ -70,6 +71,7 @@ export function App() {
       </header>
       <main className="w" id="main" ref={main} tabIndex={-1}>
         {page === "seeds" && <Seeds />}
+        {seed && <OneVenture key={seed.id} seed={seed} />}
         {page === "missing" && <Missing />}
       </main>
       <footer>
