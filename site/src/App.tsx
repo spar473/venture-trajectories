@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import { seedById, site } from "./data";
 import { Missing } from "./pages/Missing";
+import { Seeds } from "./pages/Seeds";
 import { Tooltip } from "./parts/Tooltip";
 import { links, readRoute, useHash } from "./route";
 import { usePlace } from "./usePlace";
@@ -68,12 +69,7 @@ export function App() {
         </div>
       </header>
       <main className="w" id="main" ref={main} tabIndex={-1}>
-        {page === "seeds" && (
-          <>
-            <h1 tabIndex={-1}>Recent New Zealand seeds</h1>
-            <p className="lead">Compare young startups with past seeds at the same age.</p>
-          </>
-        )}
+        {page === "seeds" && <Seeds />}
         {page === "missing" && <Missing />}
       </main>
       <footer>
