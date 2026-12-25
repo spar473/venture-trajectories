@@ -130,6 +130,12 @@ def check_all(root: Path = ROOT) -> list[str]:
             from .record import record_problems
 
             found.extend(record_problems(read_json(data_path)))
+    if not found and all(
+        (data_dir / f"{n}.json").exists() for n in ("histories", "ranges", "coverage", "record")
+    ):
+        from .record import record_sync_problems
+
+        found.extend(record_sync_problems(root))
     return found
 
 

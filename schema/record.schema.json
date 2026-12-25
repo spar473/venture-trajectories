@@ -11,7 +11,7 @@
         "type": "object",
         "additionalProperties": false,
         "required": [
-          "id", "venture_id", "venture_name", "recorded_on", "check_after",
+          "id", "venture_id", "venture_name", "recorded_on", "facts_as_of", "check_after",
           "seed_date", "seed_usd_m", "age_months", "method", "group_size",
           "low_pct", "high_pct", "text", "outcome", "checked_on", "prev_hash", "entry_hash"
         ],
@@ -20,6 +20,7 @@
           "venture_id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
           "venture_name": {"type": "string", "minLength": 1},
           "recorded_on": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+          "facts_as_of": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
           "check_after": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
           "seed_date": {"type": "string", "minLength": 4},
           "seed_usd_m": {"type": "number", "exclusiveMinimum": 0},

@@ -4,6 +4,7 @@ Run: python -m trajectories.record
 """
 
 import sys
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -18,6 +19,7 @@ IMMUTABLE_KEYS = (
     "id",
     "venture_id",
     "recorded_on",
+    "facts_as_of",
     "check_after",
     "seed_date",
     "seed_usd_m",
@@ -54,30 +56,53 @@ def record_problems(record: dict[str, Any]) -> list[str]:
     return out
 
 
-def append_current(root: Path = ROOT) -> int:
+def record_sync_problems(root: Path = ROOT) -> list[str]:
+    """Fail if any range shown today differs from that venture's latest saved entry."""
+    histories, ranges = read_json(root / "data/histories.json"), read_json(root / "data/ranges.json")
+    cov = {e["id"]: e for e in read_json(root / "data/coverage.json")["entries"]}
+    latest = {e["venture_id"]: e for e in read_json(root / "data/record.json")["entries"]}
+    as_of, out = histories["facts_as_of"], []
+    for v in histories["ventures"]:
+        if v["group"] != "seeded-2024-26":
+            continue
+        d = decide_range(v, cov, ranges, as_of)
+        if not d["shown"]:
+            continue
+        saved = latest.get(v["id"])
+        if saved is None:
+            out.append(f"record.json: '{v['id']}' shows a range today but is missing from record.json.")
+        elif (
+            saved["low_pct"],
+            saved["high_pct"],
+            saved["group_size"],
+            saved["method"],
+            saved["text"],
+        ) != (d["low_pct"], d["high_pct"], d["group_size"], ranges["method"], d["text"]):
+            out.append(f"record.json: '{v['id']}' latest saved range differs from today's shown range.")
+    return out
+
+
+def append_current(root: Path = ROOT, *, recorded_on: str | None = None) -> int:
     """Append newly shown ranges for histories.facts_as_of without touching existing entries."""
-    histories = read_json(root / "data" / "histories.json")
-    ranges = read_json(root / "data" / "ranges.json")
-    cov = {e["id"]: e for e in read_json(root / "data" / "coverage.json")["entries"]}
-    path = root / "data" / "record.json"
-    record = read_json(path) if path.exists() else {"entries": []}
-    entries: list[dict[str, Any]] = record["entries"]
-    existing = {(e["venture_id"], e["recorded_on"]) for e in entries}
+    histories, ranges = read_json(root / "data/histories.json"), read_json(root / "data/ranges.json")
+    cov = {e["id"]: e for e in read_json(root / "data/coverage.json")["entries"]}
+    path = root / "data/record.json"
+    entries: list[dict[str, Any]] = (read_json(path) if path.exists() else {"entries": []})["entries"]
+    existing = {(e["venture_id"], e["facts_as_of"]) for e in entries}
     prev = entries[-1]["entry_hash"] if entries else GENESIS
-    as_of = histories["facts_as_of"]
-    added = 0
+    as_of, saved_on, added = histories["facts_as_of"], recorded_on or date.today().isoformat(), 0
     for v in histories["ventures"]:
         if v["group"] != "seeded-2024-26" or (v["id"], as_of) in existing:
             continue
-        decision = decide_range(v, cov, ranges, as_of)
-        info = seed_summary(v, as_of)
+        decision, info = decide_range(v, cov, ranges, as_of), seed_summary(v, as_of)
         if not decision["shown"] or info is None:
             continue
         entry = {
             "id": f"{v['id']}-{as_of}",
             "venture_id": v["id"],
             "venture_name": v["name"],
-            "recorded_on": as_of,
+            "recorded_on": saved_on,
+            "facts_as_of": as_of,
             "check_after": add_months(as_day(info["seed_date"]), 24).isoformat(),
             "seed_date": info["seed_date"],
             "seed_usd_m": info["seed_usd_m"],
