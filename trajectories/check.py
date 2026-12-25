@@ -126,6 +126,10 @@ def check_all(root: Path = ROOT) -> list[str]:
         found.extend(errors)
         if not errors and data_path.name == "histories.json":
             found.extend(histories_problems(read_json(data_path)))
+        if not errors and data_path.name == "record.json":
+            from .record import record_problems
+
+            found.extend(record_problems(read_json(data_path)))
     return found
 
 
