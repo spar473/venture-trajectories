@@ -6,6 +6,7 @@ from .dates import as_day, in_words, months_between, precision
 from .match import find_look_alikes, raised_by, seed_summary
 
 MIN_GROUP_SIZE = 100
+# Mirrors score.METHOD_ORDER so present.py stays free of numpy/scipy imports.
 RANGE_ORDER = ("average", "size_band", "weighted", "monthly", "flow", "trajectory")
 METHOD_LABELS = {
     "average": "Plain average",
@@ -133,7 +134,10 @@ def _compare_ages(v: dict[str, Any], info: dict[str, Any], ctx: tuple[Any, ...])
             vals = (round(age, 1), amt, _fmt_usd(amt or None), lk["total"] if lk["eligible"] else None)
             gap = _gap_text(v, info["seed_date"], age)
         elif stopped_before and stop is not None:
-            vals, gap = (age, None, f"Stopped at {round(stop)} months", None), f"Stopped at {round(stop)}m"
+            vals, gap = (
+                (age, None, f"Stopped at {round(stop)} months", None),
+                f"Stopped at {round(stop)} months",
+            )
         else:
             vals, gap = (age, None, "Not reached yet", None), f"{round(live)} months since seed"
         age_m, usd_m, usd_t, lk_n = vals

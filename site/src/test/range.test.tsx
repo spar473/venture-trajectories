@@ -5,7 +5,7 @@ import { expectNoAxeProblems, open } from "./helpers";
 
 test("updates range when sliders move and contains zero company names", async () => {
   open("#/range");
-  expect(screen.getByRole("heading", { name: "What moves the range" })).toBeTruthy();
+  expect(screen.getByRole("heading", { name: "Explore the AI range" })).toBeTruthy();
   expect(screen.getAllByText(/10 to 20 in 100/).length).toBeGreaterThanOrEqual(1);
 
   const ageSlider = screen.getByLabelText(/Months since seed:/);

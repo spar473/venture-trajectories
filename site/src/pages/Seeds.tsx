@@ -19,7 +19,8 @@ export function Seeds() {
     <>
       <h1 tabIndex={-1}>Recent New Zealand seeds</h1>
       <p className="lead">
-        Compares young startups with past seeds that raised a similar amount by the same age.
+        Two separate views: outside AI group rates for Series A within two years, and named Venture Histories
+        matches.
       </p>
       <div className="bar">
         <label className="vh" htmlFor="seed-search">
@@ -56,7 +57,8 @@ export function Seeds() {
         )}
       </div>
       <p className="s m">
-        Bars run from 0 to {site.scale_max} in 100. Newest seed first.
+        Only AI products get the outside range (0 to {site.scale_max} in 100); seed age shifts it. Newest
+        seed first.
       </p>
 
       <div className="seed-head" aria-hidden="true">
@@ -64,7 +66,7 @@ export function Seeds() {
         <span>Seed age</span>
         <span>Seed size</span>
         <span>Look-alikes</span>
-        <span>AI group range (2 years)</span>
+        <span>AI Series A range (2 years)</span>
       </div>
 
       {shown.length === 0 ? (
@@ -90,6 +92,7 @@ export function Seeds() {
                   {seed.look_alikes.eligible ? seed.look_alikes.total : "Early rounds missing"}
                 </span>
                 <span className="seed-range">
+                  {seed.range.shown && <span className="sub phone-only">AI Series A within 2 years</span>}
                   <RangeBar range={seed.range} />
                 </span>
               </a>

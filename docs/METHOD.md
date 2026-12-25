@@ -53,7 +53,7 @@ Both funding files are scored twice: labelled Series A rounds only (headline), a
 | `flow` | 0.11648 | +1.72% (+1.23% to +2.26%) | +5.03% | 4/10 (40%) |
 | `trajectory` | 0.11243 | +5.14% (+3.45% to +6.71%) | +15.91% | 2/10 (20%) |
 
-Stepwise `trajectory` search on Crunchbase kept `size_rank` (`0.108484` to `0.103507`) and `industry` (`0.103507` to `0.103319`), and rejected `market` (`0.104095`) and `country` (`0.104026`).
+Stepwise `trajectory` search (full-dataset diagnostic fit, separate from the walk-forward scores above) on Crunchbase kept `size_rank` (`0.108484` to `0.103507`) and `industry` (`0.103507` to `0.103319`), and rejected `market` (`0.104095`) and `country` (`0.104026`).
 
 **AI 2023 to 2024** ($n = 232$ seeds, 32 raises, 5 non-US raises, so flagged too few to judge):
 
@@ -66,13 +66,13 @@ Stepwise `trajectory` search on Crunchbase kept `size_rank` (`0.108484` to `0.10
 | `flow` | 0.11811 | +6.29% (+1.15% to +12.28%) | 5/10 (50%) |
 | `trajectory` | 0.10782 | +14.45% (+8.15% to +20.93%) | 9/10 (90%) |
 
-Stepwise `trajectory` search on AI kept `size_rank` (`0.108908` to `0.098090`) and `country` (`0.098090` to `0.096138`), and rejected `market` (`0.098805`).
+Stepwise `trajectory` search (full-dataset diagnostic fit) on AI kept `size_rank` (`0.108908` to `0.098090`) and `country` (`0.098090` to `0.096138`), and rejected `market` (`0.098805`).
 
-**Why `average` won:** Five methods had lower Brier error than `average` on Crunchbase (four by more than 2%), but every method missed the 85% range honesty mark (`1/10` to `4/10`) because Series A raising rates fell sharply between 2005 to 2007 and 2010 to 2011. Pass marks were committed before scoring and left untouched, so `average` builds `data/ranges.json`. Under `average`, age shifts the range (`10 to 25 in 100` at 0m, `up to 5 in 100` at 18m) while seed size stays flat.
+**Why `average` won:** Five methods had lower Brier error than `average` on Crunchbase (four by more than 2%), but every method missed the 85% range honesty mark (`1/10` to `4/10`) because Series A raising rates fell sharply between 2005 to 2007 and 2010 to 2011. Completed-cohort methods (`average`, `size_band`, `weighted`) train only on seeds with 24 months finished before the cutoff, whereas survival models (`monthly`, `flow`, `trajectory`) also use right-censored exposure up to the cutoff. Pass marks were committed before scoring and left untouched, so `average` builds `data/ranges.json`. Under `average`, age shifts the range (`10 to 25 in 100` at 0m, `up to 5 in 100` at 18m) while seed size stays flat.
 
 ## Ranges, hold-back rules and look-alikes
 
-Shown ranges take the outer ends of the two 90% intervals (labelled only, and with unlabelled later rounds), rounded to the nearest 5. Zero is never printed (e.g. `up to 5 in 100`). Ranges are held back when a venture is resolved or past two years, its seed amount is unknown, it is not an AI product (`data/coverage.json`), or fewer than 100 similar seeds exist.
+Shown ranges take the outer ends of the two 90% intervals (labelled only, and with unlabelled later rounds), rounded to the nearest 5 on integer ages `0..18` (rounding to the nearest 5 narrows some cells compared with the raw 90% Jeffreys bounds). Zero is never printed (e.g. `up to 5 in 100`). Ranges are held back when a venture is resolved or past two years, its seed amount is unknown, it is not an AI product (`data/coverage.json`), or fewer than 100 similar seeds exist.
 
 A Venture Histories startup is a look-alike when it has no `early_rounds_missing` flag, raised between half and double the subject's total by the same seed age, had not raised a Series A or stopped by that age, and was followed for at least 24 months (or stopped earlier). Matches sort closest first and group by 24-month outcome (`raised a Series A`, `still going`, `closed or sold`), with later events stated separately. Fewer than five matches triggers a too-few-to-show-a-pattern note.
 

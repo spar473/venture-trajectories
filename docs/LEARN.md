@@ -22,7 +22,7 @@ Notice how `k = 40` nudges a small noisy rate slightly toward `10%` without drow
 
 Contented raised a `US$2.48m` Seed on 11 February 2026 (`10.4` months old as of 25 December 2026).
 
-- **Group range:** because `average` won the method test, the site checks `451` AI seeds still at risk at 10 months and prints `10 to 15 in 100` (outer ends of the two 90% Jeffreys intervals around the labelled-only rate `9.9%` and unlabelled-inclusive rate `13.7%`, rounded to the nearest 5).
+- **Group range:** because `average` won the method test, the site looks up the integer age-`10` grid cell (`463` seeds labelled-only at `9.9%`; `451` seeds unlabelled-inclusive at `13.7%`, with `451` shown as the conservative smaller count) and prints `10 to 15 in 100` (outer ends of the two 90% Jeffreys intervals, `[7.83%, 16.58%]`, rounded to the nearest 5). At Contented's exact `10.4` months, the rounded outer interval is `5 to 15 in 100`.
 - **Look-alikes:** 6 Venture Histories startups raised between half and double `US$2.48m` by 10 months: 2 raised a Series A within two years (Morse Micro, Tracksuit), 3 were still going without one at two years (Dawn Aerospace, Heidi, Winely), and 1 entered liquidation (Supie). Note how 24-month status differs from later outcomes: Heidi had no Series A at 24 months, then raised one at 26 months and a Series C by 2026.
 
 ### 3. Why `size_band` worked on Crunchbase but failed on AI

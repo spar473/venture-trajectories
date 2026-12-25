@@ -21,7 +21,7 @@ test("holds back non-AI range for Exaba and flags fewer than five matches", () =
 test("shows range and early-rounds-missing note for COUNT", () => {
   open("#/venture/count");
   expect(screen.getAllByText(/10 to 25 in 100/).length).toBeGreaterThanOrEqual(1);
-  expect(screen.getByText(/Early rounds are missing for COUNT/)).toBeTruthy();
+  expect(screen.getByText(/Earlier round amounts aren't known for COUNT/)).toBeTruthy();
 });
 
 test("shows zero look-alikes note for Marloo", () => {

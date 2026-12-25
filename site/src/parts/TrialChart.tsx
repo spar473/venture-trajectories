@@ -76,7 +76,7 @@ export function TrialChart() {
         })}
 
         <text x={left + plotW / 2} y={height - 6} textAnchor="middle">
-          {narrow ? "Lower error than average" : "Lower error than plain average (higher is better)"}
+          {narrow ? "Lower error (higher is better)" : "Lower error than plain average (higher is better)"}
         </text>
       </svg>
 

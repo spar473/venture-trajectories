@@ -11,6 +11,8 @@ const GROUP_LABELS: { key: keyof SeedEntry["look_alikes"]["groups"]; title: stri
 ];
 
 function PeerRow({ item, ageMonths }: { item: LookAlikeItem; ageMonths: number | null }) {
+  const later = item.later.replace(/\.$/, "");
+  const at24 = item.at_24m.replace(/\.$/, "");
   return (
     <li>
       <b>
@@ -19,8 +21,8 @@ function PeerRow({ item, ageMonths }: { item: LookAlikeItem; ageMonths: number |
       <span className="sub">
         {fmtUsd(item.raised_usd_m)} raised by {Math.round(ageMonths ?? 0)} months ({item.industry}).
       </span>
-      <span className="sub">{item.at_24m}.</span>
-      <span className="sub">Later: {item.later}</span>
+      <span className="sub">{at24}.</span>
+      <span className="sub">{later.startsWith("Latest known") ? `${later}.` : `Later: ${later}.`}</span>
     </li>
   );
 }
@@ -55,13 +57,13 @@ export function OneVenture({ seed }: { seed: SeedEntry }) {
         <TrajectoryChart series={series} caption={caption} legend="venture" />
 
         <aside className="panel" aria-labelledby="range-heading">
-          <h2 id="range-heading">AI group range (2 years)</h2>
+          <h2 id="range-heading">AI Series A range (2 years)</h2>
           <RangeBar range={seed.range} showTicks />
           {seed.range.shown && (
             <>
               <p style={{ marginTop: 12 }}>{seed.range.text}</p>
               <p className="s m">
-                From AI funding rounds in {site.dataset_years} ({site.method_label}).
+                From outside AI funding rounds in {site.dataset_years} ({site.method_label}).
               </p>
               <p className="caution">{site.caution}</p>
             </>
@@ -74,7 +76,7 @@ export function OneVenture({ seed }: { seed: SeedEntry }) {
             Compare
           </a>
           <a className="button" href={seed.venture_histories_url}>
-            Venture Histories
+            Venture Histories ↗
           </a>
         </aside>
       </div>
@@ -83,7 +85,8 @@ export function OneVenture({ seed }: { seed: SeedEntry }) {
         <h2 id="peers-heading">Look-alikes from Venture Histories</h2>
         {!lk.eligible ? (
           <p className="m">
-            Early rounds are missing for {seed.name}, so it gets no look-alikes and does not count as one.
+            Earlier round amounts aren't known for {seed.name}, so it gets no look-alikes and does not count
+            as one.
           </p>
         ) : lk.total === 0 ? (
           <p className="m">
@@ -94,7 +97,7 @@ export function OneVenture({ seed }: { seed: SeedEntry }) {
           <>
             <p className="s m">
               {lk.total} startup{lk.total === 1 ? "" : "s"} raised between half and double{" "}
-              {fmtUsd(lk.own_usd_m ?? 0)} by {seed.age_words}. Closest amount first.
+              {fmtUsd(lk.own_usd_m ?? 0)} by {seed.age_words}. Closest amount first within each outcome group.
               {lk.total < 5 && " Fewer than five matches, so too few to show a pattern."}
             </p>
             <div className="peer-groups">
