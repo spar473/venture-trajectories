@@ -3,14 +3,15 @@ import { links } from "../route";
 
 export function Record() {
   const { entries, status_text } = site.record;
+  const sorted = [...entries].sort((a, b) => a.check_after.localeCompare(b.check_after));
 
   return (
     <>
       <h1 tabIndex={-1}>Track record</h1>
       <p className="lead">{status_text}</p>
       <p className="s m">
-        Every shown range is saved with a hash link before two years pass. It is checked only after each
-        startup reaches two years from its first Seed.
+        Every shown AI Series A range is saved before two years pass, linked by SHA-256 hash. Four non-AI
+        startups have no saved range. Outcomes are checked after each startup reaches two years from Seed.
       </p>
 
       <table className="stack">
@@ -21,14 +22,19 @@ export function Record() {
             <th scope="col">Saved on</th>
             <th scope="col">Check after</th>
             <th scope="col">Seed and age</th>
-            <th scope="col">Saved range</th>
+            <th scope="col">Saved Series A range (2y)</th>
+            <th scope="col">Hash</th>
             <th scope="col">Outcome</th>
           </tr>
         </thead>
         <tbody>
-          {entries.map((entry) => {
+          {sorted.map((entry) => {
             const label =
-              entry.low_pct === 0 ? `up to ${entry.high_pct} in 100` : `${entry.low_pct} to ${entry.high_pct} in 100`;
+              entry.low_pct === 0
+                ? `up to ${entry.high_pct} in 100`
+                : entry.low_pct === entry.high_pct
+                  ? `about ${entry.high_pct} in 100`
+                  : `${entry.low_pct} to ${entry.high_pct} in 100`;
             return (
               <tr key={entry.id}>
                 <th scope="row">
@@ -41,6 +47,9 @@ export function Record() {
                 </td>
                 <td data-l="Saved range">
                   {label} ({entry.group_size} seeds)
+                </td>
+                <td data-l="Hash">
+                  <code className="hash">{entry.entry_hash.slice(0, 12)}</code>
                 </td>
                 <td data-l="Outcome">{entry.outcome ?? "Pending"}</td>
               </tr>

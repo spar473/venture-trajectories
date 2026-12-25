@@ -84,6 +84,9 @@ export function TrajectoryChart({ series, caption, guideMonth = null, legend = "
 
   const ordered = [...prepared].sort((a, b) => (a.slot === -1 ? -1 : b.slot === -1 ? 1 : 0));
   const subject = prepared.find((s) => s.slot === null);
+  const peerCount = prepared.filter((s) => s.slot === -1).length;
+  const anyClipped = prepared.some((s) => s.clipped);
+  const anyStoppedInWindow = prepared.some((s) => s.slot === -1 && s.stopped && (s.endMonths ?? 0) <= maxMonths);
 
   return (
     <figure>
@@ -94,19 +97,25 @@ export function TrajectoryChart({ series, caption, guideMonth = null, legend = "
               <span className="key-line" />
               {subject?.name ?? "This venture"}
             </span>
-            <span>
-              <span className="key-line g" />
-              Look-alike Venture Histories startups
-            </span>
+            {peerCount > 0 && (
+              <span>
+                <span className="key-line g" />
+                Look-alike startups{anyStoppedInWindow ? " (× closed or sold)" : ""}
+              </span>
+            )}
+            <span className="s m">Log scale</span>
           </>
         ) : (
-          prepared
-            .filter((s) => s.slot !== null && s.slot >= 0)
-            .map((s) => (
-              <Name key={s.id} slot={s.slot!}>
-                {s.name}
-              </Name>
-            ))
+          <>
+            {prepared
+              .filter((s) => s.slot !== null && s.slot >= 0)
+              .map((s) => (
+                <Name key={s.id} slot={s.slot!}>
+                  {s.name}
+                </Name>
+              ))}
+            <span className="s m">Log scale</span>
+          </>
         )}
       </div>
 
@@ -190,6 +199,11 @@ export function TrajectoryChart({ series, caption, guideMonth = null, legend = "
           Months since first Seed
         </text>
       </svg>
+      {anyClipped && (
+        <p className="s m" style={{ marginTop: 4 }}>
+          Chart stops at {maxMonths} months. See the table below for full known totals.
+        </p>
+      )}
 
       <details>
         <summary>Show chart as a table</summary>

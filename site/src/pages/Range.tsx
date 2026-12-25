@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { site } from "../data";
 import { RangeBar } from "../parts/RangeBar";
+import { links } from "../route";
 
 /** Two sliders doing pure lookup in precomputed grid cells. Zero company names on this page. */
 export function Range() {
@@ -23,9 +24,10 @@ export function Range() {
 
   return (
     <>
-      <h1 tabIndex={-1}>What moves the range</h1>
+      <h1 tabIndex={-1}>Explore the AI range</h1>
       <p className="lead">
-        Move either slider to see how often AI seeds raised a Series A within two years.
+        See how Series A rates from outside AI rounds change with seed age. Seed size stays flat under{" "}
+        {site.method_label}.
       </p>
 
       <div className="sliders">
@@ -73,11 +75,13 @@ export function Range() {
           <>
             <p style={{ marginTop: 12 }}>{cell.text}</p>
             <p className="s m">
-              Based on {cell.group_size} AI seeds from {site.dataset_years} ({site.method_label}).
+              From {site.dataset_years} outside AI funding rounds ({site.method_label}).
             </p>
           </>
         )}
-        <p className="s m">{site.slider.note}</p>
+        <p className="s m">
+          {site.slider.note} <a href={links.method}>See the method test.</a>
+        </p>
         <p className="caution">{site.caution}</p>
       </section>
     </>

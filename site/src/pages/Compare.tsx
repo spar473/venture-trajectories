@@ -66,7 +66,7 @@ export function Compare({ ids }: { ids: string[] }) {
     <>
       <h1 tabIndex={-1}>Compare startups</h1>
       <p className="lead">
-        Line up two or three ventures at the same age since their first Seed.
+        Compare two or three ventures today, or line them up at 6, 12, or 24 months after Seed.
       </p>
 
       <div className="pick">
@@ -149,7 +149,7 @@ export function Compare({ ids }: { ids: string[] }) {
         </thead>
         <tbody>
           <tr>
-            <th scope="row">Money raised</th>
+            <th scope="row">Total raised (incl. pre-seed)</th>
             {picked.map((v) => (
               <td key={v.id} data-l={v.name} className="amount">
                 {v.compare_ages[age].raised_text}
@@ -168,20 +168,30 @@ export function Compare({ ids }: { ids: string[] }) {
             <th scope="row">Look-alikes</th>
             {picked.map((v) => {
               const count = v.compare_ages[age].look_alike_count;
+              const resolved = v.compare_ages[age].range.shown === false && v.compare_ages[age].range.reason_code === "resolved";
               return (
                 <td key={v.id} data-l={v.name}>
-                  {count === null ? "Not available" : count}
+                  {resolved ? "Past two years" : count === null ? "Not available" : count}
                 </td>
               );
             })}
           </tr>
           <tr>
-            <th scope="row">AI group range (0 to {site.scale_max})</th>
-            {picked.map((v, slot) => (
-              <td key={v.id} data-l={v.name}>
-                <RangeBar range={v.compare_ages[age].range} colour={`var(--c${slot})`} />
-              </td>
-            ))}
+            <th scope="row">AI Series A range (0 to {site.scale_max} in 100)</th>
+            {picked.map((v, slot) => {
+              const rng = v.compare_ages[age].range;
+              return (
+                <td key={v.id} data-l={v.name}>
+                  {!rng.shown && rng.reason_code === "resolved" ? (
+                    <a className="rnone" href={v.venture_histories_url}>
+                      {rng.reason}
+                    </a>
+                  ) : (
+                    <RangeBar range={rng} colour={`var(--c${slot})`} />
+                  )}
+                </td>
+              );
+            })}
           </tr>
         </tbody>
       </table>

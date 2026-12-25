@@ -17,7 +17,7 @@ test("method page shows two separate sides and all six methods including losers"
   open("#/method");
   expect(screen.getByRole("heading", { name: "How it works" })).toBeTruthy();
   expect(screen.getByText("Outside funding files")).toBeTruthy();
-  expect(screen.getByText("Venture Histories", { selector: "h2" })).toBeTruthy();
+  expect(screen.getByRole("link", { name: "Venture Histories" })).toBeTruthy();
   for (const label of [
     "Plain average",
     "Size band (half to double)",

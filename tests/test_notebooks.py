@@ -6,6 +6,8 @@ from pathlib import Path
 import nbclient
 import nbformat
 
+from tests.test_foundation import BANNED_WORDS, NOREPLY
+
 ROOT = Path(__file__).resolve().parent.parent
 NOTEBOOKS_DIR = ROOT / "notebooks"
 EXPECTED = (
@@ -16,29 +18,6 @@ EXPECTED = (
     "05_our_own_model.ipynb",
     "06_checking_ranges.ipynb",
 )
-
-BANNED_PARTS = [
-    "lev-erage",
-    "ro-bust",
-    "seam-less",
-    "compre-hensive",
-    "pow-erful",
-    "del-ve",
-    "un-lock",
-    "em-power",
-    "in-sights",
-    "jour-ney",
-    "eco-system",
-    "holis-tic",
-]
-BANNED_WORDS = [part.replace("-", "") for part in BANNED_PARTS] + [
-    "cutting-edge",
-    "state-of-the-art",
-    "best-in-class",
-    "ai-powered",
-    "game-changing",
-]
-NOREPLY = "162388637+spar473@users.noreply.github.com"
 
 
 def test_notebooks_structure_wording_and_privacy() -> None:
