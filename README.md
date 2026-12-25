@@ -4,7 +4,7 @@ Compares eight young New Zealand startups against past funding rounds in two sep
 
 ![The Seeds front page: eight recent New Zealand startups newest first with seed age, seed size, look-alike count, and fixed-scale AI group ranges](docs/screens/seeds.png)
 
-Open any startup to see its funding curve alongside its look-alikes, compare two or three ventures at the same seed age, explore the range sliders without company names, inspect the dated hash-chained record, or read how all six tested methods scored.
+Open any startup to see its funding curve alongside its look-alikes, compare two or three ventures at the same seed age, explore the range slider without company names, inspect the public dated log, or read how all six tested methods scored.
 
 ![One venture page showing Contented alongside six look-alike Venture Histories startups](docs/screens/venture-contented.png)
 
@@ -16,9 +16,10 @@ Compare two or three ventures side by side across Today, 6, 12, or 24 months on 
 
 - **What one company will do next.** Ranges describe a large past group and are never advice or a forecast for any named startup.
 - **Every Series A round.** Some rounds never reach public news: only 37 of 85 AI companies founded since 2021 with a Series B or later show an earlier Series A (44%), so the true rate may be higher.
-- **Whether past markets match today.** Raising rates fell sharply between 2005 and 2011, which caused every tested method to miss the pre-committed 85% range honesty mark.
+- **Whether look-alikes reflect typical odds.** Venture Histories' 51 startups were chosen, not sampled, and include many well-known successes. These are examples, not odds.
+- **Whether past markets match today.** Every tested method missed the pre-committed 85% range honesty mark on Crunchbase 2010 to 2011 (plain average hit 3 of 10 too). Likely causes are falling raising rates after 2007, early Crunchbase years possibly holding more later-added successes, and (for plain average) ignoring seed size while the check groups by size.
 - **Product, revenue, or team quality.** Funding files record only announced rounds, amounts, dates, and basic sector tags.
-- **A blind hold-out score.** Both historical files were inspected before the test. The clean test is `data/record.json`, checked after two years pass from each seed date.
+- **A blind hold-out score.** Both historical files were inspected before the test. `data/record.json` is a public, dated log (too few ventures to prove honesty). The real clean test is scoring the methods on a newer funding file using seeds from after June 2026 once they are two years old.
 
 ## Run it yourself
 

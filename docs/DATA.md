@@ -17,10 +17,10 @@ Code in this repository is under the [MIT License](../LICENSE). Wording and Vent
 | File | Contents |
 |---|---|
 | `data/histories.json` | Normalised Venture Histories snapshot and source metadata at one git commit |
-| `data/trial.json` | Walk-forward test scores for all six methods, pass marks, baselines, and winner (`average`) |
-| `data/ranges.json` | Precomputed 30 x 19 grid of rounded 90% ranges by seed size and age, plus group sizes |
+| `data/trial.json` | Walk-forward test scores for all six methods, pass marks, baselines, and fallback choice (`average`) |
+| `data/ranges.json` | Precomputed 30 x 19 grid of outward-rounded 90% ranges by seed size and age, plus raw bounds and group sizes |
 | `data/coverage.json` | AI product check (`is_ai`, reason, source URL) for all 11 `seeded-2024-26` ventures |
-| `data/record.json` | Append-only dated record of shown ranges with SHA-256 hash links |
+| `data/record.json` | Public, dated append-only log of shown ranges with `recorded_on`, `facts_as_of`, and SHA-256 hash links |
 
 Schemas for every tracked data file live in `schema/*.schema.json` and are validated on every run of `python run_checks.py`.
 
@@ -30,7 +30,7 @@ Schemas for every tracked data file live in `schema/*.schema.json` and are valid
 - **No closures in the AI file.** A startup that stops announcing rounds is treated as "not seen to raise", never "closed".
 - **Small AI test window.** Only 32 labelled Series A raises fall in 2023 to 2024 (and 5 non-US raises), so the AI test alone is too small to judge methods.
 - **Missing early money.** Venture Histories flags `COUNT` with `early_rounds_missing: true`, so it receives no look-alikes and does not count as one.
-- **Date limits.** Both outside funding files were examined before running the trial. `data/record.json` provides the clean forward check once two years pass from each seed date.
+- **Date limits.** Both outside funding files were examined before running the trial. `data/record.json` is a public, dated log (too few ventures to prove honesty). The real clean test requires scoring the methods on a newer funding file using seeds from after June 2026 once they are two years old.
 
 ## Rebuilding
 
