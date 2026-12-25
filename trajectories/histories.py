@@ -65,8 +65,7 @@ def _read_archive(source_dir: Path, commit: str) -> dict[str, Any]:
         raise ValueError(f"Source directory '{source_dir}' does not exist. Pass a valid --source-dir.")
     try:
         raw = subprocess.check_output(
-            ["git", "-C", str(source_dir), "archive", "--format=tar", commit, "data"],
-            stderr=subprocess.PIPE,
+            ["git", "-C", str(source_dir), "archive", "--format=tar", commit, "data"], stderr=subprocess.PIPE
         )
     except subprocess.CalledProcessError as error:
         detail = error.stderr.decode("utf-8", errors="replace").strip()
@@ -74,14 +73,15 @@ def _read_archive(source_dir: Path, commit: str) -> dict[str, Any]:
     loaded: dict[str, Any] = {}
     with tarfile.open(fileobj=io.BytesIO(raw), mode="r:") as archive:
         for member in archive.getmembers():
-            if member.isfile() and member.name.endswith(".json"):
-                handle = archive.extractfile(member)
-                if handle is None:
-                    continue
-                try:
-                    loaded[member.name] = json.loads(handle.read().decode("utf-8"))
-                except json.JSONDecodeError as error:
-                    raise ValueError(f"{member.name} is not valid JSON: {error.msg}.") from None
+            if not (member.isfile() and member.name.endswith(".json")):
+                continue
+            handle = archive.extractfile(member)
+            if handle is None:
+                continue
+            try:
+                loaded[member.name] = json.loads(handle.read().decode("utf-8"))
+            except json.JSONDecodeError as error:
+                raise ValueError(f"{member.name} is not valid JSON: {error.msg}.") from None
     return loaded
 
 
@@ -95,39 +95,27 @@ def _pick(mapping: dict[str, Any], fields: tuple[str, ...]) -> dict[str, Any]:
     return {key: mapping[key] for key in fields if key in mapping}
 
 
-def _extract_venture(raw: dict[str, Any]) -> dict[str, Any]:
-    entry = _pick(raw, VENTURE_FIELDS)
-    entry["venture_histories_url"] = f"{SITE_BASE}{raw['id']}"
-    entry["rounds"] = [_pick(r, ROUND_FIELDS) for r in raw["rounds"]]
-    entry["events"] = [_pick(e, EVENT_FIELDS) for e in raw["events"]]
-    return entry
-
-
-def build_snapshot(
-    archive: dict[str, Any],
-    commit: str,
-    repo_url: str = DEFAULT_REPO,
-) -> dict[str, Any]:
+def build_snapshot(archive: dict[str, Any], commit: str, repo_url: str = DEFAULT_REPO) -> dict[str, Any]:
     """Turn raw Venture Histories archive JSON files into our normalized histories snapshot."""
     _validate_commit(commit)
     collection = _require(archive, "data/collection.json")
     facts_as_of = _require(archive, "data/facts_as_of.json")["facts_as_of"]
     industries = _require(archive, "data/industries.json")
     raw_sources = _require(archive, "data/sources.json")
-
-    ventures = []
-    used_sources: set[str] = set()
+    ventures, used = [], set()
     for vid in collection["venture_order"]:
-        raw_venture = _require(archive, f"data/ventures/{vid}.json")
-        ventures.append(_extract_venture(raw_venture))
-        used_sources.update(raw_venture.get("founded_sources", []))
-        for fact in raw_venture["rounds"] + raw_venture["events"]:
-            used_sources.update(fact.get("sources", []))
-
-    missing = sorted(sid for sid in used_sources if sid not in raw_sources)
+        raw = _require(archive, f"data/ventures/{vid}.json")
+        entry = _pick(raw, VENTURE_FIELDS)
+        entry["venture_histories_url"] = f"{SITE_BASE}{raw['id']}"
+        entry["rounds"] = [_pick(r, ROUND_FIELDS) for r in raw["rounds"]]
+        entry["events"] = [_pick(e, EVENT_FIELDS) for e in raw["events"]]
+        ventures.append(entry)
+        used.update(raw.get("founded_sources", []))
+        for fact in raw["rounds"] + raw["events"]:
+            used.update(fact.get("sources", []))
+    missing = sorted(sid for sid in used if sid not in raw_sources)
     if missing:
         raise ValueError(f"Referenced source ids missing from sources.json: {', '.join(missing)}.")
-    sources = {sid: _pick(raw_sources[sid], SOURCE_FIELDS) for sid in sorted(used_sources)}
     return {
         "source_repo": repo_url.rstrip("/").removesuffix(".git"),
         "commit": commit,
@@ -135,43 +123,29 @@ def build_snapshot(
         "groups": collection["groups"],
         "industries": industries,
         "ventures": ventures,
-        "sources": sources,
+        "sources": {sid: _pick(raw_sources[sid], SOURCE_FIELDS) for sid in sorted(used)},
     }
 
 
 def import_commit(
-    commit: str,
-    source_dir: Path,
-    output_path: Path = OUTPUT,
-    repo_url: str = DEFAULT_REPO,
+    commit: str, source_dir: Path, output_path: Path = OUTPUT, repo_url: str = DEFAULT_REPO
 ) -> dict[str, Any]:
     """Import Venture Histories from source_dir at commit and write output_path."""
-    archive = _read_archive(source_dir, commit)
-    snapshot = build_snapshot(archive, commit, repo_url=repo_url)
+    snapshot = build_snapshot(_read_archive(source_dir, commit), commit, repo_url=repo_url)
     write_json(output_path, snapshot)
     return snapshot
 
 
-def _parse_args(argv: list[str] | None) -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Import Venture Histories facts at one commit.")
-    parser.add_argument("--commit", required=True, help="Full 40-character commit SHA.")
-    parser.add_argument(
-        "--source-dir",
-        type=Path,
-        required=True,
-        help="Path to a local Venture Histories git checkout (never stored in output).",
-    )
-    parser.add_argument("--repo", default=DEFAULT_REPO, help="Public repository URL to record.")
-    parser.add_argument("--output", type=Path, default=OUTPUT, help="Destination JSON file.")
-    return parser.parse_args(argv)
-
-
 def main(argv: list[str] | None = None) -> int:
-    args = _parse_args(argv)
-    snapshot = import_commit(args.commit, args.source_dir, args.output, repo_url=args.repo)
+    parser = argparse.ArgumentParser(description="Import Venture Histories facts at one commit.")
+    parser.add_argument("--commit", required=True)
+    parser.add_argument("--source-dir", type=Path, required=True)
+    parser.add_argument("--repo", default=DEFAULT_REPO)
+    parser.add_argument("--output", type=Path, default=OUTPUT)
+    args = parser.parse_args(argv)
+    snap = import_commit(args.commit, args.source_dir, args.output, repo_url=args.repo)
     print(
-        f"Imported {len(snapshot['ventures'])} ventures and {len(snapshot['sources'])} sources "
-        f"at commit {snapshot['commit'][:7]} -> {args.output.name}"
+        f"Imported {len(snap['ventures'])} ventures, {len(snap['sources'])} sources at {snap['commit'][:7]}."
     )
     return 0
 
