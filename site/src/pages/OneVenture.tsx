@@ -65,6 +65,10 @@ export function OneVenture({ seed }: { seed: SeedEntry }) {
               <p className="s m">
                 From outside AI funding rounds in {site.dataset_years} ({site.method_label}).
               </p>
+              <p className="s m">
+                This kind of range held the real rate for only 3 of 10 groups in the 2010 to 2011 test, so
+                treat it as rough. It also ignores seed size.
+              </p>
               <p className="caution">{site.caution}</p>
             </>
           )}
@@ -83,6 +87,10 @@ export function OneVenture({ seed }: { seed: SeedEntry }) {
 
       <section aria-labelledby="peers-heading">
         <h2 id="peers-heading">Look-alikes from Venture Histories</h2>
+        <p className="s m">
+          Venture Histories' 51 startups were chosen, not sampled, and include many well-known successes.
+          These are examples, not odds.
+        </p>
         {!lk.eligible ? (
           <p className="m">
             Earlier round amounts aren't known for {seed.name}, so it gets no look-alikes and does not count

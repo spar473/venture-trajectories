@@ -106,6 +106,7 @@ export interface RecordEntry {
   venture_id: string;
   venture_name: string;
   recorded_on: string;
+  facts_as_of: string;
   check_after: string;
   seed_date: string;
   seed_usd_m: number;

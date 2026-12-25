@@ -2,22 +2,27 @@ import { screen } from "@testing-library/react";
 import { expect, test } from "vitest";
 import { expectNoAxeProblems, open } from "./helpers";
 
-test("record page states nothing can be checked yet and lists all four entries", async () => {
+test("record page states nothing can be checked yet and lists all five entries", async () => {
   open("#/record");
   expect(screen.getByRole("heading", { name: "Track record" })).toBeTruthy();
   expect(screen.getByText("Nothing can be checked yet.")).toBeTruthy();
+  expect(screen.getByText(/public, dated log/i)).toBeTruthy();
   expect(screen.getByText("Contented")).toBeTruthy();
+  expect(screen.getByText("Drumbeat")).toBeTruthy();
   expect(screen.getByText("Sterling")).toBeTruthy();
   expect(screen.getByText("COUNT")).toBeTruthy();
   expect(screen.getByText("Marloo")).toBeTruthy();
   await expectNoAxeProblems();
 });
 
-test("method page shows two separate sides and all six methods including losers", async () => {
+test("method page shows two separate sides, fallback, hint, and all six methods", async () => {
   open("#/method");
   expect(screen.getByRole("heading", { name: "How it works" })).toBeTruthy();
   expect(screen.getByText("Outside funding files")).toBeTruthy();
   expect(screen.getByRole("link", { name: "Venture Histories" })).toBeTruthy();
+  expect(screen.getByText(/fallback/i)).toBeTruthy();
+  expect(screen.getByText(/all 12 combinations/i)).toBeTruthy();
+  expect(screen.getByText(/strong hint, not proof/i)).toBeTruthy();
   for (const label of [
     "Plain average",
     "Size band (half to double)",

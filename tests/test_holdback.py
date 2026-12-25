@@ -48,9 +48,8 @@ def test_all_four_holdback_rules_and_valid_case() -> None:
         == "unknown_seed"
     )
     # 3. Not an AI company
-    assert (
-        decide_range(_venture("non-ai", recent_seed), cov, _ranges(), "2026-12-25")["reason_code"] == "not_ai"
-    )
+    non_ai = decide_range(_venture("non-ai", recent_seed), cov, _ranges(), "2026-12-25")
+    assert non_ai["reason_code"] == "not_ai" and non_ai["reason"] == "No range: not an AI company"
     # 4. Fewer than 100 similar seeds
     assert (
         decide_range(_venture("ai", recent_seed), cov, _ranges(group_size=99), "2026-12-25")["reason_code"]

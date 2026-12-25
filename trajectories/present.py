@@ -79,7 +79,7 @@ def decide_range(
     if venture["id"] not in coverage_by_id:
         return _holdback("resolved", f"Older venture. See {venture['name']} on Venture Histories.")
     if not coverage_by_id[venture["id"]].get("is_ai", False):
-        return _holdback("not_ai", "The recent data covers only AI companies.")
+        return _holdback("not_ai", "No range: not an AI company")
     return _cell_view(lookup_cell(ranges_data, float(info["seed_usd_m"]), age), ranges_data["method"])
 
 
@@ -194,9 +194,9 @@ def _seed_entry(v: dict[str, Any], info: dict[str, Any], ctx: tuple[Any, ...]) -
 def _slider_data(ranges: dict[str, Any]) -> dict[str, Any]:
     cells = {k: [_cell_view(c, ranges["method"]) for c in row] for k, row in ranges["grid"].items()}
     note = (
-        "Seed size does not change the range here because no size-based method cleared the check."
+        "Seed size is not used here because no size-based method passed the range check."
         if ranges["method"] == "average"
-        else "Move either slider to see how the group range changes."
+        else "Move the slider to see how the group range changes."
     )
     return {
         "sizes_usd_m": ranges["sizes_usd_m"],
