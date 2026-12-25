@@ -1,27 +1,29 @@
 import { site } from "../data";
+import { useNarrow } from "../useNarrow";
 
-const WIDTH = 680;
-const LEFT = 198;
-const RIGHT = 110;
 const ROW_H = 38;
 const TOP = 26;
-const BOTTOM = 36;
+const BOTTOM = 48;
 
 /** Horizontal interval chart of all six tested methods (losers included), with folded table. */
 export function TrialChart() {
+  const narrow = useNarrow();
+  const width = narrow ? 420 : 680;
+  const left = narrow ? 178 : 198;
+  const right = narrow ? 62 : 110;
   const rows = site.method.rows;
   const height = TOP + rows.length * ROW_H + BOTTOM;
-  const plotW = WIDTH - LEFT - RIGHT;
+  const plotW = width - left - right;
   const minVal = -4;
   const maxVal = 10;
-  const x = (v: number) => LEFT + ((Math.max(minVal, Math.min(maxVal, v)) - minVal) / (maxVal - minVal)) * plotW;
-  const ticks = [-4, -2, 0, 2, 4, 6, 8, 10];
+  const x = (v: number) => left + ((Math.max(minVal, Math.min(maxVal, v)) - minVal) / (maxVal - minVal)) * plotW;
+  const ticks = narrow ? [-4, 0, 4, 8] : [-4, -2, 0, 2, 4, 6, 8, 10];
 
   return (
     <figure>
       <svg
         className="chart"
-        viewBox={`0 0 ${WIDTH} ${height}`}
+        viewBox={`0 0 ${width} ${height}`}
         role="img"
         aria-label="Crunchbase 2010 to 2011 Brier score gain over plain average for all six methods, with 90 percent range and calibration count."
       >
@@ -36,14 +38,14 @@ export function TrialChart() {
               strokeDasharray={t === 0 ? "4 3" : undefined}
               strokeWidth={t === 0 ? 1.5 : 1}
             />
-            <text x={x(t)} y={height - 16} textAnchor="middle">
+            <text x={x(t)} y={height - 24} textAnchor="middle">
               {t > 0 ? `+${t}%` : `${t}%`}
             </text>
           </g>
         ))}
 
-        <text x={WIDTH - RIGHT + 10} y={TOP - 10} textAnchor="start">
-          Ranges hit
+        <text x={width - right + 8} y={TOP - 10} textAnchor="start">
+          {narrow ? "Hit" : "Ranges hit"}
         </text>
 
         {rows.map((row, idx) => {
@@ -54,7 +56,7 @@ export function TrialChart() {
           const tip = `${row.label}: ${g.gain_pct > 0 ? "+" : ""}${g.gain_pct}% (${g.low_pct}% to ${g.high_pct}%), ${cal.groups_inside}/${cal.groups_total} groups inside range`;
           return (
             <g key={row.id} data-tip={tip}>
-              <text x={LEFT - 10} y={cy + 4} textAnchor="end" className={isWinner ? "ink" : undefined}>
+              <text x={left - 8} y={cy + 4} textAnchor="end" className={isWinner ? "ink" : undefined}>
                 {row.label}
               </text>
               <line x1={x(g.low_pct)} x2={x(g.high_pct)} y1={cy} y2={cy} stroke="var(--ink)" strokeWidth={2.5} />
@@ -66,15 +68,15 @@ export function TrialChart() {
                 stroke="var(--ink)"
                 strokeWidth={2}
               />
-              <text x={WIDTH - RIGHT + 10} y={cy + 4} textAnchor="start">
+              <text x={width - right + 8} y={cy + 4} textAnchor="start">
                 {cal.groups_inside}/{cal.groups_total}
               </text>
             </g>
           );
         })}
 
-        <text x={LEFT + plotW / 2} y={height - 2} textAnchor="middle">
-          Lower error than plain average (higher is better)
+        <text x={left + plotW / 2} y={height - 6} textAnchor="middle">
+          {narrow ? "Lower error than average" : "Lower error than plain average (higher is better)"}
         </text>
       </svg>
 
