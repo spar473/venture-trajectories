@@ -56,6 +56,8 @@ def test_site_data_builds_with_exact_eight_recent_seeds_and_no_names_in_slider()
     assert site["scale_max"] == 50
     assert site["record"]["any_checked"] is False
     assert "nothing can be checked yet" in site["record"]["status_text"].lower()
+    assert "may also be lower for new seeds" in site["caution"].lower()
+    assert "fell between the two test years" in site["caution"].lower()
     slider_text = json.dumps(site["slider"]).lower()
     for venture in read_json(ROOT / "data" / "histories.json")["ventures"]:
         assert venture["name"].lower() not in slider_text, f"company name in slider: {venture['name']}"

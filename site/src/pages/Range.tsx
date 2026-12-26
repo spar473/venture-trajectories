@@ -52,7 +52,8 @@ export function Range() {
           <>
             <p style={{ marginTop: 12 }}>{cell.text}</p>
             <p className="s m">
-              From {site.dataset_years} outside AI funding rounds ({site.method_label}).
+              Only includes seeds still without a Series A at this age. From {site.dataset_years} outside
+              AI funding rounds ({site.method_label}).
             </p>
           </>
         )}

@@ -21,6 +21,8 @@ test("method page shows two separate sides, fallback, hint, and all six methods"
   expect(screen.getByText("Outside funding files")).toBeTruthy();
   expect(screen.getByRole("link", { name: "Venture Histories" })).toBeTruthy();
   expect(screen.getByText(/fallback/i)).toBeTruthy();
+  expect(screen.getByText(/weighted rate is the fair/i)).toBeTruthy();
+  expect(screen.getByText(/same finished seeds/i)).toBeTruthy();
   expect(screen.getByText(/all 12 combinations/i)).toBeTruthy();
   expect(screen.getByText(/strong hint, not proof/i)).toBeTruthy();
   for (const label of [

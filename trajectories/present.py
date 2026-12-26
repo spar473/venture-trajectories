@@ -265,7 +265,8 @@ def build_site_data(
     caution = (
         "Some Series A rounds never made the news, so the real rate may be higher "
         f"(only {msa['with_earlier_a']} of {msa['total_series_b_plus']} AI firms founded since 2021 "
-        f"with a Series B or later show an earlier Series A, or {msa['share_pct']}%)."
+        f"with a Series B or later show an earlier Series A, or {msa['share_pct']}%). "
+        "It may also be lower for new seeds: in both files, the rate fell between the two test years."
     )
     any_checked = any(e["outcome"] is not None for e in entries)
     status = "Scored entries are listed below." if any_checked else "Nothing can be checked yet."

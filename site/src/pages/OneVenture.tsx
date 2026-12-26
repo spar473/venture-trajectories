@@ -63,7 +63,8 @@ export function OneVenture({ seed }: { seed: SeedEntry }) {
             <>
               <p style={{ marginTop: 12 }}>{seed.range.text}</p>
               <p className="s m">
-                From outside AI funding rounds in {site.dataset_years} ({site.method_label}).
+                Only includes seeds still without a Series A at this age. From {site.dataset_years} outside
+                AI funding rounds ({site.method_label}).
               </p>
               <p className="s m">
                 This kind of range held the real rate for only 3 of 10 groups in the 2010 to 2011 test, so

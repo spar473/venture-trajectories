@@ -8,6 +8,8 @@ test("updates range with age slider only and contains zero company names", async
   expect(screen.getByRole("heading", { name: "Explore the AI range" })).toBeTruthy();
   expect(screen.queryByLabelText(/Seed size/i)).toBeNull();
   expect(screen.getAllByText(/10 to 25 in 100/).length).toBeGreaterThanOrEqual(1);
+  expect(screen.getByText(/still without a Series A at this age/i)).toBeTruthy();
+  expect(screen.getByText(/may also be lower for new seeds/i)).toBeTruthy();
 
   const ageSlider = screen.getByLabelText(/Months since seed:/);
   fireEvent.change(ageSlider, { target: { value: "18" } });
