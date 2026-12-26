@@ -70,7 +70,7 @@ Stepwise `trajectory` search (full-dataset diagnostic fit) on AI kept `size_rank
 
 **Why `average` is the fallback:** No method passed the 85% range honesty mark on Crunchbase 2010 to 2011 (`1/10` to `4/10`; plain average also hit only `3/10`). Likely causes include Series A raising rates falling between 2005 to 2007 and 2010 to 2011, Crunchbase's early years possibly holding more successful companies because they were added later, and (for `average`) ignoring seed size while the check groups by size. Completed-cohort methods (`average`, `size_band`, `weighted`) train only on seeds with 24 months finished before the cutoff, whereas survival models (`monthly`, `flow`, `trajectory`) also use right-censored exposure up to the cutoff. Pass marks were committed before scoring and left untouched, so `average` is the fallback used to build `data/ranges.json`. Under `average`, age shifts the range (`10 to 25 in 100` at 0m, `up to 10 in 100` at 18m) while seed size stays flat.
 
-**Seed size carries information:** Even though no method passed the range check, the month-by-month model (`monthly`) and our own model (`trajectory`) both beat `average` in all 12 combinations of file, outcome, and age, with the whole 90% range above zero. Because the 12 combinations overlap and the AI file has too few raises, this is a strong hint and not proof.
+**Seed size carries information:** Even though no method passed the range check, the weighted rate (`weighted`) is the fair comparison for seed size: it uses the same finished seeds as `average` and adds only size rank. It beats `average` in all 12 combinations of file, outcome, and age, with the whole 90% range above zero. Because the 12 combinations overlap and the AI file has too few raises, this is a strong hint, not proof. The month-by-month model (`monthly`) and our own model (`trajectory`) gain more in almost every combination (and in the headline tests above), but both also learn from seeds younger than 24 months, which `average` cannot, so part of their gain may come from fresher data rather than seed size.
 
 ## Ranges, hold-back rules and look-alikes
 
@@ -81,5 +81,11 @@ A Venture Histories startup is a look-alike when it has no `early_rounds_missing
 ## Limits
 
 - Both historical files were inspected before this test, so this is not a blind hold-out. `data/record.json` is a public, dated log (with about five ventures and rates near 15 in 100, seeing none raise is quite likely even if the ranges are right, so it cannot prove honesty). The real clean test is scoring the methods on a newer funding file, using seeds from after June 2026 once they are two years old.
-- Unreported Series A rounds bias raw counts downward (only 37 of 85 AI companies founded since 2021 with Series B or later show an earlier Series A, or 44%).
+- Unreported Series A rounds bias raw counts downward (only 37 of 85 AI companies founded since 2021 with Series B or later show an earlier Series A, or 44%), so the real rate may be higher.
+- The real rate may also be lower for new seeds: in both files, the labelled Series A rate fell between the two test years (`data/trial.json`, age 0):
+
+| File | Earlier year | Later year |
+|---|---|---|
+| Crunchbase | 2010: 161 of 933 (17%) | 2011: 165 of 1,547 (11%) |
+| AI | 2023: 26 of 153 (17%) | 2024: 6 of 79 (8%, very few raises) |
 - Funding files omit product quality, revenue, burn rate, customers, team strength, and private deals.

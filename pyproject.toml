@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "venture-trajectories"
-version = "0.1.0"
+version = "1.0.1"
 description = "Compare young startups with past seeds that raised a similar amount by the same age."
 requires-python = ">=3.12"
 dependencies = [
