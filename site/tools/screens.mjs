@@ -66,7 +66,14 @@ async function look(theme, size, width, height) {
     const labels = await page.evaluate(() => {
       const texts = [...document.querySelectorAll(".chart text")]
         .filter((t) => t.textContent?.trim() !== "×")
-        .map((t) => [t.textContent, t.getBoundingClientRect()]);
+        .map((t) => {
+          const svg = t.closest("svg");
+          const vb = svg?.getAttribute("viewBox")?.split(/\s+/).map(Number) ?? [];
+          const svgRect = svg?.getBoundingClientRect();
+          const scale = vb[2] && svgRect ? svgRect.width / vb[2] : 1;
+          const renderedSize = parseFloat(getComputedStyle(t).fontSize) * scale;
+          return [t.textContent, t.getBoundingClientRect(), renderedSize];
+        });
       const over = texts.flatMap(([a, p], i) =>
         texts
           .slice(i + 1)
@@ -79,9 +86,13 @@ async function look(theme, size, width, height) {
           )
           .map(([b]) => `${a} overlaps ${b}`),
       );
+      const badSize = texts
+        .filter(([, , sz]) => sz < 9.5 || sz > 16)
+        .map(([a, , sz]) => `${a} rendered at ${sz.toFixed(1)} px`);
       return [
         ...over,
         ...texts.filter(([, p]) => p.right > innerWidth).map(([a]) => `${a} runs off screen`),
+        ...badSize,
       ];
     });
     for (const issue of labels) problems.push(`${name}: chart label: ${issue}`);
@@ -102,8 +113,9 @@ async function look(theme, size, width, height) {
 
 await Promise.all(
   ["light", "dark"].flatMap((theme) => [
-    look(theme, "phone", 360, 780),
-    look(theme, "desktop", 1200, 900),
+    look(theme, "phone360", 360, 780),
+    look(theme, "phone", 390, 844),
+    look(theme, "desktop", 1280, 900),
   ]),
 );
 await browser.close();
