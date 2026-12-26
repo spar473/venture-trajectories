@@ -7,6 +7,8 @@ test("shows range, caution, caveats and six look-alikes for Contented", async ()
   expect(screen.getByRole("heading", { name: "Contented" })).toBeTruthy();
   expect(screen.getAllByText(/5 to 20 in 100/).length).toBeGreaterThanOrEqual(1);
   expect(screen.getByText(/3 of 10 groups/)).toBeTruthy();
+  expect(screen.getByText(/still without a Series A at this age/i)).toBeTruthy();
+  expect(screen.getByText(/may also be lower for new seeds/i)).toBeTruthy();
   expect(screen.getByText(/chosen, not sampled/)).toBeTruthy();
   expect(screen.getByText(/examples, not odds/)).toBeTruthy();
   expect(screen.getByText(/37 of 85/)).toBeTruthy();

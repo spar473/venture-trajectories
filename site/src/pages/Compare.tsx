@@ -177,7 +177,10 @@ export function Compare({ ids }: { ids: string[] }) {
             })}
           </tr>
           <tr>
-            <th scope="row">AI Series A range (0 to {site.scale_max} in 100)</th>
+            <th scope="row">
+              AI Series A range (0 to {site.scale_max} in 100)
+              <span className="sub">Seeds still without one at that age</span>
+            </th>
             {picked.map((v, slot) => {
               const rng = v.compare_ages[age].range;
               return (

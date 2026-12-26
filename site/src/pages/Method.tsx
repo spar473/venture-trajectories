@@ -46,9 +46,9 @@ export function Method() {
           causes.
         </p>
         <p className="s m">
-          Seed size still carries information. Both the month-by-month model and our own model beat the plain
-          average in all 12 combinations of file, outcome, and age, with the whole 90% range above zero.
-          Because those 12 overlap and AI raises are few, this is a strong hint, not proof.
+          The weighted rate is the fair test of seed size: it uses the same finished seeds as the plain average,
+          adds only size, and beats the average in all 12 combinations (whole 90% range above zero). Because the
+          12 overlap and AI raises are few, this is a strong hint, not proof.
         </p>
       </section>
 

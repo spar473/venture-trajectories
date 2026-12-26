@@ -57,8 +57,8 @@ export function Seeds() {
         )}
       </div>
       <p className="s m">
-        Only AI products get the outside range (0 to {site.scale_max} in 100); seed age shifts it. Newest
-        seed first.
+        Only AI products get the outside range (0 to {site.scale_max} in 100), counting only seeds still
+        without a Series A at that age. Seed age shifts it. Newest seed first.
       </p>
 
       <div className="seed-head" aria-hidden="true">
