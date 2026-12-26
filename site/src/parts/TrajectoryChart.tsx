@@ -1,3 +1,4 @@
+import { useLayoutEffect, useRef, useState } from "react";
 import { fmtUsd } from "../data";
 import { useNarrow } from "../useNarrow";
 import { Mark, Name } from "./Mark";
@@ -50,8 +51,21 @@ function stepPath(pts: [number, number][], x: (m: number) => number, y: (u: numb
 
 /** Log-scale cumulative money raised vs months since Seed (capped at 48m), with a folded table. */
 export function TrajectoryChart({ series, caption, guideMonth = null, legend = "venture" }: Props) {
+  const box = useRef<HTMLDivElement>(null);
+  const [boxWidth, setBoxWidth] = useState<number | null>(null);
   const narrow = useNarrow();
-  const width = narrow ? 360 : 680;
+  useLayoutEffect(() => {
+    const el = box.current;
+    if (!el || typeof ResizeObserver === "undefined") return;
+    const measure = () => {
+      if (el.clientWidth > 0) setBoxWidth(Math.max(280, Math.round(el.clientWidth)));
+    };
+    measure();
+    const watch = new ResizeObserver(measure);
+    watch.observe(el);
+    return () => watch.disconnect();
+  }, []);
+  const width = boxWidth ?? (narrow ? 360 : 680);
   const height = narrow ? 250 : 320;
   const left = narrow ? 52 : 62;
 
@@ -119,7 +133,15 @@ export function TrajectoryChart({ series, caption, guideMonth = null, legend = "
         )}
       </div>
 
-      <svg className="chart" viewBox={`0 0 ${width} ${height}`} role="img" aria-label={caption}>
+      <div ref={box}>
+        <svg
+          className="chart"
+          width={width}
+          height={height}
+          viewBox={`0 0 ${width} ${height}`}
+          role="img"
+          aria-label={caption}
+        >
         {drawnMoney.map((v) => (
           <g key={v}>
             <line x1={left} x2={width - RIGHT} y1={y(v)} y2={y(v)} stroke="var(--line)" strokeWidth={1} />
@@ -195,10 +217,11 @@ export function TrajectoryChart({ series, caption, guideMonth = null, legend = "
           );
         })}
 
-        <text x={left + plotW / 2} y={height - 4} textAnchor="middle">
-          Months since first Seed
-        </text>
-      </svg>
+          <text x={left + plotW / 2} y={height - 4} textAnchor="middle">
+            Months since first Seed
+          </text>
+        </svg>
+      </div>
       {anyClipped && (
         <p className="s m" style={{ marginTop: 4 }}>
           Chart stops at {maxMonths} months. See the table below for full known totals.

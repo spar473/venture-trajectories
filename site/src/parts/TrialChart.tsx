@@ -8,9 +8,9 @@ const BOTTOM = 48;
 /** Horizontal interval chart of all six tested methods, with folded table. */
 export function TrialChart() {
   const narrow = useNarrow();
-  const width = narrow ? 420 : 680;
+  const width = narrow ? 390 : 680;
   const left = narrow ? 178 : 198;
-  const right = narrow ? 62 : 110;
+  const right = narrow ? 54 : 110;
   const rows = site.method.rows;
   const height = TOP + rows.length * ROW_H + BOTTOM;
   const plotW = width - left - right;
@@ -23,6 +23,8 @@ export function TrialChart() {
     <figure>
       <svg
         className="chart"
+        width={width}
+        height={height}
         viewBox={`0 0 ${width} ${height}`}
         role="img"
         aria-label="Crunchbase 2010 to 2011 Brier score gain over plain average for all six methods, with 90 percent range and calibration count."
