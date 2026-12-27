@@ -89,8 +89,8 @@ export function OneVenture({ seed }: { seed: SeedEntry }) {
       <section aria-labelledby="peers-heading">
         <h2 id="peers-heading">Look-alikes from Venture Histories</h2>
         <p className="s m">
-          Venture Histories' 51 startups were chosen, not sampled, and include many well-known successes.
-          These are examples, not odds.
+          Venture Histories' {site.startup_count} startups were chosen, not sampled, and include many well-known
+          successes. These are examples, not odds.
         </p>
         {!lk.eligible ? (
           <p className="m">

@@ -142,7 +142,9 @@ def test_no_private_data_or_raw_files_tracked() -> None:
         rel = path.relative_to(ROOT).as_posix()
         assert not rel.startswith("local/"), f"local file tracked: {rel}"
         assert path.suffix != ".csv", f"raw CSV tracked: {rel}"
-        if path.suffix not in TEXT_SUFFIXES or rel in {"site/package-lock.json", "data/histories.json"}:
+        # Source links in a Venture Histories copy can contain "/home/", so those copies are left out.
+        copies = {"data/histories.json", "tests/reference/histories.json"}
+        if path.suffix not in TEXT_SUFFIXES or rel in {"site/package-lock.json", *copies}:
             continue
         text = path.read_text(encoding="utf-8")
         assert not local_path_re.search(text), f"local path in {rel}"

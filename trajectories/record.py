@@ -83,15 +83,16 @@ def record_sync_problems(root: Path = ROOT) -> list[str]:
 
 
 def append_current(root: Path = ROOT, *, recorded_on: str | None = None) -> int:
-    """Append newly shown ranges for histories.facts_as_of without touching existing entries."""
+    """Append newly shown ranges for each venture's own facts date without touching existing entries."""
     histories, ranges = read_json(root / "data/histories.json"), read_json(root / "data/ranges.json")
     cov = {e["id"]: e for e in read_json(root / "data/coverage.json")["entries"]}
     path = root / "data/record.json"
     entries: list[dict[str, Any]] = (read_json(path) if path.exists() else {"entries": []})["entries"]
     existing = {(e["venture_id"], e["facts_as_of"]) for e in entries}
     prev = entries[-1]["entry_hash"] if entries else GENESIS
-    as_of, saved_on, added = histories["facts_as_of"], recorded_on or date.today().isoformat(), 0
+    default_as_of, saved_on, added = histories["facts_as_of"], recorded_on or date.today().isoformat(), 0
     for v in histories["ventures"]:
+        as_of = v.get("facts_as_of", default_as_of)
         if v["group"] != "seeded-2024-26" or (v["id"], as_of) in existing:
             continue
         decision, info = decide_range(v, cov, ranges, as_of), seed_summary(v, as_of)

@@ -168,6 +168,7 @@ export interface SiteData {
   dataset_years: string;
   dataset_credit: string;
   vh_commit: string;
+  startup_count: number;
   scale_max: number;
   caution: string;
   method_winner: string;
