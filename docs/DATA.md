@@ -6,7 +6,7 @@ Every file shown on the site comes from three public sources, checked and combin
 
 | Source | Role | Tracked here? | Licence |
 |---|---|---|---|
-| [Venture Histories](https://github.com/spar473/venture-histories) at commit `52e7363` | 51 startups, 391 sources, facts as of 25 December 2026 | Yes (`data/histories.json`) | CC BY 4.0 |
+| [Venture Histories](https://github.com/spar473/venture-histories) at the commit named in `data/histories.json` | Startups, their funding rounds and their sources | Yes (`data/histories.json`) | CC BY 4.0 |
 | AI Startup Funding Rounds 2021 to 2026 (Fliar BI, 2026, DOI `10.17632/p53tv2j78f.1`) | Seed and follow-on rounds used for `ranges.json` and the AI trial slice | Local only (`local/raw/ai_startup_funding_sample.csv`); derived counts tracked | CC BY-NC 4.0 |
 | Crunchbase 2013 snapshot (`objects.csv`, `funding_rounds.csv`) | Historical 2005 to 2013 method test (2,480 test seeds in 2010 to 2011) | Local only (`local/raw/crunchbase2013/`); derived scores tracked | CC BY |
 
@@ -19,7 +19,7 @@ Code in this repository is under the [MIT License](../LICENSE). Wording and Vent
 | `data/histories.json` | Normalised Venture Histories snapshot and source metadata at one git commit |
 | `data/trial.json` | Walk-forward test scores for all six methods, pass marks, baselines, and fallback choice (`average`) |
 | `data/ranges.json` | Precomputed 30 x 19 grid of outward-rounded 90% ranges by seed size and age, plus raw bounds and group sizes |
-| `data/coverage.json` | AI product check (`is_ai`, reason, source URL) for all 11 `seeded-2024-26` ventures |
+| `data/coverage.json` | AI product check (`is_ai`, reason, source URL) for every `seeded-2024-26` ventures |
 | `data/record.json` | Public, dated append-only log of shown ranges with `recorded_on`, `facts_as_of`, and SHA-256 hash links |
 
 Schemas for every tracked data file live in `schema/*.schema.json` and are validated on every run of `python run_checks.py`.

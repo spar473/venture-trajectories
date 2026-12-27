@@ -277,8 +277,9 @@ def build_site_data(
     )
     out: dict[str, Any] = {"facts_as_of": in_words(as_of, long=True), "dataset_years": ranges["seed_years"]}
     out["dataset_credit"] = "AI Startup Funding Rounds 2021-2026, Fliar BI (2026), CC BY-NC 4.0"
-    out["vh_commit"], out["scale_max"], out["caution"] = (
+    out["vh_commit"], out["startup_count"], out["scale_max"], out["caution"] = (
         histories["commit"][:7],
+        len(all_v),
         100 if hi_50 else 50,
         caution,
     )

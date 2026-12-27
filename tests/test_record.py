@@ -14,8 +14,9 @@ ROOT = Path(__file__).resolve().parent.parent
 def _stage_root(tmp_path: Path) -> None:
     (tmp_path / "data").mkdir()
     (tmp_path / "schema").mkdir()
-    for name in ("histories", "ranges", "coverage"):
-        shutil.copy2(ROOT / "data" / f"{name}.json", tmp_path / "data" / f"{name}.json")
+    reference = ROOT / "tests" / "reference"
+    for name, folder in (("histories", reference), ("ranges", ROOT / "data"), ("coverage", reference)):
+        shutil.copy2(folder / f"{name}.json", tmp_path / "data" / f"{name}.json")
         shutil.copy2(ROOT / "schema" / f"{name}.schema.json", tmp_path / "schema" / f"{name}.schema.json")
     shutil.copy2(ROOT / "schema" / "record.schema.json", tmp_path / "schema" / "record.schema.json")
 
@@ -79,3 +80,15 @@ def test_record_sync_check_fails_when_shown_range_differs_or_missing(tmp_path: P
     write_json(record_path, rec)
     errors = check_all(tmp_path)
     assert any("drumbeat" in msg and "missing from record.json" in msg for msg in errors)
+
+
+def test_a_venture_with_its_own_facts_date_is_recorded_on_that_date(tmp_path: Path) -> None:
+    _stage_root(tmp_path)
+    path = tmp_path / "data" / "histories.json"
+    histories = read_json(path)
+    next(v for v in histories["ventures"] if v["id"] == "marloo")["facts_as_of"] = "2026-12-30"
+    write_json(path, histories)
+    append_current(tmp_path, recorded_on="2026-12-31")
+    dates = {e["venture_id"]: e["facts_as_of"] for e in read_json(tmp_path / "data/record.json")["entries"]}
+    assert dates["marloo"] == "2026-12-30" and dates["contented"] == "2026-12-25"
+    assert check_all(tmp_path) == []

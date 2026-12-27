@@ -52,8 +52,8 @@ def test_look_alikes_enforces_every_rule() -> None:
     assert find_look_alikes(flagged, pool, "2026-12-01")["reason"] == "early_rounds_missing"
 
 
-def test_real_snapshot_matches_expected_counts() -> None:
-    snap = read_json(ROOT / "data" / "histories.json")
+def test_reference_snapshot_matches_expected_counts() -> None:
+    snap = read_json(ROOT / "tests" / "reference" / "histories.json")
     by_id = {v["id"]: v for v in snap["ventures"]}
     expected = {
         "seascape": 8,

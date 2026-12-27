@@ -11,17 +11,41 @@ from trajectories.files import read_json, write_json
 from trajectories.present import build_site_data, format_range_words, place, ranges_overlap
 
 ROOT = Path(__file__).resolve().parent.parent
+REFERENCE = ROOT / "tests" / "reference"
 
 
-def _build_real() -> dict:
-    d = ROOT / "data"
+def _build(changing: Path) -> dict:
+    """Build from the given Venture Histories files and the fixed ranges."""
     return build_site_data(
-        read_json(d / "histories.json"),
-        read_json(d / "ranges.json"),
-        read_json(d / "trial.json"),
-        read_json(d / "coverage.json"),
-        read_json(d / "record.json"),
+        read_json(changing / "histories.json"),
+        read_json(ROOT / "data" / "ranges.json"),
+        read_json(ROOT / "data" / "trial.json"),
+        read_json(changing / "coverage.json"),
+        read_json(changing / "record.json"),
     )
+
+
+def _build_reference() -> dict:
+    return _build(REFERENCE)
+
+
+def test_reference_site_data_is_unchanged() -> None:
+    """The site's own tests read this file, so it must be what the code makes today."""
+    assert _build_reference() == read_json(REFERENCE / "site.json")
+
+
+def test_every_recent_venture_in_todays_data_is_assessed_and_shown_once() -> None:
+    histories = read_json(ROOT / "data" / "histories.json")
+    recent = [v["id"] for v in histories["ventures"] if v["group"] == "seeded-2024-26"]
+    assessed = [e["id"] for e in read_json(ROOT / "data" / "coverage.json")["entries"]]
+    assert sorted(assessed) == sorted(recent), "data/coverage.json needs one entry for each recent venture"
+    site = _build(ROOT / "data")
+    assert sorted(s["id"] for s in site["seeds"] + site["past_seeds"]) == sorted(recent)
+    assert site["startup_count"] == len(histories["ventures"])
+    dates = [s["seed_date"] for s in site["seeds"]]
+    assert dates == sorted(dates, reverse=True)
+    recorded = {e["venture_id"] for e in site["record"]["entries"]}
+    assert {s["id"] for s in site["seeds"] if s["range"]["shown"]} <= recorded
 
 
 def test_place_formatting() -> None:
@@ -43,12 +67,12 @@ def test_place_formatting() -> None:
     assert place({"city": "Sydney, Australia", "country": "AU"}) == "Sydney, Australia"
     assert place({"city": "Christchurch", "country": "NZ"}) == "Christchurch, New Zealand"
     assert place({"city": "Melbourne", "country": "AU"}) == "Melbourne, Australia"
-    by_id = {s["id"]: s for s in _build_real()["seeds"]}
+    by_id = {s["id"]: s for s in _build_reference()["seeds"]}
     assert by_id["nextwork"]["place"] == "Founded in NZ, moving to Austin"
 
 
 def test_site_data_builds_with_exact_eight_recent_seeds_and_no_names_in_slider() -> None:
-    site = _build_real()
+    site = _build_reference()
     ids = [s["id"] for s in site["seeds"]]
     assert len(ids) == 8
     assert ids[0] == "count"  # newest seed first
@@ -64,7 +88,7 @@ def test_site_data_builds_with_exact_eight_recent_seeds_and_no_names_in_slider()
 
 
 def test_compare_ages_and_peers() -> None:
-    site = _build_real()
+    site = _build_reference()
     by_id = {s["id"]: s for s in site["seeds"]}
     assert by_id["count"]["compare_ages"]["6"]["reached"] is False
     assert by_id["count"]["compare_ages"]["6"]["range"]["reason_code"] == "not_reached"
@@ -117,7 +141,7 @@ def test_build_main_handles_valid_and_broken_data_without_heavy_imports(tmp_path
     out_file = tmp_path / build.OUTPUT
     assert out_file.exists()
     data = read_json(out_file)
-    assert len(data["seeds"]) == 8
+    assert data == _build(ROOT / "data")
 
     # Corrupt a file and ensure build returns 1
     write_json(tmp_path / "data" / "coverage.json", {"entries": "invalid"})
