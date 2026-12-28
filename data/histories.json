@@ -1,6 +1,6 @@
 {
   "source_repo": "https://github.com/spar473/venture-histories",
-  "commit": "52e7363d0ed68ad05c7b9faa4849013763cb1b93",
+  "commit": "88fa2d96682ef3dbf79a492f69fab1b1ab83df3a",
   "facts_as_of": "2026-12-25",
   "groups": [
     {
@@ -29,6 +29,8 @@
     "Aerospace and defence",
     "Agritech",
     "Automotive data",
+    "Business software",
+    "Clean energy",
     "Climate tech",
     "Consumer retail",
     "Creator software",
@@ -1605,6 +1607,164 @@
       ]
     },
     {
+      "id": "mint-innovation",
+      "name": "Mint Innovation",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2016,
+      "founded_sources": [
+        "mint-innovation-s4"
+      ],
+      "group": "series-c-plus",
+      "what": "Recovers copper, gold and other metals from electronic waste.",
+      "industry": "Climate tech",
+      "status": "Active",
+      "facts_as_of": "2026-12-28",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/mint-innovation",
+      "rounds": [
+        {
+          "id": "mint-innovation-r1",
+          "date": "2018-12-11",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 5.2,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "mint-innovation-s1"
+          ]
+        },
+        {
+          "id": "mint-innovation-r2",
+          "date": "2020",
+          "date_precision": "year",
+          "label": "Series B",
+          "amount_m": 20,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "Movac",
+          "counts_in_total": true,
+          "sources": [
+            "mint-innovation-s2"
+          ]
+        },
+        {
+          "id": "mint-innovation-r3",
+          "date": "2023-02",
+          "date_precision": "month",
+          "label": "Series C",
+          "amount_m": 60,
+          "currency": "NZD",
+          "usd_m": 36.84,
+          "usd_basis": "converted",
+          "lead": "Inspire Impact",
+          "counts_in_total": true,
+          "sources": [
+            "mint-innovation-s2",
+            "mint-innovation-s3"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "mint-innovation-e1",
+          "date": "2021-09-21",
+          "date_precision": "day",
+          "types": [
+            "funding"
+          ],
+          "text": "Blackbird said it had invested in the Series B round.",
+          "sources": [
+            "mint-innovation-s5"
+          ]
+        },
+        {
+          "id": "mint-innovation-e2",
+          "date": "2026-07",
+          "date_precision": "month",
+          "types": [
+            "company_news"
+          ],
+          "text": "Named Matt Bedingfield as global chief executive and spun out its battery recovery business as a separate company, Linca.",
+          "sources": [
+            "mint-innovation-s4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sharesies",
+      "name": "Sharesies",
+      "country": "NZ",
+      "city": "Wellington",
+      "founded": null,
+      "founded_sources": [],
+      "group": "series-c-plus",
+      "what": "Runs an online investment platform.",
+      "industry": "Fintech",
+      "status": "Active",
+      "facts_as_of": "2026-12-28",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/sharesies",
+      "rounds": [
+        {
+          "id": "sharesies-r1",
+          "date": "2020-12",
+          "date_precision": "month",
+          "label": "Funding round",
+          "amount_m": 25,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "sharesies-s4",
+            "sharesies-s1"
+          ]
+        },
+        {
+          "id": "sharesies-r2",
+          "date": "2021-10-28",
+          "date_precision": "day",
+          "label": "Series C",
+          "amount_m": 50,
+          "currency": "NZD",
+          "usd_m": 35.9,
+          "usd_basis": "converted",
+          "lead": "Amplo",
+          "counts_in_total": true,
+          "sources": [
+            "sharesies-s1",
+            "sharesies-s2"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "sharesies-e1",
+          "date": null,
+          "date_precision": "unknown",
+          "types": [
+            "funding"
+          ],
+          "text": "Received $4m from Trade Me. The page shows no date and prints only $.",
+          "sources": [
+            "sharesies-s5"
+          ]
+        }
+      ]
+    },
+    {
       "id": "partly",
       "name": "Partly",
       "country": "NZ",
@@ -2222,6 +2382,434 @@
           "sources": [
             "hec-punakaiki",
             "hec-release"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "foundry-lab",
+      "name": "Foundry Lab",
+      "country": "NZ",
+      "city": "Wellington",
+      "founded": null,
+      "founded_sources": [],
+      "group": "growing",
+      "what": "Makes microwave casting technology for producing metal parts the same day.",
+      "industry": "Advanced materials",
+      "status": "Active",
+      "facts_as_of": "2026-12-28",
+      "early_rounds_missing": false,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/foundry-lab",
+      "rounds": [
+        {
+          "id": "foundry-lab-r1",
+          "date": "2020-03",
+          "date_precision": "month",
+          "label": "Seed",
+          "amount_m": null,
+          "currency": null,
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "foundry-lab-s2"
+          ]
+        },
+        {
+          "id": "foundry-lab-r2",
+          "date": "2021-11-29",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 8,
+          "currency": "USD",
+          "usd_m": 8,
+          "usd_basis": "stated",
+          "lead": "Blackbird",
+          "counts_in_total": true,
+          "sources": [
+            "foundry-lab-s1",
+            "foundry-lab-s3"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "lawvu",
+      "name": "LawVu",
+      "country": "NZ",
+      "city": "Tauranga",
+      "founded": 2015,
+      "founded_sources": [
+        "lawvu-s1"
+      ],
+      "group": "growing",
+      "what": "Makes software that in-house legal teams use to manage their matters, contracts and spending.",
+      "industry": "Legal tech",
+      "status": "Active",
+      "facts_as_of": "2026-12-28",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/lawvu",
+      "rounds": [
+        {
+          "id": "lawvu-r1",
+          "date": "2021-08-09",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 17,
+          "currency": "NZD",
+          "usd_m": 11.93,
+          "usd_basis": "converted",
+          "lead": "Insight Partners",
+          "counts_in_total": true,
+          "sources": [
+            "lawvu-s1"
+          ]
+        },
+        {
+          "id": "lawvu-r2",
+          "date": "2022-04-12",
+          "date_precision": "day",
+          "label": "Series A extension",
+          "amount_m": 20,
+          "currency": "NZD",
+          "usd_m": 13.5,
+          "usd_basis": "stated",
+          "lead": "Insight Partners",
+          "counts_in_total": true,
+          "sources": [
+            "lawvu-s2",
+            "lawvu-s3"
+          ]
+        },
+        {
+          "id": "lawvu-r3",
+          "date": "2023-09-21",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 15,
+          "currency": "NZD",
+          "usd_m": 8.86,
+          "usd_basis": "converted",
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "lawvu-s4",
+            "lawvu-s5"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "lawvu-e1",
+          "date": "2025-12-17",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Announced it had bought ClauseBase, a contract drafting and review company.",
+          "sources": [
+            "lawvu-s6"
+          ]
+        },
+        {
+          "id": "lawvu-e2",
+          "date": "2025-12-17",
+          "date_precision": "day",
+          "types": [
+            "valuation"
+          ],
+          "text": "LawFuel reported a valuation of NZ$400 million, without naming a round or an investor.",
+          "sources": [
+            "lawvu-s7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alimetry",
+      "name": "Alimetry",
+      "country": "NZ",
+      "city": "New Zealand",
+      "founded": 2019,
+      "founded_sources": [
+        "alimetry-s1",
+        "alimetry-s2"
+      ],
+      "group": "growing",
+      "what": "Makes a wearable device that reads the stomach's electrical signals to help diagnose gut disorders.",
+      "industry": "Health tech",
+      "status": "Active",
+      "facts_as_of": "2026-12-28",
+      "early_rounds_missing": false,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/alimetry",
+      "rounds": [
+        {
+          "id": "alimetry-r1",
+          "date": "2021-04",
+          "date_precision": "month",
+          "label": "Funding round",
+          "amount_m": null,
+          "currency": null,
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "IP Group",
+          "counts_in_total": true,
+          "sources": [
+            "alimetry-s4",
+            "alimetry-s5"
+          ]
+        },
+        {
+          "id": "alimetry-r2",
+          "date": "2022-03-03",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 16.3,
+          "currency": "NZD",
+          "usd_m": 11.06,
+          "usd_basis": "converted",
+          "lead": "Movac",
+          "counts_in_total": true,
+          "sources": [
+            "alimetry-s2",
+            "alimetry-s3"
+          ]
+        },
+        {
+          "id": "alimetry-r3",
+          "date": "2024-10-28",
+          "date_precision": "day",
+          "label": "Series A extension",
+          "amount_m": 18,
+          "currency": "USD",
+          "usd_m": 18,
+          "usd_basis": "stated",
+          "lead": "GD1",
+          "counts_in_total": true,
+          "sources": [
+            "alimetry-s1",
+            "alimetry-s6"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "basis",
+      "name": "Basis",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2020,
+      "founded_sources": [
+        "basis-s1"
+      ],
+      "group": "growing",
+      "what": "Makes a smart electrical panel that replaces a building's fuse box and can be managed from an app.",
+      "industry": "Energy software",
+      "status": "Active",
+      "facts_as_of": "2026-12-28",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/basis",
+      "rounds": [
+        {
+          "id": "basis-r1",
+          "date": "2020",
+          "date_precision": "year",
+          "label": "Seed",
+          "amount_m": null,
+          "currency": null,
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "basis-s1",
+            "basis-s3"
+          ]
+        },
+        {
+          "id": "basis-r2",
+          "date": "2024-07-16",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 16,
+          "currency": "USD",
+          "usd_m": 16,
+          "usd_basis": "stated",
+          "lead": "GD1",
+          "counts_in_total": true,
+          "sources": [
+            "basis-s2",
+            "basis-s3"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "caruso",
+      "name": "Caruso",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2023,
+      "founded_sources": [
+        "caruso-s5"
+      ],
+      "group": "growing",
+      "what": "Makes software and provides administration services for managers of private investment funds.",
+      "industry": "Fintech",
+      "status": "Active",
+      "facts_as_of": "2026-12-28",
+      "early_rounds_missing": false,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/caruso",
+      "rounds": [
+        {
+          "id": "caruso-r1",
+          "date": "2023-11-22",
+          "date_precision": "day",
+          "label": "Seed",
+          "amount_m": 3,
+          "currency": "AUD",
+          "usd_m": 1.97,
+          "usd_basis": "converted",
+          "lead": "Icehouse Ventures",
+          "counts_in_total": true,
+          "sources": [
+            "caruso-s1",
+            "caruso-s2"
+          ]
+        },
+        {
+          "id": "caruso-r2",
+          "date": "2024-12-11",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 3.2,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "Balmain",
+          "counts_in_total": true,
+          "sources": [
+            "caruso-s3",
+            "caruso-s4"
+          ]
+        },
+        {
+          "id": "caruso-r3",
+          "date": "2026-04-15",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 9.3,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "Icehouse Ventures and GD1",
+          "counts_in_total": true,
+          "sources": [
+            "caruso-s4",
+            "caruso-s7"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "starboard-maritime-intelligence",
+      "name": "Starboard Maritime Intelligence",
+      "country": "NZ",
+      "city": "Wellington",
+      "founded": null,
+      "founded_sources": [],
+      "group": "growing",
+      "what": "Makes software that tracks vessels to help spot illegal fishing and other risks at sea.",
+      "industry": "Business software",
+      "status": "Active",
+      "facts_as_of": "2026-12-28",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/starboard-maritime-intelligence",
+      "rounds": [
+        {
+          "id": "starboard-maritime-intelligence-r1",
+          "date": "2024-04-04",
+          "date_precision": "day",
+          "label": "Seed",
+          "amount_m": 5,
+          "currency": "NZD",
+          "usd_m": 3.01,
+          "usd_basis": "converted",
+          "lead": "Altered Capital",
+          "counts_in_total": true,
+          "sources": [
+            "starboard-maritime-intelligence-s1",
+            "starboard-maritime-intelligence-s2"
+          ]
+        },
+        {
+          "id": "starboard-maritime-intelligence-r2",
+          "date": "2025-09-08",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 23,
+          "currency": "NZD",
+          "usd_m": 13.65,
+          "usd_basis": "converted",
+          "lead": "Altered Capital, OIF Ventures and King River Capital",
+          "counts_in_total": true,
+          "sources": [
+            "starboard-maritime-intelligence-s4",
+            "starboard-maritime-intelligence-s5"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "vessev",
+      "name": "Vessev",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": null,
+      "founded_sources": [],
+      "group": "growing",
+      "what": "Makes electric hydrofoiling boats that carry passengers.",
+      "industry": "Electric vehicles",
+      "status": "Active",
+      "facts_as_of": "2026-12-28",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/vessev",
+      "rounds": [
+        {
+          "id": "vessev-r1",
+          "date": "2026-08-21",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 27,
+          "currency": "AUD",
+          "usd_m": 19.35,
+          "usd_basis": "converted",
+          "lead": "Blackbird",
+          "counts_in_total": true,
+          "sources": [
+            "vessev-s1",
+            "vessev-s2"
           ]
         }
       ],
@@ -3632,6 +4220,92 @@
       "events": []
     },
     {
+      "id": "openstar-technologies",
+      "name": "OpenStar Technologies",
+      "country": "NZ",
+      "city": "Wellington",
+      "founded": null,
+      "founded_sources": [],
+      "group": "no-series-found",
+      "what": "Develops a nuclear fusion reactor based on a levitated magnet.",
+      "industry": "Clean energy",
+      "status": "Active",
+      "facts_as_of": "2026-12-28",
+      "early_rounds_missing": false,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/openstar-technologies",
+      "rounds": [
+        {
+          "id": "openstar-technologies-r1",
+          "date": "2023-08",
+          "date_precision": "month",
+          "label": "Seed",
+          "amount_m": 10,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "openstar-technologies-s1"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "openstar-technologies-e1",
+          "date": "2026-02-04",
+          "date_precision": "day",
+          "types": [
+            "funding"
+          ],
+          "text": "Secured a $35 million commitment from the government's Regional Infrastructure Fund for a research facility. The source prints only $.",
+          "sources": [
+            "openstar-technologies-s2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "authsignal",
+      "name": "Authsignal",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2022,
+      "founded_sources": [
+        "authsignal-s2"
+      ],
+      "group": "no-series-found",
+      "what": "Develops customer authentication and fraud prevention orchestration software.",
+      "industry": "Business software",
+      "status": "Active",
+      "facts_as_of": "2026-12-29",
+      "early_rounds_missing": false,
+      "total_is_minimum": false,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/authsignal",
+      "rounds": [
+        {
+          "id": "authsignal-r1",
+          "date": "2022-09-08",
+          "date_precision": "day",
+          "label": "Seed",
+          "amount_m": 1.5,
+          "currency": "NZD",
+          "usd_m": 0.91,
+          "usd_basis": "converted",
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "authsignal-s1",
+            "authsignal-s2"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
       "id": "supie",
       "name": "Supie",
       "country": "NZ",
@@ -4743,6 +5417,60 @@
       "retrieved": "2026-12-24",
       "access": "page read"
     },
+    "alimetry-s1": {
+      "id": "alimetry-s1",
+      "url": "https://www.prnewswire.com/news-releases/alimetry-revolutionises-gut-health-diagnosis-by-integrating-ai-into-its-wearable-device-raises-us-18m-to-fuel-next-phase-of-growth-302289142.html",
+      "title": "Alimetry revolutionises gut health diagnosis by integrating AI into its wearable device, raises US $18m to fuel next phase of growth",
+      "publisher": "PR Newswire (company release)",
+      "published": "2024-10-28",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "alimetry-s2": {
+      "id": "alimetry-s2",
+      "url": "https://www.ipgroupanz.com/news/2022/2022-03-03",
+      "title": "Alimetry raises NZ$16.3M",
+      "publisher": "IP Group Australia and New Zealand",
+      "published": "2022-03-03",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "alimetry-s3": {
+      "id": "alimetry-s3",
+      "url": "https://www.scoop.co.nz/stories/SC2203/S00007.htm",
+      "title": "Alimetry Raises $16.3 Million To Launch Wearable Diagnostic Device For The Gut",
+      "publisher": "Scoop (company release)",
+      "published": null,
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "alimetry-s4": {
+      "id": "alimetry-s4",
+      "url": "https://www.scoop.co.nz/stories/SC2104/S00017.htm",
+      "title": "Alimetry Leaves Stealth Mode To Announce CE Mark On New Wearable Medical Device For Gastric Diseases And Investment",
+      "publisher": "Scoop (company release)",
+      "published": null,
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "alimetry-s5": {
+      "id": "alimetry-s5",
+      "url": "https://www.auckland.ac.nz/en/news/2021/04/20/guts-glory-rise-biotech-start-up-alimetry.html",
+      "title": "Guts and glory – the rise of gastric biotech start-up Alimetry",
+      "publisher": "University of Auckland",
+      "published": "2021-04-20",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "alimetry-s6": {
+      "id": "alimetry-s6",
+      "url": "https://www.news-medical.net/news/20241104/Alimetry-secures-2418-million-to-advance-wearable-gut-health-monitoring.aspx",
+      "title": "Alimetry secures $18 million to advance wearable gut health monitoring",
+      "publisher": "News-Medical",
+      "published": "2024-11-04",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
     "argo-1": {
       "id": "argo-1",
       "url": "https://www.nbr.co.nz/tech/argo-navis-aerospace-raises-over-1m-for-first-space-test-flight",
@@ -4777,6 +5505,24 @@
       "publisher": "WNT Ventures",
       "published": "2023-03-03",
       "retrieved": "2026-12-24",
+      "access": "page read"
+    },
+    "authsignal-s1": {
+      "id": "authsignal-s1",
+      "url": "https://www.blackbird.vc/portfolio/authsignal",
+      "title": "AuthSignal | Blackbird",
+      "publisher": "Blackbird",
+      "published": null,
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "authsignal-s2": {
+      "id": "authsignal-s2",
+      "url": "https://www.aap.com.au/aapreleases/cision20220907ae65252",
+      "title": "Ex-CTO of Laybuy launches Authsignal to help companies worldwide tackle cybercrime and save $100B+ annually",
+      "publisher": "AAP (company release)",
+      "published": "2022-09-08",
+      "retrieved": "2026-12-29",
       "access": "page read"
     },
     "awx-a": {
@@ -4959,6 +5705,33 @@
       "retrieved": "2026-12-23",
       "access": "page read"
     },
+    "basis-s1": {
+      "id": "basis-s1",
+      "url": "https://www.icehouseventures.co.nz/companies/basis",
+      "title": "Basis",
+      "publisher": "Icehouse Ventures",
+      "published": null,
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "basis-s2": {
+      "id": "basis-s2",
+      "url": "https://www.nbr.co.nz/tech/gd1-injects-capital-into-nz-energy-startup",
+      "title": "GD1 injects capital into NZ energy startup in $26m Series A",
+      "publisher": "NBR",
+      "published": "2024-07-16",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "basis-s3": {
+      "id": "basis-s3",
+      "url": "https://nzherald.co.nz/business/basis-the-most-successful-kiwi-startup-youve-never-heard-of/7VROKOGL4VHTJJ4XV2GS2A7U4A",
+      "title": "Basis: The most successful Kiwi startup you've never heard of",
+      "publisher": "NZ Herald",
+      "published": null,
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
     "cap-first": {
       "id": "cap-first",
       "url": "https://www.masseyventures.co.nz/captivate-technology-closes-first-investment-round",
@@ -5092,6 +5865,60 @@
       "publisher": "TechCrunch",
       "published": "2022-07-13",
       "retrieved": "2026-12-25",
+      "access": "page read"
+    },
+    "caruso-s1": {
+      "id": "caruso-s1",
+      "url": "https://getcaruso.com/resources/blog/Caruso-raises-seed-capital",
+      "title": "Caruso raises seed capital",
+      "publisher": "Caruso",
+      "published": "2023-11-22",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "caruso-s2": {
+      "id": "caruso-s2",
+      "url": "https://www.startupdaily.net/topic/funding/kiwi-funds-management-platform-caruso-raises-3-million-in-seed-round-for-australian-expansion/",
+      "title": "Kiwi funds management platform Caruso raises $3 million in Seed round for Australian expansion",
+      "publisher": "Startup Daily",
+      "published": "2023-11-30",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "caruso-s3": {
+      "id": "caruso-s3",
+      "url": "https://smartcompany.com.au/startupsmart/balmain-backs-caruso-3-2-million-raise-global-expansion",
+      "title": "Balmain backs Caruso $3.2 million raise for global expansion",
+      "publisher": "SmartCompany",
+      "published": "2024-12-11",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "caruso-s4": {
+      "id": "caruso-s4",
+      "url": "https://aapnews.aap.com.au/news/cision20260416AE36083",
+      "title": "Caruso raises $9.3m Series A, assets under admin surge to $80bn",
+      "publisher": "AAP (company release)",
+      "published": "2026-04-16",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "caruso-s5": {
+      "id": "caruso-s5",
+      "url": "https://www.thesaasnews.com/news/caruso-secures-3-2-million-in-strategic-funding",
+      "title": "Caruso Secures $3.2 Million in Strategic Funding",
+      "publisher": "The SaaS News",
+      "published": "2024-12-26",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "caruso-s7": {
+      "id": "caruso-s7",
+      "url": "https://www.startupdaily.net/other/kiwi-fund-administration-fintech-caruso-banks-9-3-million-series-a/",
+      "title": "Kiwi fund administration fintech Caruso banks $9.3 million Series A",
+      "publisher": "Startup Daily",
+      "published": "2026-04-15",
+      "retrieved": "2026-12-28",
       "access": "page read"
     },
     "cet-araake": {
@@ -5677,6 +6504,33 @@
       "publisher": "Dealroom News",
       "published": "2026-10-20",
       "retrieved": "2026-12-24",
+      "access": "page read"
+    },
+    "foundry-lab-s1": {
+      "id": "foundry-lab-s1",
+      "url": "https://prnewswire.com/news-releases/foundry-lab-raises-us-8m-series-a-round-to-make-metal-casting-as-easy-as-a-microwave-dinner-301433107.html",
+      "title": "Foundry Lab raises US $8M Series A round to make metal casting as easy as a microwave dinner",
+      "publisher": "PR Newswire (company release)",
+      "published": "2021-11-29",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "foundry-lab-s2": {
+      "id": "foundry-lab-s2",
+      "url": "https://nzherald.co.nz/business/microwaving-metal-peter-beck-backed-startup-foundry-lab-raises-12m/DDMSSMUL2F4WL2USGUCYWM2ZZU",
+      "title": "Microwaving metal: Peter Beck-backed startup Foundry Lab raises 12m",
+      "publisher": "NZ Herald",
+      "published": null,
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "foundry-lab-s3": {
+      "id": "foundry-lab-s3",
+      "url": "https://blackbird.vc/blog/investment-notes-foundry-lab",
+      "title": "Investment Notes: Foundry Lab",
+      "publisher": "Blackbird",
+      "published": "2021-11-30",
+      "retrieved": "2026-12-28",
       "access": "page read"
     },
     "fut-1": {
@@ -6615,6 +7469,69 @@
       "retrieved": "2026-12-25",
       "access": "page read"
     },
+    "lawvu-s1": {
+      "id": "lawvu-s1",
+      "url": "https://www.insightpartners.com/ideas/lawvu-raises-17m-in-series-a-funding-led-by-insight-partners/",
+      "title": "LawVu raises $17M in Series A Funding Led by Insight Partners",
+      "publisher": "Insight Partners",
+      "published": "2021-08-09",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "lawvu-s2": {
+      "id": "lawvu-s2",
+      "url": "https://lawvu.com/?p=12388",
+      "title": "New York’s Insight, AirTree double down on LawVu",
+      "publisher": "LawVu",
+      "published": "2022-04-12",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "lawvu-s3": {
+      "id": "lawvu-s3",
+      "url": "https://nzherald.co.nz/business/taurangas-lawvu-boosts-its-series-a-raise-to-37m-expands-business-with-social-media-giant/TGTRW3UU2UZAM77XL5FAY5FHZ4",
+      "title": "Tauranga's LawVu boosts its Series A raise to $37m, expands business with social media giant",
+      "publisher": "NZ Herald",
+      "published": null,
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "lawvu-s4": {
+      "id": "lawvu-s4",
+      "url": "https://www.rnz.co.nz/news/business/498428/cloud-based-legal-software-firm-lawvu-gets-15m-investment-from-movac",
+      "title": "LawVu gets $15m investment from Movac",
+      "publisher": "RNZ",
+      "published": "2023-09-21",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "lawvu-s5": {
+      "id": "lawvu-s5",
+      "url": "https://pulse2.com/lawvu-15-million-nzd-funding/",
+      "title": "LawVu: New Zealand-Based Legal Workspace Company Closes $15 Million NZD",
+      "publisher": "Pulse 2.0",
+      "published": "2023-09-23",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "lawvu-s6": {
+      "id": "lawvu-s6",
+      "url": "https://lawvu.com/news/lawvu-acquires-clausebase/",
+      "title": "LawVu acquires ClauseBase to expand AI-powered operating system for in-house legal teams",
+      "publisher": "LawVu",
+      "published": "2025-12-18",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "lawvu-s7": {
+      "id": "lawvu-s7",
+      "url": "https://www.lawfuel.com/lawvu-hits-400m-valuation-and-goes-full-speed-on-legal-ai/",
+      "title": "LawVu Hits $400m Valuation and Goes Full Speed on Legal AI",
+      "publisher": "LawFuel",
+      "published": "2025-12-17",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
     "marl-0": {
       "id": "marl-0",
       "url": "https://www.startupdaily.net/topic/funding/kiwi-financial-advice-ai-assistant-marloo-banks-4-2-million-pre-seed/",
@@ -6649,6 +7566,51 @@
       "publisher": "Tech.eu",
       "published": "2026-04-28",
       "retrieved": "2026-12-25",
+      "access": "page read"
+    },
+    "mint-innovation-s1": {
+      "id": "mint-innovation-s1",
+      "url": "https://www.scoop.co.nz/stories/BU1812/S00299/cleantech-start-up-mint-innovation-raises-52m.htm",
+      "title": "Cleantech start-up Mint Innovation raises $5.2M to prepare for commercial deployment",
+      "publisher": "Scoop",
+      "published": "2018-12-11",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "mint-innovation-s2": {
+      "id": "mint-innovation-s2",
+      "url": "https://nzherald.co.nz/business/e-waste-recycler-mint-raises-60m-series-c-why-its-still-favouring-offshore-plants-over-nz/JIWIH5JHHVDCPJBKBYLNK5SH3E",
+      "title": "E-waste recycler Mint raises 60m Series C: why its still favouring offshore plants over NZ",
+      "publisher": "NZ Herald",
+      "published": null,
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "mint-innovation-s3": {
+      "id": "mint-innovation-s3",
+      "url": "https://onimpact.com.au/?p=2863",
+      "title": "Mint Innovation Raises $55M To Produce Gold and Copper From E-Waste",
+      "publisher": "OnImpact",
+      "published": "2023-02-28",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "mint-innovation-s4": {
+      "id": "mint-innovation-s4",
+      "url": "https://www.aap.com.au/aapreleases/globenewswire9758628/",
+      "title": "Mint Innovation Names Matt Bedingfield Global CEO, Spins Out Linca to Sharpen Focus on Critical Minerals Recovery",
+      "publisher": "AAP (company release)",
+      "published": "2026-07-09",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "mint-innovation-s5": {
+      "id": "mint-innovation-s5",
+      "url": "https://www.blackbird.vc/blog/investment-notes-mint-innovation",
+      "title": "Investment Notes: Mint Innovation",
+      "publisher": "Blackbird",
+      "published": "2021-09-21",
+      "retrieved": "2026-12-28",
       "access": "page read"
     },
     "morse-a": {
@@ -6964,6 +7926,24 @@
       "publisher": "Nyriad, on Scoop",
       "published": "2020-10-29",
       "retrieved": "2026-12-24",
+      "access": "page read"
+    },
+    "openstar-technologies-s1": {
+      "id": "openstar-technologies-s1",
+      "url": "https://waateanews.com/2023/08/11/reo-recovery-guides-nuclear-fusion-start-up/",
+      "title": "Reo recovery guides nuclear fusion start up",
+      "publisher": "Waatea News",
+      "published": "2023-08-11",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "openstar-technologies-s2": {
+      "id": "openstar-technologies-s2",
+      "url": "https://www.rnz.co.nz/news/national/585922/wellington-company-secures-funding-for-clean-fusion-power-facility",
+      "title": "Wellington company secures funding for clean fusion power facility",
+      "publisher": "RNZ",
+      "published": "2026-02-04",
+      "retrieved": "2026-12-28",
       "access": "page read"
     },
     "opum-1": {
@@ -7396,6 +8376,78 @@
       "publisher": "Icehouse Ventures",
       "published": null,
       "retrieved": "2026-12-24",
+      "access": "page read"
+    },
+    "sharesies-s1": {
+      "id": "sharesies-s1",
+      "url": "https://www.sharesies.nz/blog/were-backed-so-we-can-back-you-more",
+      "title": "We're backed, so we can back you more",
+      "publisher": "Sharesies",
+      "published": "2021-10-28",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "sharesies-s2": {
+      "id": "sharesies-s2",
+      "url": "https://www.startupdaily.net/2021/10/kiwi-investment-platform-sharesies-raises-nz50-million-in-a-series-c/",
+      "title": "Kiwi investment platform Sharesies raises NZ$50 million in a series C",
+      "publisher": "Startup Daily",
+      "published": "2021-10-28",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "sharesies-s4": {
+      "id": "sharesies-s4",
+      "url": "https://nzherald.co.nz/business/sharesies-raises-25-million-to-expand-across-the-ditch/ASD6WJUULXMU47GEZLGHENSHLU",
+      "title": "Sharesies raises $25 million to expand across the ditch",
+      "publisher": "NZ Herald",
+      "published": null,
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "sharesies-s5": {
+      "id": "sharesies-s5",
+      "url": "https://nzherald.co.nz/business/sharemarket-listing-an-option-for-investment-start-up/BT6KBSB27A2M7TTCFAO46LNCEM",
+      "title": "Sharemarket listing an option for investment start-up",
+      "publisher": "NZ Herald",
+      "published": null,
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "starboard-maritime-intelligence-s1": {
+      "id": "starboard-maritime-intelligence-s1",
+      "url": "https://www.scoop.co.nz/stories/SC2404/S00004.htm",
+      "title": "New Zealand Tech Helping To Protect Our Oceans Secures Investment",
+      "publisher": "Scoop (company release)",
+      "published": null,
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "starboard-maritime-intelligence-s2": {
+      "id": "starboard-maritime-intelligence-s2",
+      "url": "https://www.startupdaily.net/topic/funding/kiwi-sea-crimes-startup-starboard-maritime-intelligence-floats-4-6-million-seed-funding-round/",
+      "title": "Kiwi sea crimes startup Starboard Maritime Intelligence floats $4.6 million seed funding round",
+      "publisher": "Startup Daily",
+      "published": "2024-04-04",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "starboard-maritime-intelligence-s4": {
+      "id": "starboard-maritime-intelligence-s4",
+      "url": "https://www.startupdaily.net/topic/funding/ai-powered-maritime-safety-startup-ships-20-7-million-series-a/",
+      "title": "AI-powered maritime safety startup ships $20.7 million Series A",
+      "publisher": "Startup Daily",
+      "published": "2025-09-08",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "starboard-maritime-intelligence-s5": {
+      "id": "starboard-maritime-intelligence-s5",
+      "url": "https://oceannews.com/news/defense/starboard-maritime-intelligence-to-scale-global-ai-powered-maritime-intelligence-technology/",
+      "title": "Starboard Maritime Intelligence to Scale Global AI-Powered Maritime Intelligence Technology",
+      "publisher": "Ocean News & Technology",
+      "published": "2025-09-09",
+      "retrieved": "2026-12-28",
       "access": "page read"
     },
     "ster-1": {
@@ -7945,6 +8997,24 @@
       "publisher": "Startup Daily",
       "published": "2023-06-30",
       "retrieved": "2026-12-25",
+      "access": "page read"
+    },
+    "vessev-s1": {
+      "id": "vessev-s1",
+      "url": "https://www.startupdaily.net/topic/funding/kiwi-electric-ferry-startup-vessev-floats-27-million-series-a/",
+      "title": "Kiwi electric ferry startup Vessev floats $27 million Series A",
+      "publisher": "Startup Daily",
+      "published": "2026-08-21",
+      "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "vessev-s2": {
+      "id": "vessev-s2",
+      "url": "https://powerboatmagazine.co.nz/?p=104243",
+      "title": "Vessev Secures $19m In Series A Funding And First Us Customer",
+      "publisher": "Power Boat Magazine",
+      "published": "2026-09-04",
+      "retrieved": "2026-12-28",
       "access": "page read"
     },
     "vid-ea": {
