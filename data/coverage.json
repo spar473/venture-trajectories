@@ -76,6 +76,20 @@
       "reason": "Supplier ordering app for cafes and shops, not built on AI.",
       "source_title": "Upstock raises $5m, says it could help Government bust supermarket duopoly",
       "source_url": "https://nzherald.co.nz/business/upstock-raises-5m-says-it-could-help-government-bust-supermarket-duopoly/LDZ4VYZ6FUPECI3Q5OGHOHKHGM"
+    },
+    {
+      "id": "andfoods",
+      "is_ai": false,
+      "reason": "Described as developing fermented pulse-based dairy alternatives, with no mention of AI.",
+      "source_title": "ANDFOODS creams it with $2.7m 'seed' round",
+      "source_url": "https://www.masseyventures.co.nz/26032024"
+    },
+    {
+      "id": "supahuman",
+      "is_ai": true,
+      "reason": "SupaHuman states it builds AI for vocational education and workplace training, including VETos and Nova 5.",
+      "source_title": "Brand and press — logos, boilerplate and contacts",
+      "source_url": "https://www.supahuman.com/brand"
     }
   ]
 }

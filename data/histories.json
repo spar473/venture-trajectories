@@ -1,6 +1,6 @@
 {
   "source_repo": "https://github.com/spar473/venture-histories",
-  "commit": "88fa2d96682ef3dbf79a492f69fab1b1ab83df3a",
+  "commit": "d6d502a6f3c232400ed5008ec5b237ad931aa125",
   "facts_as_of": "2026-12-25",
   "groups": [
     {
@@ -1142,6 +1142,7 @@
       "what": "AI that helps radiologists read scans.",
       "industry": "Health tech",
       "status": "Active",
+      "facts_as_of": "2026-12-30",
       "early_rounds_missing": false,
       "total_is_minimum": false,
       "stopped_on": null,
@@ -1195,7 +1196,32 @@
           ]
         }
       ],
-      "events": []
+      "events": [
+        {
+          "id": "harrison-ai-e1",
+          "date": "2026-09-28",
+          "date_precision": "day",
+          "types": [
+            "valuation"
+          ],
+          "text": "Founders disclosed for the first time that the February 2025 Series C was at a valuation of $789 million (currency not stated; Forbes Australia prints only $).",
+          "sources": [
+            "harrison-ai-u20261230-s1"
+          ]
+        },
+        {
+          "id": "harrison-ai-e2",
+          "date": "2026-09-28",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Reported contracted annual recurring revenue of $40 million (currency not stated), after cutting 15% of its workforce earlier in 2026.",
+          "sources": [
+            "harrison-ai-u20261230-s1"
+          ]
+        }
+      ]
     },
     {
       "id": "morse-micro",
@@ -2816,6 +2842,811 @@
       "events": []
     },
     {
+      "id": "leaft-foods",
+      "name": "Leaft Foods",
+      "country": "NZ",
+      "city": "Christchurch",
+      "founded": 2019,
+      "founded_sources": [
+        "leaft-foods-s1"
+      ],
+      "group": "growing",
+      "what": "Extracts rubisco protein from green leaves for food ingredients and animal nutrition.",
+      "industry": "Food tech",
+      "status": "Active",
+      "facts_as_of": "2026-12-29",
+      "early_rounds_missing": false,
+      "total_is_minimum": false,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/leaft-foods",
+      "rounds": [
+        {
+          "id": "leaft-foods-r1",
+          "date": "2022-04-07",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 22.0,
+          "currency": "NZD",
+          "usd_m": 15.0,
+          "usd_basis": "stated",
+          "lead": "Khosla Ventures",
+          "counts_in_total": true,
+          "sources": [
+            "leaft-foods-s2",
+            "leaft-foods-s3"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "number-8-bio",
+      "name": "Number 8 Bio",
+      "country": "AU",
+      "city": "Sydney",
+      "founded": 2022,
+      "founded_sources": [
+        "number-8-bio-s2"
+      ],
+      "group": "growing",
+      "what": "Develops feed additives and slow-release capsules that reduce methane emissions from livestock.",
+      "industry": "Agritech",
+      "status": "Active",
+      "facts_as_of": "2026-12-29",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/number-8-bio",
+      "rounds": [
+        {
+          "id": "number-8-bio-r1",
+          "date": "2024-09-11",
+          "date_precision": "day",
+          "label": "Seed",
+          "amount_m": 7,
+          "currency": "AUD",
+          "usd_m": 4.7,
+          "usd_basis": "stated",
+          "lead": "Main Sequence",
+          "counts_in_total": true,
+          "sources": [
+            "number-8-bio-s3",
+            "number-8-bio-s4"
+          ]
+        },
+        {
+          "id": "number-8-bio-r2",
+          "date": "2025-11-12",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 11,
+          "currency": "AUD",
+          "usd_m": 7.2,
+          "usd_basis": "converted",
+          "lead": "Icehouse Ventures",
+          "counts_in_total": true,
+          "sources": [
+            "number-8-bio-s1",
+            "number-8-bio-s2"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "kwetta",
+      "name": "Kwetta",
+      "country": "NZ",
+      "city": "Napier",
+      "founded": 2021,
+      "founded_sources": [
+        "kwetta-s2"
+      ],
+      "group": "growing",
+      "what": "Develops grid-connected high-power electric vehicle charging hardware for heavy transport fleets, bus depots and charge point operators.",
+      "industry": "Electric vehicles",
+      "status": "Active",
+      "facts_as_of": "2026-12-29",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/kwetta",
+      "rounds": [
+        {
+          "id": "kwetta-r1",
+          "date": "2025-01",
+          "date_precision": "month",
+          "label": "Series A",
+          "amount_m": 17.5,
+          "currency": "NZD",
+          "usd_m": 10.5,
+          "usd_basis": "stated",
+          "lead": "Blackbird Ventures",
+          "counts_in_total": true,
+          "sources": [
+            "kwetta-s2",
+            "kwetta-s3",
+            "kwetta-s4",
+            "kwetta-s5"
+          ]
+        },
+        {
+          "id": "kwetta-r2",
+          "date": "2026-12-02",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": null,
+          "currency": null,
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "kwetta-s6"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "kwetta-e1",
+          "date": "2025",
+          "date_precision": "year",
+          "types": [
+            "company_news"
+          ],
+          "text": "Opened an office in Amsterdam in the Northern Hemisphere spring of 2025.",
+          "sources": [
+            "kwetta-s6"
+          ]
+        },
+        {
+          "id": "kwetta-e2",
+          "date": "2026-12-16",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Ampol's use of Kwetta's charging technology at two sites in Wyong, New South Wales, reported.",
+          "sources": [
+            "kwetta-s7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joyous",
+      "name": "Joyous",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2017,
+      "founded_sources": [
+        "joyous-s3"
+      ],
+      "group": "growing",
+      "what": "Provides conversational employee feedback software for large organisations as an alternative to anonymous annual surveys.",
+      "industry": "Business software",
+      "status": "Active",
+      "facts_as_of": "2026-12-30",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/joyous",
+      "rounds": [
+        {
+          "id": "joyous-r1",
+          "date": "2019-11",
+          "date_precision": "month",
+          "label": "Seed",
+          "amount_m": 4,
+          "currency": "NZD",
+          "usd_m": 2.64,
+          "usd_basis": "converted",
+          "lead": "AirTree Ventures",
+          "counts_in_total": true,
+          "sources": [
+            "joyous-s4",
+            "joyous-s6"
+          ]
+        },
+        {
+          "id": "joyous-r2",
+          "date": "2021-09-28",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 15,
+          "currency": "NZD",
+          "usd_m": 10.44,
+          "usd_basis": "converted",
+          "lead": "Square Peg",
+          "counts_in_total": true,
+          "sources": [
+            "joyous-s1",
+            "joyous-s3"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "spalk",
+      "name": "Spalk",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": null,
+      "founded_sources": [],
+      "group": "growing",
+      "what": "Provides cloud-based remote commentary software and a commentator marketplace for live sports broadcasters and leagues.",
+      "industry": "Business software",
+      "status": "Active",
+      "facts_as_of": "2026-12-30",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/spalk",
+      "rounds": [
+        {
+          "id": "spalk-r1",
+          "date": "2018-09-25",
+          "date_precision": "day",
+          "label": "Seed",
+          "amount_m": 1.5,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "Greg Norman Company",
+          "counts_in_total": true,
+          "sources": [
+            "spalk-s1",
+            "spalk-s2"
+          ]
+        },
+        {
+          "id": "spalk-r2",
+          "date": "2021-07-08",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 3,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "Greg Norman Company",
+          "counts_in_total": true,
+          "sources": [
+            "spalk-s1"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "ask-nicely",
+      "name": "AskNicely",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2014,
+      "founded_sources": [
+        "ask-nicely-s2",
+        "ask-nicely-s5"
+      ],
+      "group": "growing",
+      "what": "Develops customer experience and real-time feedback software for frontline service teams based on the Net Promoter Score framework.",
+      "industry": "Business software",
+      "status": "Active",
+      "facts_as_of": "2026-12-31",
+      "early_rounds_missing": false,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/ask-nicely",
+      "rounds": [
+        {
+          "id": "ask-nicely-r1",
+          "date": "2015",
+          "date_precision": "year",
+          "label": "Angel",
+          "amount_m": 0.4,
+          "currency": "USD",
+          "usd_m": 0.4,
+          "usd_basis": "stated",
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "ask-nicely-s5"
+          ]
+        },
+        {
+          "id": "ask-nicely-r2",
+          "date": "2016",
+          "date_precision": "year",
+          "label": "Seed",
+          "amount_m": 1.9,
+          "currency": "USD",
+          "usd_m": 1.9,
+          "usd_basis": "stated",
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "ask-nicely-s5"
+          ]
+        },
+        {
+          "id": "ask-nicely-r3",
+          "date": "2017",
+          "date_precision": "year",
+          "label": "Seed",
+          "amount_m": null,
+          "currency": null,
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "ask-nicely-s5"
+          ]
+        },
+        {
+          "id": "ask-nicely-r4",
+          "date": "2019-04-26",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 10,
+          "currency": "USD",
+          "usd_m": 10,
+          "usd_basis": "stated",
+          "lead": "Nexus Venture Partners",
+          "counts_in_total": true,
+          "sources": [
+            "ask-nicely-s4",
+            "ask-nicely-s5"
+          ]
+        },
+        {
+          "id": "ask-nicely-r5",
+          "date": "2022-01-10",
+          "date_precision": "day",
+          "label": "Series B",
+          "amount_m": 32,
+          "currency": "USD",
+          "usd_m": 32,
+          "usd_basis": "stated",
+          "lead": "Five Elms Capital",
+          "counts_in_total": true,
+          "sources": [
+            "ask-nicely-s2",
+            "ask-nicely-s3"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "ask-nicely-e1",
+          "date": "2019-04",
+          "date_precision": "month",
+          "types": [
+            "company_news"
+          ],
+          "text": "Moved its headquarters from Auckland to Portland, Oregon following its Series A round.",
+          "sources": [
+            "ask-nicely-s4",
+            "ask-nicely-s5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biolumic",
+      "name": "BioLumic",
+      "country": "NZ",
+      "city": "Palmerston North",
+      "founded": null,
+      "founded_sources": [],
+      "group": "growing",
+      "what": "Uses ultraviolet light treatments on seeds and seedlings to program plant traits and improve crop yields without altering DNA.",
+      "industry": "Agritech",
+      "status": "Active",
+      "facts_as_of": "2026-12-31",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/biolumic",
+      "rounds": [
+        {
+          "id": "biolumic-r1",
+          "date": "2018",
+          "date_precision": "year",
+          "label": "Series A",
+          "amount_m": 5,
+          "currency": "USD",
+          "usd_m": 5,
+          "usd_basis": "stated",
+          "lead": "Finistere Ventures and Radicle Growth Acceleration Fund",
+          "counts_in_total": true,
+          "sources": [
+            "biolumic-s2"
+          ]
+        },
+        {
+          "id": "biolumic-r2",
+          "date": "2022-06-21",
+          "date_precision": "day",
+          "label": "Series B",
+          "amount_m": 13.5,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "OurCrowd",
+          "counts_in_total": true,
+          "sources": [
+            "biolumic-s3"
+          ]
+        },
+        {
+          "id": "biolumic-r3",
+          "date": "2025-04-22",
+          "date_precision": "day",
+          "label": "Series B extension",
+          "amount_m": 8.3,
+          "currency": "USD",
+          "usd_m": 8.3,
+          "usd_basis": "stated",
+          "lead": "Ki Tua Fund",
+          "counts_in_total": true,
+          "sources": [
+            "biolumic-s4"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "biolumic-e1",
+          "date": "2024-04-18",
+          "date_precision": "day",
+          "types": [
+            "funding"
+          ],
+          "text": "AgriZeroNZ said it was investing up to $5 million (US$3 million) as part of a capital raise. It may belong to the 2025 round, so it is not counted as a round.",
+          "sources": [
+            "biolumic-s5"
+          ]
+        },
+        {
+          "id": "biolumic-e2",
+          "date": "2025-09-26",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Announced a multi-year partnership with Fonterra on light-activated ryegrass seed, starting in New Zealand.",
+          "sources": [
+            "biolumic-s6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fileinvite",
+      "name": "FileInvite",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2015,
+      "founded_sources": [
+        "fileinvite-s1",
+        "fileinvite-s2"
+      ],
+      "group": "growing",
+      "what": "Develops a secure document collection platform for commercial lending and financial services workflows.",
+      "industry": "Business software",
+      "status": "Active",
+      "facts_as_of": "2026-12-31",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/fileinvite",
+      "rounds": [
+        {
+          "id": "fileinvite-r1",
+          "date": "2019-10-14",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 1,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "Flying Kiwi Angels",
+          "counts_in_total": true,
+          "sources": [
+            "fileinvite-s6"
+          ]
+        },
+        {
+          "id": "fileinvite-r2",
+          "date": "2022-07-06",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 10,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "Icehouse Ventures",
+          "counts_in_total": true,
+          "sources": [
+            "fileinvite-s5"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "fileinvite-e1",
+          "date": "2021-06-02",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Chose Colorado for its US headquarters, and said it had raised NZ$4.5 million so far.",
+          "sources": [
+            "fileinvite-s2"
+          ]
+        },
+        {
+          "id": "fileinvite-e2",
+          "date": "2022-05-26",
+          "date_precision": "day",
+          "types": [
+            "funding"
+          ],
+          "text": "NBR reported that it was trying to raise a $7 million Series A. The round reported in July 2022 was $10 million.",
+          "sources": [
+            "fileinvite-s3"
+          ]
+        },
+        {
+          "id": "fileinvite-e3",
+          "date": "2026-11-03",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Launched a rebuilt platform for collecting documents in complex lending.",
+          "sources": [
+            "fileinvite-s4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parrot-analytics",
+      "name": "Parrot Analytics",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2012,
+      "founded_sources": [
+        "parrot-analytics-s1"
+      ],
+      "group": "growing",
+      "what": "Provides global audience demand measurement and streaming economics analytics software for television, film and media companies.",
+      "industry": "Business software",
+      "status": "Active",
+      "facts_as_of": "2026-12-31",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/parrot-analytics",
+      "rounds": [
+        {
+          "id": "parrot-analytics-r1",
+          "date": "2019-01-15",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 8.67,
+          "currency": "NZD",
+          "usd_m": 5.91,
+          "usd_basis": "converted",
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "parrot-analytics-s5"
+          ]
+        },
+        {
+          "id": "parrot-analytics-r2",
+          "date": "2023-02-21",
+          "date_precision": "day",
+          "label": "Series B",
+          "amount_m": null,
+          "currency": null,
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "parrot-analytics-s3"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "parrot-analytics-e1",
+          "date": "2016-06-30",
+          "date_precision": "day",
+          "types": [
+            "funding"
+          ],
+          "text": "Two entertainment executives joined the board and planned to invest, during a funding round of unknown size.",
+          "sources": [
+            "parrot-analytics-s2"
+          ]
+        },
+        {
+          "id": "parrot-analytics-e2",
+          "date": "2026-02-04",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Began a study of the African entertainment market with the Next Narrative Africa Fund.",
+          "sources": [
+            "parrot-analytics-s6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projectworks",
+      "name": "Projectworks",
+      "country": "NZ",
+      "city": "Wellington",
+      "founded": null,
+      "founded_sources": [],
+      "group": "growing",
+      "what": "Builds cloud-based professional services automation software for consulting firms, covering time tracking, resource planning, invoicing, forecasting, and reporting.",
+      "industry": "Business software",
+      "status": "Active",
+      "facts_as_of": "2027-01-01",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/projectworks",
+      "rounds": [
+        {
+          "id": "projectworks-r1",
+          "date": "2022",
+          "date_precision": "year",
+          "label": "Funding round",
+          "amount_m": 3.5,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "Punakaiki Fund",
+          "counts_in_total": true,
+          "sources": [
+            "projectworks-s1",
+            "projectworks-s6"
+          ]
+        },
+        {
+          "id": "projectworks-r2",
+          "date": "2024-11-01",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 5.0,
+          "currency": "USD",
+          "usd_m": 5.0,
+          "usd_basis": "stated",
+          "lead": "Bridgewest Group",
+          "counts_in_total": true,
+          "sources": [
+            "projectworks-s2"
+          ]
+        },
+        {
+          "id": "projectworks-r3",
+          "date": "2025-06-03",
+          "date_precision": "day",
+          "label": "Series A extension",
+          "amount_m": 12.0,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "Ten Coves Capital",
+          "counts_in_total": true,
+          "sources": [
+            "projectworks-s3"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "projectworks-e1",
+          "date": "2024",
+          "date_precision": "year",
+          "types": [
+            "company_news"
+          ],
+          "text": "Opened a new headquarters in Silicon Valley and shifted incorporation from New Zealand to the United States.",
+          "sources": [
+            "projectworks-s3",
+            "projectworks-s6"
+          ]
+        },
+        {
+          "id": "projectworks-e2",
+          "date": "2026-08-11",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Ranked No. 1032 on the 2026 Inc. 5000 list of fast-growing US companies.",
+          "sources": [
+            "projectworks-s5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruminant-biotech",
+      "name": "Ruminant BioTech",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": null,
+      "founded_sources": [],
+      "group": "growing",
+      "what": "Develops a slow-release, biodegradable bolus designed to reduce methane emissions from pasture-based cattle.",
+      "industry": "Agritech",
+      "status": "Active",
+      "facts_as_of": "2027-01-01",
+      "early_rounds_missing": false,
+      "total_is_minimum": false,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/ruminant-biotech",
+      "rounds": [
+        {
+          "id": "ruminant-biotech-r1",
+          "date": "2023-05-16",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 12.2,
+          "currency": "NZD",
+          "usd_m": 7.62,
+          "usd_basis": "converted",
+          "lead": "Regeneration.VC and Sturgess Holdings Ltd",
+          "counts_in_total": true,
+          "sources": [
+            "ruminant-biotech-s1",
+            "ruminant-biotech-s3",
+            "ruminant-biotech-s4"
+          ]
+        },
+        {
+          "id": "ruminant-biotech-r2",
+          "date": "2025-11-25",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 17,
+          "currency": "NZD",
+          "usd_m": 9.53,
+          "usd_basis": "converted",
+          "lead": "Rosrain Investments and Cultivate Ventures",
+          "counts_in_total": true,
+          "sources": [
+            "ruminant-biotech-s2"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "ruminant-biotech-e1",
+          "date": "2022-11",
+          "date_precision": "month",
+          "types": [
+            "funding"
+          ],
+          "text": "The New Zealand Government announced a $7.8 million grant towards its work.",
+          "sources": [
+            "ruminant-biotech-s1"
+          ]
+        }
+      ]
+    },
+    {
       "id": "contented",
       "name": "Contented",
       "country": "NZ",
@@ -2881,6 +3712,7 @@
       "what": "Automates invoices, reconciliations and month-end for finance teams.",
       "industry": "Fintech",
       "status": "Active",
+      "facts_as_of": "2027-01-01",
       "early_rounds_missing": false,
       "total_is_minimum": false,
       "stopped_on": null,
@@ -2904,7 +3736,20 @@
           ]
         }
       ],
-      "events": []
+      "events": [
+        {
+          "id": "sterling-e1",
+          "date": "2026-08-14",
+          "date_precision": "day",
+          "types": [
+            "funding"
+          ],
+          "text": "B2B News also reported a $400,000 research and development loan from Callaghan Innovation, beside the seed round.",
+          "sources": [
+            "sterling-u20270101-s1"
+          ]
+        }
+      ]
     },
     {
       "id": "exaba",
@@ -3441,6 +4286,122 @@
           "text": "Enterprise Angels, an investor, says Upstock is raising money. The page doesn’t show a date.",
           "sources": [
             "upst-ea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "andfoods",
+      "name": "AndFoods",
+      "country": "NZ",
+      "city": "Palmerston North",
+      "founded": 2023,
+      "founded_sources": [
+        "andfoods-s5"
+      ],
+      "group": "seeded-2024-26",
+      "what": "Develops fermented, pulse-based dairy alternatives such as cream and milk powder for foodservice.",
+      "industry": "Food tech",
+      "status": "Active",
+      "facts_as_of": "2026-12-29",
+      "early_rounds_missing": false,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/andfoods",
+      "rounds": [
+        {
+          "id": "andfoods-r1",
+          "date": "2024-03",
+          "date_precision": "month",
+          "label": "Seed",
+          "amount_m": 2.7,
+          "currency": "NZD",
+          "usd_m": 1.63,
+          "usd_basis": "converted",
+          "lead": "Icehouse Ventures",
+          "counts_in_total": true,
+          "sources": [
+            "andfoods-s1",
+            "andfoods-s2"
+          ]
+        },
+        {
+          "id": "andfoods-r2",
+          "date": "2026-03",
+          "date_precision": "month",
+          "label": "Seed extension",
+          "amount_m": 1.05,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "andfoods-s3"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "andfoods-e1",
+          "date": "2026-11",
+          "date_precision": "month",
+          "types": [
+            "company_news"
+          ],
+          "text": "Launched its whipped cream product in Singapore's foodservice market through distributor Lim Siang Huat.",
+          "sources": [
+            "andfoods-s6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "supahuman",
+      "name": "SupaHuman",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": null,
+      "founded_sources": [],
+      "group": "seeded-2024-26",
+      "what": "Builds AI software for vocational education and workplace training.",
+      "industry": "Education",
+      "status": "Active",
+      "facts_as_of": "2027-01-01",
+      "early_rounds_missing": false,
+      "total_is_minimum": false,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/supahuman",
+      "rounds": [
+        {
+          "id": "supahuman-r1",
+          "date": "2026-10-19",
+          "date_precision": "day",
+          "label": "Seed",
+          "amount_m": 2.6,
+          "currency": "NZD",
+          "usd_m": 1.47,
+          "usd_basis": "converted",
+          "lead": "Movac",
+          "counts_in_total": true,
+          "sources": [
+            "supahuman-s1",
+            "supahuman-s3",
+            "supahuman-s4"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "supahuman-e1",
+          "date": "2026-03",
+          "date_precision": "month",
+          "types": [
+            "company_news"
+          ],
+          "text": "Soft launched in Melbourne, Australia.",
+          "sources": [
+            "supahuman-s3"
           ]
         }
       ]
@@ -4300,6 +5261,575 @@
           "sources": [
             "authsignal-s1",
             "authsignal-s2"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "kitea-health",
+      "name": "Kitea Health",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2022,
+      "founded_sources": [
+        "kitea-health-s3"
+      ],
+      "group": "no-series-found",
+      "what": "Makes an implantable sensor to remotely monitor brain pressure for patients with hydrocephalus.",
+      "industry": "Health tech",
+      "status": "Active",
+      "facts_as_of": "2026-12-29",
+      "early_rounds_missing": false,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/kitea-health",
+      "rounds": [
+        {
+          "id": "kitea-health-r1",
+          "date": "2023-02-24",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 6,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "Pacific Channel",
+          "counts_in_total": true,
+          "sources": [
+            "kitea-health-s1"
+          ]
+        },
+        {
+          "id": "kitea-health-r2",
+          "date": "2025-12-09",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 13,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "kitea-health-s2",
+            "kitea-health-s4"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "aspiring-materials",
+      "name": "Aspiring Materials",
+      "country": "NZ",
+      "city": "Christchurch",
+      "founded": null,
+      "founded_sources": [],
+      "group": "no-series-found",
+      "what": "Develops chemical processing technology to extract critical minerals, carbon-capturing compounds, and green hydrogen from olivine rock.",
+      "industry": "Climate tech",
+      "status": "Active",
+      "facts_as_of": "2026-12-29",
+      "early_rounds_missing": false,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/aspiring-materials",
+      "rounds": [
+        {
+          "id": "aspiring-materials-r1",
+          "date": "2021-10-15",
+          "date_precision": "day",
+          "label": "Pre-seed",
+          "amount_m": 1,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "Icehouse Ventures",
+          "counts_in_total": true,
+          "sources": [
+            "aspiring-materials-s3",
+            "aspiring-materials-s2"
+          ]
+        },
+        {
+          "id": "aspiring-materials-r2",
+          "date": "2023-09-26",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 1.5,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "Motion Capital",
+          "counts_in_total": true,
+          "sources": [
+            "aspiring-materials-s1"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "aspiring-materials-e1",
+          "date": "2024-12-19",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Selected to join the investment portfolio of US non-profit Elemental Impact.",
+          "sources": [
+            "aspiring-materials-s1"
+          ]
+        },
+        {
+          "id": "aspiring-materials-e2",
+          "date": "2025-03",
+          "date_precision": "month",
+          "types": [
+            "company_news"
+          ],
+          "text": "Commissioned Stage 1 of its mineral processing pilot plant in Christchurch.",
+          "sources": [
+            "aspiring-materials-s5"
+          ]
+        },
+        {
+          "id": "aspiring-materials-e3",
+          "date": "2026-08-12",
+          "date_precision": "day",
+          "types": [
+            "funding"
+          ],
+          "text": "The New Zealand Government announced $15 million, planned as a mix of loan and equity, towards a $31 million plant in Southland.",
+          "sources": [
+            "aspiring-materials-s4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miruku",
+      "name": "Miruku",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2020,
+      "founded_sources": [
+        "miruku-s1"
+      ],
+      "group": "no-series-found",
+      "what": "Uses molecular farming in oilseed crops to produce animal-free dairy proteins and fats for food manufacturers.",
+      "industry": "Food tech",
+      "status": "Active",
+      "facts_as_of": "2026-12-29",
+      "early_rounds_missing": false,
+      "total_is_minimum": false,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/miruku",
+      "rounds": [
+        {
+          "id": "miruku-r1",
+          "date": "2022-03-22",
+          "date_precision": "day",
+          "label": "Seed",
+          "amount_m": 2.4,
+          "currency": "USD",
+          "usd_m": 2.4,
+          "usd_basis": "stated",
+          "lead": "Movac",
+          "counts_in_total": true,
+          "sources": [
+            "miruku-s1",
+            "miruku-s6"
+          ]
+        },
+        {
+          "id": "miruku-r2",
+          "date": "2024-02-19",
+          "date_precision": "day",
+          "label": "Pre-Series A",
+          "amount_m": 8,
+          "currency": "NZD",
+          "usd_m": 4.92,
+          "usd_basis": "converted",
+          "lead": "Motion Capital",
+          "counts_in_total": true,
+          "sources": [
+            "miruku-s2",
+            "miruku-s3",
+            "miruku-s4"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "onside",
+      "name": "Onside",
+      "country": "NZ",
+      "city": "Christchurch",
+      "founded": 2015,
+      "founded_sources": [
+        "onside-s2",
+        "onside-s5"
+      ],
+      "group": "no-series-found",
+      "what": "Develops rural operations, health and safety, contractor management and biosecurity traceability software for agricultural properties and agribusinesses.",
+      "industry": "Agritech",
+      "status": "Active",
+      "facts_as_of": "2026-12-29",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/onside",
+      "rounds": [
+        {
+          "id": "onside-r1",
+          "date": "2020-10-13",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 2.5,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "onside-s2",
+            "onside-s7"
+          ]
+        },
+        {
+          "id": "onside-r2",
+          "date": "2025-03-03",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 1.1,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "onside-s3"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "onside-e1",
+          "date": "2021-07",
+          "date_precision": "month",
+          "types": [
+            "company_news"
+          ],
+          "text": "Launched in Australia.",
+          "sources": [
+            "onside-s7"
+          ]
+        },
+        {
+          "id": "onside-e2",
+          "date": "2022",
+          "date_precision": "year",
+          "types": [
+            "company_news"
+          ],
+          "text": "Established a $9m (currency not stated) multi-year biosecurity app project co-invested with the Ministry for Primary Industries' SFF Futures fund.",
+          "sources": [
+            "onside-s6"
+          ]
+        },
+        {
+          "id": "onside-e3",
+          "date": "2026-09-22",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Farmers Weekly reported that Onside had acquired Christchurch-based software company Assura for an undisclosed price.",
+          "sources": [
+            "onside-s4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "avertana",
+      "name": "Avertana",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": null,
+      "founded_sources": [],
+      "group": "no-series-found",
+      "what": "Develops chemical process technology that refines steelmaking waste slag into titanium dioxide pigment and other industrial minerals and chemicals.",
+      "industry": "Climate tech",
+      "status": "Active",
+      "facts_as_of": "2026-12-30",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/avertana",
+      "rounds": [
+        {
+          "id": "avertana-r1",
+          "date": "2016-04",
+          "date_precision": "month",
+          "label": "Funding round",
+          "amount_m": 7,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "avertana-s2"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "avertana-e1",
+          "date": "2017-04-18",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Signed a memorandum of understanding with Nyanza Light Metals for a titanium dioxide pigment plant in Richards Bay, South Africa.",
+          "sources": [
+            "avertana-s3"
+          ]
+        },
+        {
+          "id": "avertana-e2",
+          "date": "2023",
+          "date_precision": "year",
+          "types": [
+            "company_news"
+          ],
+          "text": "Signed a deal with Chinese steelmaker Tranvic Group to refine steel mill waste slag into titanium dioxide pigment and co-products.",
+          "sources": [
+            "avertana-s6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neocrete",
+      "name": "Neocrete",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2018,
+      "founded_sources": [
+        "neocrete-s1",
+        "neocrete-s2"
+      ],
+      "group": "no-series-found",
+      "what": "Develops chemical additives that let low-performing supplementary materials replace part of the cement in concrete.",
+      "industry": "Climate tech",
+      "status": "Active",
+      "facts_as_of": "2026-12-30",
+      "early_rounds_missing": false,
+      "total_is_minimum": false,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/neocrete",
+      "rounds": [
+        {
+          "id": "neocrete-r1",
+          "date": "2024-03-26",
+          "date_precision": "day",
+          "label": "Seed",
+          "amount_m": 4,
+          "currency": "USD",
+          "usd_m": 4,
+          "usd_basis": "stated",
+          "lead": "Wavemaker Partners",
+          "counts_in_total": true,
+          "sources": [
+            "neocrete-s2"
+          ]
+        },
+        {
+          "id": "neocrete-r2",
+          "date": "2026-08-19",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 3.5,
+          "currency": "USD",
+          "usd_m": 3.5,
+          "usd_basis": "stated",
+          "lead": "Wavemaker Ventures",
+          "counts_in_total": true,
+          "sources": [
+            "neocrete-s1",
+            "neocrete-s3"
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "ternary-kinetics",
+      "name": "Ternary Kinetics",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2023,
+      "founded_sources": [
+        "ternary-kinetics-s4",
+        "ternary-kinetics-s5"
+      ],
+      "group": "no-series-found",
+      "what": "Develops an ethanol-based electrochemical liquid electricity system (also known as Ternary Energy) to store and transport renewable power through existing liquid fuel infrastructure.",
+      "industry": "Clean energy",
+      "status": "Active",
+      "facts_as_of": "2026-12-30",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/ternary-kinetics",
+      "rounds": [
+        {
+          "id": "ternary-kinetics-r1",
+          "date": "2026-12",
+          "date_precision": "month",
+          "label": "Funding round",
+          "amount_m": 30,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "ternary-kinetics-s2",
+            "ternary-kinetics-s3"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "ternary-kinetics-e1",
+          "date": "2026-12",
+          "date_precision": "month",
+          "types": [
+            "company_news"
+          ],
+          "text": "Emerged from stealth and opened a laboratory and pilot production facility in Christchurch.",
+          "sources": [
+            "ternary-kinetics-s2",
+            "ternary-kinetics-s3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo40",
+      "name": "Geo40",
+      "country": "NZ",
+      "city": "Taupō",
+      "founded": null,
+      "founded_sources": [],
+      "group": "no-series-found",
+      "what": "Develops technology to recover silica, lithium, and other minerals from geothermal and underground fluids.",
+      "industry": "Climate tech",
+      "status": "Active",
+      "facts_as_of": "2026-12-31",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/geo40",
+      "rounds": [
+        {
+          "id": "geo40-r1",
+          "date": "2020",
+          "date_precision": "year",
+          "label": "Funding round",
+          "amount_m": 2.5,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "geo40-s5"
+          ]
+        },
+        {
+          "id": "geo40-r2",
+          "date": "2022-02-22",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 2,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "geo40-s2",
+            "geo40-s3"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "geo40-e1",
+          "date": "2019",
+          "date_precision": "year",
+          "types": [
+            "funding"
+          ],
+          "text": "Received $15 million in loan and equity funding from the Provincial Growth Fund. It mixes a loan with shares, so it is not counted as a round.",
+          "sources": [
+            "geo40-s2"
+          ]
+        },
+        {
+          "id": "geo40-e2",
+          "date": "2021-05-18",
+          "date_precision": "day",
+          "types": [
+            "funding"
+          ],
+          "text": "Secured up to $7.5 million from Pacific Channel. How much was paid is not known, so it is not counted as a round.",
+          "sources": [
+            "geo40-s7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melodics",
+      "name": "Melodics",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2014,
+      "founded_sources": [
+        "melodics-s1",
+        "melodics-s2"
+      ],
+      "group": "no-series-found",
+      "what": "Builds a gamified music practice app for learning MIDI keyboards, pad controllers, and electronic or acoustic drums.",
+      "industry": "Education",
+      "status": "Active",
+      "facts_as_of": "2027-01-01",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/melodics",
+      "rounds": [
+        {
+          "id": "melodics-r1",
+          "date": "2017-09",
+          "date_precision": "month",
+          "label": "Seed",
+          "amount_m": 1.2,
+          "currency": "USD",
+          "usd_m": 1.2,
+          "usd_basis": "stated",
+          "lead": "Ableton",
+          "counts_in_total": true,
+          "sources": [
+            "melodics-s3",
+            "melodics-s4"
           ]
         }
       ],
@@ -5471,6 +7001,51 @@
       "retrieved": "2026-12-28",
       "access": "page read"
     },
+    "andfoods-s1": {
+      "id": "andfoods-s1",
+      "url": "https://www.masseyventures.co.nz/26032024",
+      "title": "ANDFOODS creams it with $2.7m 'seed' round",
+      "publisher": "Massey Ventures",
+      "published": "2024-03-26",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "andfoods-s2": {
+      "id": "andfoods-s2",
+      "url": "https://www.proteinproductiontechnology.com/post/new-zealands-andfoods-creams-it-with-nz-2-7-million-seed-round",
+      "title": "New Zealand's ANDFOODS creams it with NZ$2.7 million 'seed' round",
+      "publisher": "Protein Production Technology International",
+      "published": "2024-03-18",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "andfoods-s3": {
+      "id": "andfoods-s3",
+      "url": "https://www.massey.ac.nz/about/news/four-massey-ventures-spinouts-secure-millions-to-scale-globally/",
+      "title": "Four Massey Ventures spinouts secure millions to scale globally",
+      "publisher": "Massey University",
+      "published": "2026-03-18",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "andfoods-s5": {
+      "id": "andfoods-s5",
+      "url": "https://jobs.icehouseventures.co.nz/companies/andfoods-2",
+      "title": "ANDFOODS | Icehouse Ventures Job Board",
+      "publisher": "Icehouse Ventures",
+      "published": null,
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "andfoods-s6": {
+      "id": "andfoods-s6",
+      "url": "https://andfoods.co/news/",
+      "title": "In the News",
+      "publisher": "ANDFOODS",
+      "published": null,
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
     "argo-1": {
       "id": "argo-1",
       "url": "https://www.nbr.co.nz/tech/argo-navis-aerospace-raises-over-1m-for-first-space-test-flight",
@@ -5507,6 +7082,87 @@
       "retrieved": "2026-12-24",
       "access": "page read"
     },
+    "ask-nicely-s2": {
+      "id": "ask-nicely-s2",
+      "url": "https://www.prnewswire.com/news-releases/customer-experience-pioneer-asknicely-raises-32m-to-empower-frontline-teams-to-delight-their-customers-301456816.html",
+      "title": "Customer experience pioneer, AskNicely, raises $32M to empower frontline teams to delight their customers",
+      "publisher": "PR Newswire (AskNicely)",
+      "published": "2022-01-10",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "ask-nicely-s3": {
+      "id": "ask-nicely-s3",
+      "url": "https://www.avcj.com/avcj/news/3025885/new-zealands-asknicely-raises-usd32m-series-b",
+      "title": "New Zealand's AskNicely raises $32m Series B",
+      "publisher": "AVCJ",
+      "published": "2022-01-11",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "ask-nicely-s4": {
+      "id": "ask-nicely-s4",
+      "url": "https://www.finsmes.com/2019/04/asknicely-raises-10m-in-series-a-funding.html",
+      "title": "AskNicely Raises $10M in Series A Funding",
+      "publisher": "FinSMEs",
+      "published": "2019-04-26",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "ask-nicely-s5": {
+      "id": "ask-nicely-s5",
+      "url": "https://amcham.co.nz/Latest-News/7324034",
+      "title": "AskNicely scores US$10m venture funding",
+      "publisher": "American Chamber of Commerce in New Zealand",
+      "published": "2019-05-06",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "aspiring-materials-s1": {
+      "id": "aspiring-materials-s1",
+      "url": "https://www.aspiringmaterials.com/our-news",
+      "title": "Media Room",
+      "publisher": "Aspiring Materials",
+      "published": null,
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "aspiring-materials-s2": {
+      "id": "aspiring-materials-s2",
+      "url": "https://constructionnews.co.nz/2021/11/23/carbon-capture-tech-creates-new-building-products/",
+      "title": "Carbon capture tech creates new building products",
+      "publisher": "New Zealand Construction News",
+      "published": "2021-11-23",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "aspiring-materials-s3": {
+      "id": "aspiring-materials-s3",
+      "url": "https://info.scoop.co.nz/Aspiring_Materials",
+      "title": "Aspiring Materials | Scoop InfoPages",
+      "publisher": "Scoop (company release summary)",
+      "published": null,
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "aspiring-materials-s4": {
+      "id": "aspiring-materials-s4",
+      "url": "https://www.beehive.govt.nz/release/rif-backs-critical-minerals-and-hydrogen-plant",
+      "title": "RIF backs critical minerals and hydrogen plant",
+      "publisher": "Beehive.govt.nz (New Zealand Government)",
+      "published": "2026-08-12",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "aspiring-materials-s5": {
+      "id": "aspiring-materials-s5",
+      "url": "https://www.aspiringmaterials.com/faqs",
+      "title": "FAQs",
+      "publisher": "Aspiring Materials",
+      "published": null,
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
     "authsignal-s1": {
       "id": "authsignal-s1",
       "url": "https://www.blackbird.vc/portfolio/authsignal",
@@ -5523,6 +7179,33 @@
       "publisher": "AAP (company release)",
       "published": "2022-09-08",
       "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "avertana-s2": {
+      "id": "avertana-s2",
+      "url": "https://pureadvantage.org/the-greenest-white/",
+      "title": "The Greenest White",
+      "publisher": "Pure Advantage",
+      "published": "2016-07-26",
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
+    "avertana-s3": {
+      "id": "avertana-s3",
+      "url": "https://www.nbr.co.nz/kiwi-startup-avertana-signs-south-african-mou-for-steel-slag-transmutation/",
+      "title": "Kiwi startup Avertana signs South African MOU for steel slag transmutation",
+      "publisher": "NBR",
+      "published": "2017-04-18",
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
+    "avertana-s6": {
+      "id": "avertana-s6",
+      "url": "https://www.pacificchannel.com/stories/avertana-transforming-waste-steelmaking-slag-into-value",
+      "title": "Avertana: transforming waste steelmaking slag into value",
+      "publisher": "Pacific Channel",
+      "published": "2024-07-25",
+      "retrieved": "2026-12-30",
       "access": "page read"
     },
     "awx-a": {
@@ -5730,6 +7413,51 @@
       "publisher": "NZ Herald",
       "published": null,
       "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "biolumic-s2": {
+      "id": "biolumic-s2",
+      "url": "https://www.scoop.co.nz/stories/BU1803/S00440/kiwi-agtech-company-biolumic-secures-us5m-funding.htm",
+      "title": "Kiwi Agtech Company Biolumic Secures US$5m Funding",
+      "publisher": "Scoop (BioLumic release)",
+      "published": null,
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "biolumic-s3": {
+      "id": "biolumic-s3",
+      "url": "https://rss.globenewswire.com/news-release/2022/06/21/2466240/0/en/BioLumic-Raises-13-5-Million-in-Series-B-Financing.html",
+      "title": "BioLumic Raises $13.5 Million in Series B Financing",
+      "publisher": "GlobeNewswire (BioLumic)",
+      "published": "2022-06-21",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "biolumic-s4": {
+      "id": "biolumic-s4",
+      "url": "https://www.biolumic.com/headlines/fundingpr",
+      "title": "BioLumic Oversubscribed Funding Round Accelerates a New Category of Non-GMO Seed Traits",
+      "publisher": "BioLumic",
+      "published": "2025-04-23",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "biolumic-s5": {
+      "id": "biolumic-s5",
+      "url": "https://www.agrizero.nz/news/latest-investment-to-shine-a-light-on-low-emissions-pasture-solution",
+      "title": "Investment to shine a light on low emissions pasture solution",
+      "publisher": "AgriZeroNZ",
+      "published": "2024-04-18",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "biolumic-s6": {
+      "id": "biolumic-s6",
+      "url": "https://markets.financialcontent.com/pennwell.pennenergy/article/newsdirect-2025-9-26-fonterra-and-biolumic-partner-to-bring-light-activated-seed-traits-to-new-zealand-dairy-systems",
+      "title": "Fonterra and BioLumic Partner to Bring Light-Activated Seed Traits to New Zealand Dairy Systems",
+      "publisher": "News Direct (BioLumic)",
+      "published": "2025-09-26",
+      "retrieved": "2026-12-31",
       "access": "page read"
     },
     "cap-first": {
@@ -6506,6 +8234,60 @@
       "retrieved": "2026-12-24",
       "access": "page read"
     },
+    "fileinvite-s1": {
+      "id": "fileinvite-s1",
+      "url": "https://www.fileinvite.com/about",
+      "title": "About FileInvite | Built for Complex Lending",
+      "publisher": "FileInvite",
+      "published": null,
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "fileinvite-s2": {
+      "id": "fileinvite-s2",
+      "url": "https://www.fileinvite.com/blog/fileinvite-establishes-us-headquarters-in-colorado-to-support-rapid-growth",
+      "title": "FileInvite Establishes US Headquarters in Colorado to Support Rapid Growth",
+      "publisher": "FileInvite",
+      "published": "2021-06-01",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "fileinvite-s3": {
+      "id": "fileinvite-s3",
+      "url": "https://www.nbr.co.nz/fileinvite-raises-7m-in-series-a-founder-aiming-high/",
+      "title": "FileInvite raising $7m in Series A, founder aiming high",
+      "publisher": "NBR",
+      "published": "2022-05-26",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "fileinvite-s4": {
+      "id": "fileinvite-s4",
+      "url": "https://www.prnewswire.com/news-releases/fileinvite-launches-new-platform-making-multi-party-collaboration-and-servicing-a-core-part-of-document-collection-for-complex-lending-302926857.html",
+      "title": "FileInvite Launches New Platform, Making Multi-Party Collaboration and Servicing a Core Part of Document Collection for Complex Lending",
+      "publisher": "PR Newswire (FileInvite)",
+      "published": "2026-11-03",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "fileinvite-s5": {
+      "id": "fileinvite-s5",
+      "url": "https://itbrief.co.nz/story/nz-s-fileinvite-raises-10m-in-latest-investment-round",
+      "title": "NZ's FileInvite raises $10M in latest investment round",
+      "publisher": "IT Brief New Zealand",
+      "published": "2022-07-06",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "fileinvite-s6": {
+      "id": "fileinvite-s6",
+      "url": "https://www.mpamag.com/nz/news/general/proptech-start-up-raises-1-million-in-funding/305705",
+      "title": "Proptech start-up raises $1 million in funding",
+      "publisher": "NZ Adviser",
+      "published": "2019-10-14",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
     "foundry-lab-s1": {
       "id": "foundry-lab-s1",
       "url": "https://prnewswire.com/news-releases/foundry-lab-raises-us-8m-series-a-round-to-make-metal-casting-as-easy-as-a-microwave-dinner-301433107.html",
@@ -6585,6 +8367,42 @@
       "publisher": "Receivers of Futureverse, on the Companies Register",
       "published": "2026-11-30",
       "retrieved": "2026-12-25",
+      "access": "page read"
+    },
+    "geo40-s2": {
+      "id": "geo40-s2",
+      "url": "https://www.beehive.govt.nz/release/government-invests-game-changing-lithium-recovery-technology",
+      "title": "Government invests in game changing lithium recovery technology",
+      "publisher": "New Zealand Government (Beehive.govt.nz)",
+      "published": "2022-02-22",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "geo40-s3": {
+      "id": "geo40-s3",
+      "url": "https://www.growregions.govt.nz/about-us/news/lithium-recovery-investment-gets-green-light-in-taupo",
+      "title": "Lithium recovery investment gets green light in Taupō",
+      "publisher": "Grow Regions (Kānoa – RDU)",
+      "published": "2022-02-22",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "geo40-s5": {
+      "id": "geo40-s5",
+      "url": "https://thespinoff.co.nz/business/04-11-2020/could-nzs-geothermal-resources-solve-the-worlds-lithium-mining-woes",
+      "title": "Could NZ's geothermal resources solve the world's lithium mining woes?",
+      "publisher": "The Spinoff",
+      "published": "2020-11-04",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "geo40-s7": {
+      "id": "geo40-s7",
+      "url": "https://m.scoop.co.nz/stories/BU2105/S00288/global-plans-to-recover-low-carbon-lithium-at-scale-accelerated-by-investment-of-up-to-75m-by-pacific-channel.htm",
+      "title": "Global Plans To Recover Low-carbon Lithium At Scale Accelerated By Investment Of Up To $7.5m By Pacific Channel",
+      "publisher": "Scoop (Geo40 release)",
+      "published": "2021-05-18",
+      "retrieved": "2026-12-31",
       "access": "page read"
     },
     "halter-b": {
@@ -6765,6 +8583,15 @@
       "publisher": "Startup Daily",
       "published": "2021-12-01",
       "retrieved": "2026-12-25",
+      "access": "page read"
+    },
+    "harrison-ai-u20261230-s1": {
+      "id": "harrison-ai-u20261230-s1",
+      "url": "https://www.forbes.com.au/news/entrepreneurs/790-million-medtech-harrison-ai-reveals-revenue-surge-after-restructure-culling-15-of-staff/",
+      "title": "$790 million medtech Harrison.ai reveals revenue surge after restructure culling 15% of staff",
+      "publisher": "Forbes Australia",
+      "published": "2026-09-28",
+      "retrieved": "2026-12-30",
       "access": "page read"
     },
     "hec-fn23": {
@@ -7397,6 +9224,42 @@
       "retrieved": "2026-12-25",
       "access": "page read"
     },
+    "joyous-s1": {
+      "id": "joyous-s1",
+      "url": "https://www.squarepeg.vc/blog/investment-notes-joyous-nzusd15m-series-a",
+      "title": "Investment Notes: Joyous NZ$15m Series A",
+      "publisher": "Square Peg",
+      "published": "2021-09-28",
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
+    "joyous-s3": {
+      "id": "joyous-s3",
+      "url": "https://sea.peoplemattersglobal.com/article/hr-technology/funding-in-the-global-hr-tech-and-work-space-july-sept-2021-31080",
+      "title": "Funding in the global HR tech and work space: July-Sept 2021",
+      "publisher": "People Matters",
+      "published": "2021-10-03",
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
+    "joyous-s4": {
+      "id": "joyous-s4",
+      "url": "https://sea.peoplemattersglobal.com/article/funding-investment/top-investments-in-the-apac-hr-tech-space-in-2019-24001",
+      "title": "Top investments in the APAC HR Tech space in 2019",
+      "publisher": "People Matters",
+      "published": "2019-12-10",
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
+    "joyous-s6": {
+      "id": "joyous-s6",
+      "url": "https://medium.com/airtree-venture/10-lessons-with-a-serial-entrepreneur-mike-carden-the-co-founder-of-joyous-f219298fbb00",
+      "title": "10 lessons with a serial entrepreneur — Mike Carden, the co-founder of employee engagement startup Joyous",
+      "publisher": "AirTree Ventures (Medium)",
+      "published": "2020-02-10",
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
     "kea-aas": {
       "id": "kea-aas",
       "url": "https://www.ajiko.co.jp/en/news/asia-air-survey-cvc-invests-in-kea-aerospace-a-developer-of-stratospheric-haps/",
@@ -7469,6 +9332,96 @@
       "retrieved": "2026-12-25",
       "access": "page read"
     },
+    "kitea-health-s1": {
+      "id": "kitea-health-s1",
+      "url": "https://www.kiteahealth.com/post/kitea-health-secures-6m-in-capital-raise-led-by-pacific-channel",
+      "title": "Kitea Health secures $6m in capital raise led by Pacific Channel",
+      "publisher": "Kitea Health (company release)",
+      "published": "2023-02-24",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "kitea-health-s2": {
+      "id": "kitea-health-s2",
+      "url": "https://www.kiteahealth.com/post/kitea-closed-a-13m-investment-round-and-just-like-that-2025-is-complete",
+      "title": "Kitea Closed a $13M investment round, and just like that… 2025 is complete",
+      "publisher": "Kitea Health (company release)",
+      "published": "2025-12-09",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "kitea-health-s3": {
+      "id": "kitea-health-s3",
+      "url": "https://www.icehouseventures.co.nz/companies/kitea-health",
+      "title": "Kitea Health",
+      "publisher": "Icehouse Ventures",
+      "published": null,
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "kitea-health-s4": {
+      "id": "kitea-health-s4",
+      "url": "https://www.medtechiq.co.nz/news/kitea-health-closes-13m-raise-lines-up-human-trials-in-the-us",
+      "title": "Kitea Health closes $13m raise, lines up human trials in the US",
+      "publisher": "Medtech-iQ",
+      "published": "2026-10-22",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "kwetta-s2": {
+      "id": "kwetta-s2",
+      "url": "https://transporttalk.co.nz/news/napier-ev-charging-startup-raises-17-5m-eyes-heavy-transport",
+      "title": "Kiwi EV charging startup raises $17.5m, eyes heavy transport",
+      "publisher": "TransportTalk",
+      "published": "2025-01-30",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "kwetta-s3": {
+      "id": "kwetta-s3",
+      "url": "https://www.virescent.vc/kwetta-investment-notes/",
+      "title": "Kwetta: Investment Notes",
+      "publisher": "Virescent Ventures",
+      "published": null,
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "kwetta-s4": {
+      "id": "kwetta-s4",
+      "url": "https://www.pv-magazine-australia.com/press-releases/new-zealand-electric-vehicle-charger-developer-kwetta-raises-15-9-million-to-drive-global-growth/",
+      "title": "New Zealand electric vehicle charger developer Kwetta raises $15.9 million to drive global growth",
+      "publisher": "pv magazine Australia (press release)",
+      "published": "2025-02-05",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "kwetta-s5": {
+      "id": "kwetta-s5",
+      "url": "https://www.kwetta.com/news/kwetta-launches-in-europe",
+      "title": "Kwetta launches in Europe",
+      "publisher": "Kwetta",
+      "published": null,
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "kwetta-s6": {
+      "id": "kwetta-s6",
+      "url": "https://rominwest.nl/en/news/investment-in-quetta-is-a-solution-to-network-congestion-in-electric-freight-transport/",
+      "title": "Investment in Kwetta: a solution to network congestion in electric freight transport",
+      "publisher": "ROM InWest",
+      "published": "2026-12-02",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "kwetta-s7": {
+      "id": "kwetta-s7",
+      "url": "https://b2bnews.co.nz/news/kwettas-ampol-deal-takes-napier-ev-tech-to-australia/",
+      "title": "Kwetta's Ampol deal takes Napier EV tech to Australia",
+      "publisher": "B2B News",
+      "published": "2026-12-16",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
     "lawvu-s1": {
       "id": "lawvu-s1",
       "url": "https://www.insightpartners.com/ideas/lawvu-raises-17m-in-series-a-funding-led-by-insight-partners/",
@@ -7532,6 +9485,33 @@
       "retrieved": "2026-12-28",
       "access": "page read"
     },
+    "leaft-foods-s1": {
+      "id": "leaft-foods-s1",
+      "url": "https://www.prnewswire.com/news-releases/leaft-foods-yields-protein-from-the-worlds-most-abundant-source-leaves-301520045.html",
+      "title": "LEAFT FOODS YIELDS PROTEIN FROM THE WORLD'S MOST ABUNDANT SOURCE: LEAVES",
+      "publisher": "PR Newswire",
+      "published": "2022-04-07",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "leaft-foods-s2": {
+      "id": "leaft-foods-s2",
+      "url": "https://www.nzte.govt.nz/blog/innovative-plant-protein-turning-heads-with-offshore-investors",
+      "title": "Innovative plant protein turning heads with offshore investors",
+      "publisher": "New Zealand Trade and Enterprise",
+      "published": "2022-06-16",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "leaft-foods-s3": {
+      "id": "leaft-foods-s3",
+      "url": "https://www.privateequitymedia.com.au/news/investment-activity/us-venture-firm-backs-new-zealand-plant-protein/",
+      "title": "US venture firm backs New Zealand plant protein",
+      "publisher": "Private Equity Media",
+      "published": "2022-04-15",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
     "marl-0": {
       "id": "marl-0",
       "url": "https://www.startupdaily.net/topic/funding/kiwi-financial-advice-ai-assistant-marloo-banks-4-2-million-pre-seed/",
@@ -7566,6 +9546,42 @@
       "publisher": "Tech.eu",
       "published": "2026-04-28",
       "retrieved": "2026-12-25",
+      "access": "page read"
+    },
+    "melodics-s1": {
+      "id": "melodics-s1",
+      "url": "https://melodics.com/info/ai-info-page",
+      "title": "AI Info",
+      "publisher": "Melodics",
+      "published": null,
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "melodics-s2": {
+      "id": "melodics-s2",
+      "url": "https://www.audioculture.co.nz/articles/ten-new-zealand-musical-gear-innovations",
+      "title": "Ten New Zealand musical gear innovations",
+      "publisher": "AudioCulture",
+      "published": "2022-10-20",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "melodics-s3": {
+      "id": "melodics-s3",
+      "url": "https://whatfounderswant.com/expert-editions/how-to-get-a-startup-off-the-ground-in-nz/new-zealand-start-a-startup-wiki/melodics",
+      "title": "Melodics",
+      "publisher": "What Founders Want",
+      "published": null,
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "melodics-s4": {
+      "id": "melodics-s4",
+      "url": "https://thespinoff.co.nz/business/04-05-2019/melodics-is-the-duolingo-of-learning-to-play-music",
+      "title": "Melodics is the Duolingo of learning to play music",
+      "publisher": "The Spinoff",
+      "published": "2019-05-04",
+      "retrieved": "2027-01-01",
       "access": "page read"
     },
     "mint-innovation-s1": {
@@ -7611,6 +9627,51 @@
       "publisher": "Blackbird",
       "published": "2021-09-21",
       "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "miruku-s1": {
+      "id": "miruku-s1",
+      "url": "https://www.prnewswire.com/news-releases/miruku-a-new-zealand-animal-free-dairy-start-up-emerges-from-stealth-on-foodtech-vc-investment-301507390.html",
+      "title": "Miruku, a New Zealand animal-free dairy start-up emerges from stealth on Foodtech VC investment",
+      "publisher": "PR Newswire (company release)",
+      "published": "2022-03-22",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "miruku-s2": {
+      "id": "miruku-s2",
+      "url": "https://www.proteinproductiontechnology.com/post/miruku-dairy-seed-system-start-up-raises-pre-series-a",
+      "title": "Miruku dairy seed system start-up raises Pre-Series A",
+      "publisher": "Protein Production Technology International",
+      "published": "2024-02-19",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "miruku-s3": {
+      "id": "miruku-s3",
+      "url": "https://www.motioncapital.co.nz/media/miruku-investment-notes",
+      "title": "Miruku - Investment Notes",
+      "publisher": "Motion Capital",
+      "published": null,
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "miruku-s4": {
+      "id": "miruku-s4",
+      "url": "https://techcrunch.com/2024/02/18/miruku-plant-dairy-food-tech/",
+      "title": "Miruku grabs more capital as its plant-based dairy tech reaches proof of concept",
+      "publisher": "TechCrunch",
+      "published": "2024-02-18",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "miruku-s6": {
+      "id": "miruku-s6",
+      "url": "https://movac.co.nz/article/an-agritech-and-foodtech-start-up-growing-dairy-pr/",
+      "title": "An AgriTech and FoodTech start-up growing dairy proteins and fats in plants",
+      "publisher": "Movac",
+      "published": "2022-12-09",
+      "retrieved": "2026-12-29",
       "access": "page read"
     },
     "morse-a": {
@@ -7820,6 +9881,33 @@
       "retrieved": "2026-12-24",
       "access": "page read"
     },
+    "neocrete-s1": {
+      "id": "neocrete-s1",
+      "url": "https://www.neocrete.com/insights/neocrete-cuts-both-carbon-and-cost-of-concrete-at-commercial-scale-backed-by-us-3-5m-from-wavemaker-ventures-temasek-trusts-c3h-and-icehouse-ventures",
+      "title": "Neocrete Cuts Both Carbon and Cost of Concrete at Commercial Scale, Backed by US$3.5m from Wavemaker Ventures, Temasek Trust's C3H and Icehouse Ventures",
+      "publisher": "Neocrete",
+      "published": "2026-08-19",
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
+    "neocrete-s2": {
+      "id": "neocrete-s2",
+      "url": "https://www.globalcement.com/news/17797-neocrete-secures-us-4m-in-seed-funding",
+      "title": "Neocrete raises US$4m seed round for scaling and plant",
+      "publisher": "Global Cement",
+      "published": "2024-03-26",
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
+    "neocrete-s3": {
+      "id": "neocrete-s3",
+      "url": "https://www.temasektrust.org.sg/newsroom/neocrete-c3h-funding-announcement",
+      "title": "Neocrete Cuts Both the Carbon and the Cost of Concrete at Commercial Scale, Backed by US$3.5m from Wavemaker Ventures, Temasek Trust's C3H and Icehouse Ventures",
+      "publisher": "Temasek Trust",
+      "published": "2026-08-19",
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
     "next-0": {
       "id": "next-0",
       "url": "https://www.startupdaily.net/topic/funding/kiwi-tech-skills-startup-nextwork-pockets-2-3-million-pre-seed-raise/",
@@ -7874,6 +9962,42 @@
       "retrieved": "2026-12-24",
       "access": "page read"
     },
+    "number-8-bio-s1": {
+      "id": "number-8-bio-s1",
+      "url": "https://www.number8.bio/resources/n8b-capital-raise-mr",
+      "title": "Number 8 Bio secures $11 million to accelerate global methane-reducing livestock solutions",
+      "publisher": "Number 8 Bio (company release)",
+      "published": "2025-11-12",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "number-8-bio-s2": {
+      "id": "number-8-bio-s2",
+      "url": "https://www.icehouseventures.co.nz/companies/number-8-bio",
+      "title": "Number 8 Bio",
+      "publisher": "Icehouse Ventures",
+      "published": null,
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "number-8-bio-s3": {
+      "id": "number-8-bio-s3",
+      "url": "https://globalaginvesting.com/number-8-bio-raises-a7m-in-seed-round-to-reduce-methane-emissions-in-livestock/",
+      "title": "Number 8 Bio Raises A$7M in Seed Round to Reduce Methane Emissions in Livestock",
+      "publisher": "Global AgInvesting",
+      "published": "2024-09-12",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "number-8-bio-s4": {
+      "id": "number-8-bio-s4",
+      "url": "https://www.beefcentral.com/production/new-methane-feed-additive-developer-secures-7m-seed-funding/",
+      "title": "New methane feed additive developer secures $7m seed funding",
+      "publisher": "Beef Central",
+      "published": "2024-09-11",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
     "nyr-1": {
       "id": "nyr-1",
       "url": "https://prnewswire.com/news-releases/nyriad-raises-us28-million-to-fund-go-to-market-efforts-and-continued-development-for-storage-solutions-based-on-a-new-architecture-301423445.html",
@@ -7926,6 +10050,60 @@
       "publisher": "Nyriad, on Scoop",
       "published": "2020-10-29",
       "retrieved": "2026-12-24",
+      "access": "page read"
+    },
+    "onside-s2": {
+      "id": "onside-s2",
+      "url": "https://www.farmersweekly.co.nz/news/onside-secures-cash-cache/",
+      "title": "Onside secures cash cache",
+      "publisher": "Farmers Weekly",
+      "published": "2020-10-13",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "onside-s3": {
+      "id": "onside-s3",
+      "url": "https://www.getonside.com/nz/news-and-media/onside-announces-board-changes-and-11m-capital-raise",
+      "title": "Onside announces board changes and $1.1m capital raise",
+      "publisher": "Onside",
+      "published": "2025-03-03",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "onside-s4": {
+      "id": "onside-s4",
+      "url": "https://www.farmersweekly.co.nz/technology/onside-and-assura-form-new-agriculture-platform/",
+      "title": "Onside and Assura form new agriculture platform",
+      "publisher": "Farmers Weekly",
+      "published": "2026-09-22",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "onside-s5": {
+      "id": "onside-s5",
+      "url": "https://itbrief.co.nz/story/onside-acquires-assura-to-expand-agriculture-software",
+      "title": "Onside acquires Assura to expand agriculture software",
+      "publisher": "IT Brief New Zealand",
+      "published": "2026-10-05",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "onside-s6": {
+      "id": "onside-s6",
+      "url": "https://www.getonside.com/nz/news-and-media/onsides-new-biosecurity-technology-protects-new-zealand-food-security",
+      "title": "Onside's new biosecurity technology protects New Zealand food security",
+      "publisher": "Onside",
+      "published": "2024-08-19",
+      "retrieved": "2026-12-29",
+      "access": "page read"
+    },
+    "onside-s7": {
+      "id": "onside-s7",
+      "url": "https://nzentrepreneur.co.nz/agri-app-onside-aims-for-america-after-australian-achievements/",
+      "title": "Agri-app Onside aims for America after Australian achievements",
+      "publisher": "NZ Entrepreneur Magazine",
+      "published": "2021-11-02",
+      "retrieved": "2026-12-29",
       "access": "page read"
     },
     "openstar-technologies-s1": {
@@ -8000,6 +10178,51 @@
       "retrieved": "2026-12-25",
       "access": "page read"
     },
+    "parrot-analytics-s1": {
+      "id": "parrot-analytics-s1",
+      "url": "https://www.parrotanalytics.com/newsroom/",
+      "title": "The Science Behind Smarter Media & Entertainment Investments - Newsroom",
+      "publisher": "Parrot Analytics",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "parrot-analytics-s2": {
+      "id": "parrot-analytics-s2",
+      "url": "https://technewzealand.org.nz/2016/06/30/nz-tech-firm-parrot-analytics-secures-hollywood-backing/",
+      "title": "NZ tech firm Parrot Analytics secures Hollywood backing",
+      "publisher": "Tech New Zealand (from Variety)",
+      "published": "2016-06-30",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "parrot-analytics-s3": {
+      "id": "parrot-analytics-s3",
+      "url": "https://nzvc.co.nz/blog/parrot-analytics-redefining-media-analytics",
+      "title": "Parrot Analytics: Redefining Media Analytics",
+      "publisher": "NZVC",
+      "published": "2023-02-21",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "parrot-analytics-s5": {
+      "id": "parrot-analytics-s5",
+      "url": "https://www.preqin.com/data/profile/asset/parrot-analytics-limited/288276",
+      "title": "Parrot Analytics Limited Asset Profile",
+      "publisher": "Preqin",
+      "published": null,
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "parrot-analytics-s6": {
+      "id": "parrot-analytics-s6",
+      "url": "https://nzvc.co.nz/press/parrot-analytics-next-narrative-africa-fund-partners-with-parrot-analytics-on-first-of",
+      "title": "Parrot Analytics and the Next Narrative Africa Fund began a study of African entertainment",
+      "publisher": "NZVC",
+      "published": "2026-02-04",
+      "retrieved": "2026-12-31",
+      "access": "page read"
+    },
     "partly-a": {
       "id": "partly-a",
       "url": "https://www.nzherald.co.nz/business/partly-founded-an-ex-rocket-lab-engineer-closes-largest-series-a-raise-in-nz-history/KXWKLU3NLBFDHMW436L3FTMXDE/",
@@ -8061,6 +10284,51 @@
       "publisher": "TechCrunch",
       "published": "2022-12-12",
       "retrieved": "2026-12-24",
+      "access": "page read"
+    },
+    "projectworks-s1": {
+      "id": "projectworks-s1",
+      "url": "https://punakaikifund.co.nz/punakaiki-fund-leads-3-5-million-funding-round-in-projectworks/",
+      "title": "Punakaiki Fund leads $3.5 million funding round in Projectworks",
+      "publisher": "Punakaiki Fund",
+      "published": null,
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "projectworks-s2": {
+      "id": "projectworks-s2",
+      "url": "https://www.projectworks.com/blog/projectworks-series-a",
+      "title": "Growing together: Announcing our USD$5 million capital raise",
+      "publisher": "Projectworks",
+      "published": "2024-11-01",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "projectworks-s3": {
+      "id": "projectworks-s3",
+      "url": "https://www.globenewswire.com/news-release/2025/06/03/3092703/0/en/new-growth-investment-from-ten-coves-capital-boosts-projectworks-series-a-to-15m.html",
+      "title": "New Growth Investment from Ten Coves Capital Boosts Projectworks Series A to $15M",
+      "publisher": "GlobeNewswire (Projectworks)",
+      "published": "2025-06-03",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "projectworks-s5": {
+      "id": "projectworks-s5",
+      "url": "https://www.projectworks.com/blog/projectworks-inc-5000-announcement",
+      "title": "Projectworks Named One Of The Fastest Growing Companies In The US",
+      "publisher": "Projectworks",
+      "published": "2026-08-11",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "projectworks-s6": {
+      "id": "projectworks-s6",
+      "url": "https://bridgewestgroup.com/company-news/wellington-startup-projectworks-raises-8m-at-100m-valuation-hires-silicon-valley-ceo-injects-ai",
+      "title": "Wellington-founded start-up Projectworks raises $8m at $100m valuation, hires Silicon Valley CEO, injects AI",
+      "publisher": "Bridgewest Group",
+      "published": "2024-10-17",
+      "retrieved": "2027-01-01",
       "access": "page read"
     },
     "qctrl-a": {
@@ -8270,6 +10538,42 @@
       "retrieved": "2026-12-25",
       "access": "page read"
     },
+    "ruminant-biotech-s1": {
+      "id": "ruminant-biotech-s1",
+      "url": "https://ruminantbiotech.com/ruminant-biotech-raises-12m-to-accelerate-growth/",
+      "title": "Ruminant BioTech Raises $12m to Accelerate Growth",
+      "publisher": "Ruminant BioTech",
+      "published": "2023-05-16",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "ruminant-biotech-s2": {
+      "id": "ruminant-biotech-s2",
+      "url": "https://agfundernews.com/can-a-slow-release-bolus-crack-methane-reduction-for-pasture-raised-cattle-ruminant-biotech-nets-9-5m",
+      "title": "Can a slow-release bolus crack methane reduction for pasture raised cattle? Ruminant BioTech nets $9.5m",
+      "publisher": "AgFunderNews",
+      "published": "2025-11-25",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "ruminant-biotech-s3": {
+      "id": "ruminant-biotech-s3",
+      "url": "https://ruminantbiotech.com/nzgif-targets-agricultural-emissions-reductions/",
+      "title": "NZGIF targets agricultural emissions reductions with investment in agri-tech start-up Ruminant BioTech",
+      "publisher": "Ruminant BioTech (reposting NZGIF)",
+      "published": "2023-05-16",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "ruminant-biotech-s4": {
+      "id": "ruminant-biotech-s4",
+      "url": "https://www.fonterra.com/nz/en/our-stories/articles/methane-jv-now-open-for-business.html",
+      "title": "Methane JV \"now open for business\"",
+      "publisher": "Fonterra",
+      "published": "2023-04-06",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
     "sce-agf": {
       "id": "sce-agf",
       "url": "https://agfundernews.com/scentian-bio-raises-2-1m-seed-round-to-build-biosensors-inspired-by-bugs",
@@ -8414,6 +10718,24 @@
       "retrieved": "2026-12-28",
       "access": "page read"
     },
+    "spalk-s1": {
+      "id": "spalk-s1",
+      "url": "https://shark.com/news/greg-norman-company-leads-3mm-series-a-round-investment-in-spalk/",
+      "title": "Greg Norman Company Leads $3Mm Series A Round Investment in Spalk",
+      "publisher": "Greg Norman Company",
+      "published": "2021-07-08",
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
+    "spalk-s2": {
+      "id": "spalk-s2",
+      "url": "https://golfbusinessnews.com/news/corporate/greg-norman-company-leads-seed-round-investment-in-spalk/",
+      "title": "Greg Norman Company Leads Seed Round Investment in Spalk",
+      "publisher": "Golf Business News",
+      "published": "2018-09-29",
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
     "starboard-maritime-intelligence-s1": {
       "id": "starboard-maritime-intelligence-s1",
       "url": "https://www.scoop.co.nz/stories/SC2404/S00004.htm",
@@ -8484,6 +10806,15 @@
       "publisher": "Startup Daily",
       "published": "2026-08-14",
       "retrieved": "2026-12-24",
+      "access": "page read"
+    },
+    "sterling-u20270101-s1": {
+      "id": "sterling-u20270101-s1",
+      "url": "https://b2bnews.co.nz/news/sterling-raises-4-point-2m-for-ai-accounting-export/",
+      "title": "Sterling raises $4.2m for AI accounting export",
+      "publisher": "B2B News",
+      "published": "2026-08-14",
+      "retrieved": "2027-01-01",
       "access": "page read"
     },
     "sun-1": {
@@ -8583,6 +10914,69 @@
       "publisher": "Supie, on Scoop",
       "published": "2021-11-04",
       "retrieved": "2026-12-24",
+      "access": "page read"
+    },
+    "supahuman-s1": {
+      "id": "supahuman-s1",
+      "url": "https://movac.co.nz/article/using-technology-to-deliver-better-outcomes-for-vocational-education/",
+      "title": "Better vocational outcomes for a rapidly changing workforce",
+      "publisher": "Movac",
+      "published": "2026-10-19",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "supahuman-s3": {
+      "id": "supahuman-s3",
+      "url": "https://dynamicbusiness.com/funding-and-investment/weekly-funding-roundup-cuttable-syncrowin-supahuman-mach9-and-baba",
+      "title": "Weekly Funding Roundup: Cuttable, Syncrowin, SupaHuman, Mach9 and Baba",
+      "publisher": "Dynamic Business",
+      "published": "2026-10-23",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "supahuman-s4": {
+      "id": "supahuman-s4",
+      "url": "https://www.thesaasnews.com/news/supahuman-raises-nz2-6m-series-a/",
+      "title": "SupaHuman Raises NZ$2.6M Series A",
+      "publisher": "The SaaS News",
+      "published": "2026-10-19",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "ternary-kinetics-s2": {
+      "id": "ternary-kinetics-s2",
+      "url": "https://dealroom.co/news/179404-lanzatech-founder-s-new-venture-raises-30m-to-replace-diesel/",
+      "title": "LanzaTech founder's new venture raises $30M to replace diesel",
+      "publisher": "Dealroom News",
+      "published": "2026-12-07",
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
+    "ternary-kinetics-s3": {
+      "id": "ternary-kinetics-s3",
+      "url": "https://b2bnews.co.nz/news/ternary-energys-30m-liquid-electricity-bet-faces-2027-test/",
+      "title": "Ternary Energy's $30m liquid electricity bet faces 2027 test",
+      "publisher": "B2B News",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
+    "ternary-kinetics-s4": {
+      "id": "ternary-kinetics-s4",
+      "url": "https://jobs.icehouseventures.co.nz/companies/ternary-kinetics-2",
+      "title": "Ternary Kinetics | Icehouse Ventures Job Board",
+      "publisher": "Icehouse Ventures",
+      "published": null,
+      "retrieved": "2026-12-30",
+      "access": "page read"
+    },
+    "ternary-kinetics-s5": {
+      "id": "ternary-kinetics-s5",
+      "url": "https://40.farout.nz/company/ternary-kinetics",
+      "title": "Ternary Kinetics",
+      "publisher": "Far Out",
+      "published": null,
+      "retrieved": "2026-12-30",
       "access": "page read"
     },
     "track-a": {
