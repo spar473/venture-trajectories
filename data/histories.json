@@ -1,6 +1,6 @@
 {
   "source_repo": "https://github.com/spar473/venture-histories",
-  "commit": "d6d502a6f3c232400ed5008ec5b237ad931aa125",
+  "commit": "ad5365f41cc84961bb164cf7b7bc312546b66575",
   "facts_as_of": "2026-12-25",
   "groups": [
     {
@@ -1786,6 +1786,97 @@
           "text": "Received $4m from Trade Me. The page shows no date and prints only $.",
           "sources": [
             "sharesies-s5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auror",
+      "name": "Auror",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": null,
+      "founded_sources": [],
+      "group": "series-c-plus",
+      "what": "Provides retail crime reporting and intelligence software for retailers and law enforcement agencies.",
+      "industry": "Business software",
+      "status": "Active",
+      "facts_as_of": "2027-01-02",
+      "early_rounds_missing": true,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/auror",
+      "rounds": [
+        {
+          "id": "auror-r1",
+          "date": "2015-09-14",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": null,
+          "currency": null,
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "auror-s3"
+          ]
+        },
+        {
+          "id": "auror-r2",
+          "date": "2021-12-07",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 30,
+          "currency": "NZD",
+          "usd_m": 20.33,
+          "usd_basis": "converted",
+          "lead": "Movac",
+          "counts_in_total": true,
+          "sources": [
+            "auror-s2"
+          ]
+        },
+        {
+          "id": "auror-r3",
+          "date": "2024-11-12",
+          "date_precision": "day",
+          "label": "Series C",
+          "amount_m": 82,
+          "currency": "NZD",
+          "usd_m": 48.78,
+          "usd_basis": "converted",
+          "lead": "Axon Enterprise, W23 Global, and Reinventure",
+          "counts_in_total": true,
+          "sources": [
+            "auror-s1",
+            "auror-s5"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "auror-e1",
+          "date": "2024-02-02",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Australia's Information Commissioner opened a privacy investigation into the Australian Federal Police's use of Auror; the Commissioner later decided not to pursue the inquiry.",
+          "sources": [
+            "auror-s5"
+          ]
+        },
+        {
+          "id": "auror-e2",
+          "date": "2026-05-11",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Reported operating in more than 85,000 stores globally with annual revenue growth of 60%.",
+          "sources": [
+            "auror-s7"
           ]
         }
       ]
@@ -3642,6 +3733,73 @@
           "text": "The New Zealand Government announced a $7.8 million grant towards its work.",
           "sources": [
             "ruminant-biotech-s1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "simfuni",
+      "name": "Simfuni",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": 2022,
+      "founded_sources": [
+        "simfuni-s5"
+      ],
+      "group": "growing",
+      "what": "Builds cloud software for life insurers covering policy servicing, billing, payments, reconciliation and arrears management.",
+      "industry": "Fintech",
+      "status": "Active",
+      "facts_as_of": "2027-01-01",
+      "early_rounds_missing": false,
+      "total_is_minimum": false,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/simfuni",
+      "rounds": [
+        {
+          "id": "simfuni-r1",
+          "date": "2023-07-20",
+          "date_precision": "day",
+          "label": "Series A",
+          "amount_m": 2.8,
+          "currency": "NZD",
+          "usd_m": 1.76,
+          "usd_basis": "converted",
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "simfuni-s3"
+          ]
+        },
+        {
+          "id": "simfuni-r2",
+          "date": "2025-08-14",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": 3,
+          "currency": "NZD",
+          "usd_m": 1.78,
+          "usd_basis": "converted",
+          "lead": "Icehouse Ventures",
+          "counts_in_total": true,
+          "sources": [
+            "simfuni-s1",
+            "simfuni-s2",
+            "simfuni-s4"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "simfuni-e1",
+          "date": "2023-07-11",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "Launched its insurance premium payment platform in New Zealand.",
+          "sources": [
+            "simfuni-s3"
           ]
         }
       ]
@@ -5836,6 +5994,230 @@
       "events": []
     },
     {
+      "id": "formus-labs",
+      "name": "Formus Labs",
+      "country": "NZ",
+      "city": "Auckland",
+      "founded": null,
+      "founded_sources": [],
+      "group": "no-series-found",
+      "what": "Develops automated 3D pre-operative planning software for joint replacement surgery.",
+      "industry": "Health tech",
+      "status": "Active",
+      "facts_as_of": "2027-01-02",
+      "early_rounds_missing": false,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/formus-labs",
+      "rounds": [
+        {
+          "id": "formus-labs-r1",
+          "date": "2019",
+          "date_precision": "year",
+          "label": "Seed",
+          "amount_m": 1.1,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": "Flying Kiwi Angels",
+          "counts_in_total": true,
+          "sources": [
+            "formus-labs-s1"
+          ]
+        },
+        {
+          "id": "formus-labs-r2",
+          "date": "2020",
+          "date_precision": "year",
+          "label": "Convertible note",
+          "amount_m": 0.8,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "formus-labs-s1",
+            "formus-labs-s2"
+          ]
+        },
+        {
+          "id": "formus-labs-r3",
+          "date": "2022-02",
+          "date_precision": "month",
+          "label": "Pre-Series A",
+          "amount_m": 5,
+          "currency": "USD",
+          "usd_m": 5,
+          "usd_basis": "stated",
+          "lead": "GD1",
+          "counts_in_total": true,
+          "sources": [
+            "formus-labs-s1",
+            "formus-labs-s3"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "formus-labs-e1",
+          "date": "2023-04",
+          "date_precision": "month",
+          "types": [
+            "company_news"
+          ],
+          "text": "Received US Food and Drug Administration 510(k) clearance for Formus Hip automated radiological image processing software.",
+          "sources": [
+            "formus-labs-s3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "runn",
+      "name": "Runn",
+      "country": "NZ",
+      "city": "Wellington",
+      "founded": 2018,
+      "founded_sources": [
+        "runn-s2"
+      ],
+      "group": "no-series-found",
+      "what": "Builds cloud-based resource management, capacity planning, and forecasting software for project-based teams.",
+      "industry": "Business software",
+      "status": "Active",
+      "facts_as_of": "2027-01-02",
+      "early_rounds_missing": false,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/runn",
+      "rounds": [
+        {
+          "id": "runn-r1",
+          "date": "2021-12-13",
+          "date_precision": "day",
+          "label": "Seed",
+          "amount_m": 1.41,
+          "currency": "USD",
+          "usd_m": 1.41,
+          "usd_basis": "stated",
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "runn-s1"
+          ]
+        },
+        {
+          "id": "runn-r2",
+          "date": "2023-01-30",
+          "date_precision": "day",
+          "label": "Funding round",
+          "amount_m": null,
+          "currency": null,
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "runn-s5"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "runn-e1",
+          "date": "2021-08-18",
+          "date_precision": "day",
+          "types": [
+            "company_news"
+          ],
+          "text": "NZGCP reported in its announcement of GD1 Fund 3's first close that Runn.io was locked in to receive Fund 3 funding and support.",
+          "sources": [
+            "runn-s6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vxt",
+      "name": "Vxt",
+      "country": "NZ",
+      "city": "Christchurch",
+      "founded": null,
+      "founded_sources": [],
+      "group": "no-series-found",
+      "what": "Provides a communications and VoIP platform with call recording, transcription and AI summaries for law firms and other professional services.",
+      "industry": "Legal tech",
+      "status": "Active",
+      "facts_as_of": "2027-01-02",
+      "early_rounds_missing": false,
+      "total_is_minimum": true,
+      "stopped_on": null,
+      "venture_histories_url": "https://spar473.github.io/venture-histories/#/venture/vxt",
+      "rounds": [
+        {
+          "id": "vxt-r1",
+          "date": "2020-09-29",
+          "date_precision": "day",
+          "label": "Seed",
+          "amount_m": 0.6,
+          "currency": "NZD",
+          "usd_m": 0.4,
+          "usd_basis": "converted",
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "vxt-s1"
+          ]
+        },
+        {
+          "id": "vxt-r2",
+          "date": "2024-03-20",
+          "date_precision": "day",
+          "label": "Pre-Series A",
+          "amount_m": 1.8,
+          "currency": "NZD",
+          "usd_m": 1.09,
+          "usd_basis": "converted",
+          "lead": "GD1",
+          "counts_in_total": true,
+          "sources": [
+            "vxt-s2",
+            "vxt-s3"
+          ]
+        },
+        {
+          "id": "vxt-r3",
+          "date": "2025-03",
+          "date_precision": "month",
+          "label": "Pre-Series A",
+          "amount_m": 2.5,
+          "currency": "not stated",
+          "usd_m": null,
+          "usd_basis": null,
+          "lead": null,
+          "counts_in_total": true,
+          "sources": [
+            "vxt-s4"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "vxt-e1",
+          "date": "2025-05-01",
+          "date_precision": "day",
+          "types": [
+            "valuation"
+          ],
+          "text": "Reported a shareholder transaction after the March 2025 raise valuing the company at $57 million (currency not stated).",
+          "sources": [
+            "vxt-s4"
+          ]
+        }
+      ]
+    },
+    {
       "id": "supie",
       "name": "Supie",
       "country": "NZ",
@@ -7163,6 +7545,51 @@
       "retrieved": "2026-12-29",
       "access": "page read"
     },
+    "auror-s1": {
+      "id": "auror-s1",
+      "url": "https://www.auror.co/media-center/auror-continues-global-expansion-raises-82m-to-expand-public-safety-technology-mission",
+      "title": "Auror continues global expansion, raises $82m to expand public safety technology mission",
+      "publisher": "Auror",
+      "published": "2024-11-12",
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
+    "auror-s2": {
+      "id": "auror-s2",
+      "url": "https://www.auror.co/the-intel/auror-closes-30-million-capital-round",
+      "title": "Auror closes $30 million capital round, empowering retailers and police to reduce more crime",
+      "publisher": "Auror",
+      "published": "2021-12-07",
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
+    "auror-s3": {
+      "id": "auror-s3",
+      "url": "https://istart.co.nz/news/auror-secures-funding-plans-global-expansion/",
+      "title": "Auror secures funding, plans global expansion",
+      "publisher": "iStart",
+      "published": "2015-09-14",
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
+    "auror-s5": {
+      "id": "auror-s5",
+      "url": "https://www.biometricupdate.com/202411/surveillance-tech-firm-auror-raises-nz82m-for-global-expansion",
+      "title": "Surveillance tech firm Auror raises NZ$82M for global expansion",
+      "publisher": "Biometric Update",
+      "published": "2024-11-12",
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
+    "auror-s7": {
+      "id": "auror-s7",
+      "url": "https://b2bnews.co.nz/news/nz-founded-auror-grows-stores-globally-as-retailers-fight-retail-theft/",
+      "title": "NZ-founded Auror grows stores globally as retailers fight retail theft",
+      "publisher": "B2B News",
+      "published": "2026-05-11",
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
     "authsignal-s1": {
       "id": "authsignal-s1",
       "url": "https://www.blackbird.vc/portfolio/authsignal",
@@ -8286,6 +8713,33 @@
       "publisher": "NZ Adviser",
       "published": "2019-10-14",
       "retrieved": "2026-12-31",
+      "access": "page read"
+    },
+    "formus-labs-s1": {
+      "id": "formus-labs-s1",
+      "url": "https://punakaikifund.co.nz/capital-injection-fuels-formus-labs-for-us-launch/",
+      "title": "Capital injection fuels Formus Labs for US launch",
+      "publisher": "Punakaiki Fund",
+      "published": "2022-02-11",
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
+    "formus-labs-s2": {
+      "id": "formus-labs-s2",
+      "url": "https://www.formus.com/news/top-up-round-strengthens-formus-financial-position",
+      "title": "Top-up Round Strengthens Formus Financial Position",
+      "publisher": "Formus Labs",
+      "published": "2024-12-18",
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
+    "formus-labs-s3": {
+      "id": "formus-labs-s3",
+      "url": "https://aucklandeconomicdevelopment.com/invest/news/medtech-innovators",
+      "title": "Medtech innovators",
+      "publisher": "Auckland Council (Invest Auckland)",
+      "published": "2023-10-19",
+      "retrieved": "2027-01-02",
       "access": "page read"
     },
     "foundry-lab-s1": {
@@ -10574,6 +11028,42 @@
       "retrieved": "2027-01-01",
       "access": "page read"
     },
+    "runn-s1": {
+      "id": "runn-s1",
+      "url": "https://www.prnewswire.com/news-releases/new-breed-of-resourcing-software-helps-modern-organizations-face-into-the-future-of-work-301443444.html",
+      "title": "New breed of resourcing software helps modern organizations face into the future of work",
+      "publisher": "PR Newswire (Runn.io)",
+      "published": "2021-12-13",
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
+    "runn-s2": {
+      "id": "runn-s2",
+      "url": "https://www.runn.io/about",
+      "title": "About Us | Runn",
+      "publisher": "Runn",
+      "published": null,
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
+    "runn-s5": {
+      "id": "runn-s5",
+      "url": "https://www.shearwater.co/news/our-investment-in-runn-io/",
+      "title": "Our Investment in Runn.io",
+      "publisher": "Shearwater Capital",
+      "published": "2023-01-30",
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
+    "runn-s6": {
+      "id": "runn-s6",
+      "url": "https://www.nzgcp.co.nz/about-us/news-and-media/news/gd1s-fund-3-first-close-raises-130m",
+      "title": "GD1's Fund 3 first close raises $130M",
+      "publisher": "NZGCP",
+      "published": "2021-08-18",
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
     "sce-agf": {
       "id": "sce-agf",
       "url": "https://agfundernews.com/scentian-bio-raises-2-1m-seed-round-to-build-biosensors-inspired-by-bugs",
@@ -10716,6 +11206,51 @@
       "publisher": "NZ Herald",
       "published": null,
       "retrieved": "2026-12-28",
+      "access": "page read"
+    },
+    "simfuni-s1": {
+      "id": "simfuni-s1",
+      "url": "https://www.insurancebusinessmag.com/au/news/technology/insurtech-secures-funding-to-expand-life-insurance-technology-546501.aspx",
+      "title": "Insurtech secures funding to expand life insurance technology",
+      "publisher": "Insurance Business",
+      "published": "2025-08-19",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "simfuni-s2": {
+      "id": "simfuni-s2",
+      "url": "https://www.insurancenews.com.au/insurtech/signal-to-the-market-as-simfuni-attracts-vc-funding",
+      "title": "'Signal to the market' as Simfuni attracts VC funding",
+      "publisher": "Insurance News",
+      "published": "2025-08-18",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "simfuni-s3": {
+      "id": "simfuni-s3",
+      "url": "https://nzvc.co.nz/companies/simfuni",
+      "title": "Simfuni | NZVC Portfolio",
+      "publisher": "NZVC",
+      "published": null,
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "simfuni-s4": {
+      "id": "simfuni-s4",
+      "url": "https://nzvc.co.nz/press/simfuni-insurtech-simfuni-closes-3m-oversubscribed-round",
+      "title": "Simfuni closed a $3 million oversubscribed round",
+      "publisher": "NZVC",
+      "published": "2025-08-14",
+      "retrieved": "2027-01-01",
+      "access": "page read"
+    },
+    "simfuni-s5": {
+      "id": "simfuni-s5",
+      "url": "https://jobs.icehouseventures.co.nz/companies/simfuni-2",
+      "title": "Simfuni | Icehouse Ventures Job Board",
+      "publisher": "Icehouse Ventures Job Board",
+      "published": null,
+      "retrieved": "2027-01-01",
       "access": "page read"
     },
     "spalk-s1": {
@@ -11445,6 +11980,42 @@
       "publisher": "Scoop",
       "published": "2021-08-26",
       "retrieved": "2026-12-25",
+      "access": "page read"
+    },
+    "vxt-s1": {
+      "id": "vxt-s1",
+      "url": "https://ecommercenews.co.nz/story/christchurch-based-startup-hits-its-stride-with-600k-seed-funding",
+      "title": "Christchurch-based startup hits its stride with $600K seed funding",
+      "publisher": "eCommerceNews New Zealand",
+      "published": "2020-09-29",
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
+    "vxt-s2": {
+      "id": "vxt-s2",
+      "url": "https://www.legaltech-talk.com/vxts-new-ai-platform-revolutionises-communication-for-law-firms/",
+      "title": "VXT's new AI platform revolutionises communication for law firms",
+      "publisher": "LegalTechTalk",
+      "published": "2024-03-20",
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
+    "vxt-s3": {
+      "id": "vxt-s3",
+      "url": "https://www.thesaasnews.com/news/vxt-raises-a-1-65-million-in-pre-series-a/",
+      "title": "VXT Raises A$1.65 Million in Pre-Series A",
+      "publisher": "The SaaS News",
+      "published": "2024-04-15",
+      "retrieved": "2027-01-02",
+      "access": "page read"
+    },
+    "vxt-s4": {
+      "id": "vxt-s4",
+      "url": "https://www.isvworld.com/search/news/1579721",
+      "title": "Legaltech firm VXT raises $2.5m at $45m value with Silicon Valley backing",
+      "publisher": "ISVWorld (NZ Herald summary)",
+      "published": "2025-05-01",
+      "retrieved": "2027-01-02",
       "access": "page read"
     },
     "wel-bd26": {
