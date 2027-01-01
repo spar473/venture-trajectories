@@ -99,6 +99,46 @@
       "checked_on": null,
       "prev_hash": "9ffa6b95097a61171203382ffe52a5edc5224a1f06bd794214bee10bd7f0308f",
       "entry_hash": "d3e4b2c9e3acea50621338313bb002dce5e559f195966f817ea42d26eafca47e"
+    },
+    {
+      "id": "sterling-2027-01-01",
+      "venture_id": "sterling",
+      "venture_name": "Sterling",
+      "recorded_on": "2027-01-01",
+      "facts_as_of": "2027-01-01",
+      "check_after": "2028-08-14",
+      "seed_date": "2026-08-14",
+      "seed_usd_m": 2.24,
+      "age_months": 4.6,
+      "method": "average",
+      "group_size": 478,
+      "low_pct": 10,
+      "high_pct": 25,
+      "text": "Of about 480 AI seeds at this age, roughly 10 to 25 in 100 raised a Series A within two years.",
+      "outcome": null,
+      "checked_on": null,
+      "prev_hash": "d3e4b2c9e3acea50621338313bb002dce5e559f195966f817ea42d26eafca47e",
+      "entry_hash": "dc138d14a0045382e1496a6711d28cc4bc7f9fbc8852a4fc9ed81fd2ed0862b1"
+    },
+    {
+      "id": "supahuman-2027-01-01",
+      "venture_id": "supahuman",
+      "venture_name": "SupaHuman",
+      "recorded_on": "2027-01-01",
+      "facts_as_of": "2027-01-01",
+      "check_after": "2028-10-19",
+      "seed_date": "2026-10-19",
+      "seed_usd_m": 1.47,
+      "age_months": 2.4,
+      "method": "average",
+      "group_size": 483,
+      "low_pct": 10,
+      "high_pct": 25,
+      "text": "Of about 480 AI seeds at this age, roughly 10 to 25 in 100 raised a Series A within two years.",
+      "outcome": null,
+      "checked_on": null,
+      "prev_hash": "dc138d14a0045382e1496a6711d28cc4bc7f9fbc8852a4fc9ed81fd2ed0862b1",
+      "entry_hash": "b15c9e3691a56150d6d3fb44474277116593ebf8a2d46378520a7b656ddfd2ea"
     }
   ]
 }
